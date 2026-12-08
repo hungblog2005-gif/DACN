@@ -1,3 +1,6 @@
 
 /models/phoBERT_output/model/model.safetensors
 /models/random_forest.joblib
+__pycache__/
+*.pyc
+.vscode/
