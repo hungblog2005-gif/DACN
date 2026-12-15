@@ -173,3 +173,46 @@ def extract_features_from_dataframe(df: pd.DataFrame, url_col: str = 'url') -> p
         feat_df['label'] = df['label'].apply(lambda x: 1 if str(x).strip().lower() == 'phishing' else 0)
         
     return feat_df
+
+
+def extract_url_text_signals(raw_url: str) -> dict:
+    """
+    Trích xuất đặc trưng phân loại (tld) và văn bản (url_tokens, dom_ngrams)
+    từ chuỗi URL gốc để khai thác sức mạnh xử lý text/categorical của CatBoost.
+    """
+    u = str(raw_url).strip().lower() if raw_url is not None else ''
+    scheme_stripped = re.sub(r'^[a-zA-Z]+://', '', u)
+    parsed = urlparse('http://' + scheme_stripped)
+    domain = parsed.netloc or (scheme_stripped.split('/')[0] if scheme_stripped else '')
+    parts = domain.split('.')
+    tld = parts[-1] if len(parts) > 1 and parts[-1] else 'none'
+
+    tokens = [t for t in re.split(r'[^a-z0-9]+', scheme_stripped) if t]
+    url_tokens = ' '.join(tokens) if tokens else 'empty'
+
+    clean_dom = f'^{domain}$'
+    ngrams = [
+        clean_dom[i:i + n]
+        for n in (3, 4)
+        for i in range(max(0, len(clean_dom) - n + 1))
+    ]
+    dom_ngrams = ' '.join(ngrams) if ngrams else 'empty'
+
+    return {
+        'tld': tld,
+        'url_tokens': url_tokens,
+        'dom_ngrams': dom_ngrams,
+    }
+
+
+def extract_catboost_features_from_dataframe(df: pd.DataFrame, url_col: str = 'url') -> pd.DataFrame:
+    """
+    Trích xuất đồng thời 33 đặc trưng số và 3 đặc trưng categorical/text cho CatBoost.
+    """
+    feat_df = extract_features_from_dataframe(df, url_col=url_col)
+    text_records = [extract_url_text_signals(u) for u in df[url_col]]
+    text_df = pd.DataFrame(text_records)
+    for col in ('tld', 'url_tokens', 'dom_ngrams'):
+        feat_df[col] = text_df[col].values
+    return feat_df
+
