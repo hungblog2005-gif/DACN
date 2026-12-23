@@ -1,15 +1,16 @@
 """Evaluate a trained PhoBERT URL classifier on the official test split.
 
 Run from the repository root:
-    python src/phoBERT/test_phobert.py
+    python tests/test_phobert.py
 
-If the model was trained in Colab, download its model folder and place it at
-models/phobert, or pass the folder path with --model-dir.
+If the model was trained in Colab, download its model folder and pass its path
+with --model-dir.
 """
 from __future__ import annotations
 
 import argparse
 import json
+import sys
 from pathlib import Path
 from typing import Any
 
@@ -34,13 +35,17 @@ except ImportError as exc:
         "pip install torch transformers sentencepiece scikit-learn pandas"
     ) from exc
 
-if __package__:
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+PHOBERT_SOURCE_DIR = PROJECT_ROOT / "src" / "phoBERT"
+
+if __package__ == "phoBERT":
     from . import training_config
 else:
+    if str(PHOBERT_SOURCE_DIR) not in sys.path:
+        sys.path.insert(0, str(PHOBERT_SOURCE_DIR))
     import training_config
 
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_MODEL_DIR = PROJECT_ROOT / "models" / "phoBERT_output" / "model"
 DEFAULT_DATA_DIR = (
     PROJECT_ROOT / "data" / "PhishVN_v3.1.0_open" / "data" / "splits"
@@ -150,6 +155,27 @@ def collate_batch(features: list[dict[str, Any]], tokenizer: Any) -> dict[str, t
     return batch
 
 
+def print_table(headers: list[str], rows: list[list[str]], heading: str) -> None:
+    widths = [
+        max(len(headers[index]), *(len(row[index]) for row in rows))
+        for index in range(len(headers))
+    ]
+    separator = "+-" + "-+-".join("-" * width for width in widths) + "-+"
+
+    def format_row(row: list[str]) -> str:
+        return "| " + " | ".join(
+            value.ljust(width) for value, width in zip(row, widths)
+        ) + " |"
+
+    print(f"\n{heading}:")
+    print(separator)
+    print(format_row(headers))
+    print(separator)
+    for row in rows:
+        print(format_row(row))
+    print(separator)
+
+
 def main() -> None:
     args = parse_args()
     if not args.model_dir.is_dir():
@@ -249,18 +275,43 @@ def main() -> None:
     )
     test_frame.to_csv(args.predictions_out, index=False, encoding="utf-8-sig")
 
-    print(f"Device: {device}")
-    print(f"Accuracy: {metrics['accuracy']:.4f}")
-    print(f"Precision (phishing): {metrics['precision_phishing']:.4f}")
-    print(f"Recall (phishing): {metrics['recall_phishing']:.4f}")
-    print(f"F1 (phishing): {metrics['f1_phishing']:.4f}")
-    print(f"ROC-AUC: {metrics['roc_auc']:.4f}")
-    print(
-        "Confusion matrix [benign, phishing]: "
-        f"{metrics['confusion_matrix_labels_benign_phishing']}"
+    print_table(
+        ["Metric", "Value"],
+        [
+            ["Device", str(device)],
+            ["Rows", f"{metrics['rows']:,}"],
+            ["Benign", f"{metrics['class_counts']['benign']:,}"],
+            ["Phishing", f"{metrics['class_counts']['phishing']:,}"],
+            ["Threshold", f"{metrics['threshold']:.4f}"],
+            ["Accuracy", f"{metrics['accuracy']:.4f}"],
+            ["Precision (phishing)", f"{metrics['precision_phishing']:.4f}"],
+            ["Recall (phishing)", f"{metrics['recall_phishing']:.4f}"],
+            ["F1 (phishing)", f"{metrics['f1_phishing']:.4f}"],
+            ["ROC-AUC", f"{metrics['roc_auc']:.4f}"],
+        ],
+        "PhoBERT test results",
     )
-    print(f"Metrics saved to: {args.metrics_out}")
-    print(f"Predictions saved to: {args.predictions_out}")
+
+    confusion_matrix_values = metrics[
+        "confusion_matrix_labels_benign_phishing"
+    ]
+    print_table(
+        ["Actual / Predicted", "Benign", "Phishing"],
+        [
+            ["Benign", str(confusion_matrix_values[0][0]), str(confusion_matrix_values[0][1])],
+            ["Phishing", str(confusion_matrix_values[1][0]), str(confusion_matrix_values[1][1])],
+        ],
+        "Confusion matrix",
+    )
+
+    print_table(
+        ["Output", "Path"],
+        [
+            ["Metrics", str(args.metrics_out)],
+            ["Predictions", str(args.predictions_out)],
+        ],
+        "Saved outputs",
+    )
 
 
 if __name__ == "__main__":

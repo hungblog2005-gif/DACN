@@ -1,0 +1,54 @@
+{
+  "model_dir": "E:\\DACN\\DACN\\models\\phoBERT_output\\model",
+  "data_file": "E:\\DACN\\DACN\\data\\PhishVN_v3.1.0_open\\data\\splits\\url_test.csv",
+  "rows": 8941,
+  "class_counts": {
+    "benign": 3845,
+    "phishing": 5096
+  },
+  "threshold": 0.5,
+  "max_length": 128,
+  "batch_size": 8,
+  "accuracy": 0.9355776758751817,
+  "precision_phishing": 0.9373065015479877,
+  "recall_phishing": 0.9505494505494505,
+  "f1_phishing": 0.9438815276695246,
+  "roc_auc": 0.9850833566396449,
+  "confusion_matrix_labels_benign_phishing": [
+    [
+      3521,
+      324
+    ],
+    [
+      252,
+      4844
+    ]
+  ],
+  "classification_report": {
+    "benign": {
+      "precision": 0.9332096474953617,
+      "recall": 0.9157347204161248,
+      "f1-score": 0.9243896035704909,
+      "support": 3845.0
+    },
+    "phishing": {
+      "precision": 0.9373065015479877,
+      "recall": 0.9505494505494505,
+      "f1-score": 0.9438815276695246,
+      "support": 5096.0
+    },
+    "accuracy": 0.9355776758751817,
+    "macro avg": {
+      "precision": 0.9352580745216748,
+      "recall": 0.9331420854827877,
+      "f1-score": 0.9341355656200078,
+      "support": 8941.0
+    },
+    "weighted avg": {
+      "precision": 0.9355446847677229,
+      "recall": 0.9355776758751817,
+      "f1-score": 0.935499193684424,
+      "support": 8941.0
+    }
+  }
+}

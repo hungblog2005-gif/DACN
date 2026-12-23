@@ -1,0 +1,48 @@
+{
+  "threshold": 0.55,
+  "metrics": {
+    "rows": 8941,
+    "accuracy": 0.9130969690191254,
+    "precision_phishing": 0.9075297225891678,
+    "recall_phishing": 0.9436813186813187,
+    "f1_phishing": 0.9252525252525252,
+    "roc_auc": 0.9760988755810418,
+    "confusion_matrix_labels_benign_phishing": [
+      [
+        3355,
+        490
+      ],
+      [
+        287,
+        4809
+      ]
+    ],
+    "classification_report": {
+      "benign": {
+        "precision": 0.9211971444261395,
+        "recall": 0.8725617685305592,
+        "f1-score": 0.8962201148657674,
+        "support": 3845.0
+      },
+      "phishing": {
+        "precision": 0.9075297225891678,
+        "recall": 0.9436813186813187,
+        "f1-score": 0.9252525252525252,
+        "support": 5096.0
+      },
+      "accuracy": 0.9130969690191254,
+      "macro avg": {
+        "precision": 0.9143634335076536,
+        "recall": 0.9081215436059389,
+        "f1-score": 0.9107363200591463,
+        "support": 8941.0
+      },
+      "weighted avg": {
+        "precision": 0.9134072795697243,
+        "recall": 0.9130969690191254,
+        "f1-score": 0.9127673873555245,
+        "support": 8941.0
+      }
+    }
+  }
+}
