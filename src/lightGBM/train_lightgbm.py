@@ -172,7 +172,7 @@ def main():
     parser.add_argument("--learning_rate", type=float, default=0.03, help="Tốc độ học")
     parser.add_argument("--num_leaves", type=int, default=95, help="Số lá tối đa mỗi cây")
     parser.add_argument("--scale_pos_weight", type=float, default=1.0, help="Trọng số cân bằng lớp")
-    parser.add_argument("--threshold", type=float, default=0.14, help="Ngưỡng phân loại cân bằng Precision và Recall")
+    parser.add_argument("--threshold", type=float, default=0.44, help="Ngưỡng phân loại cân bằng Precision và Recall")
     parser.add_argument("--early_stopping", type=int, default=80, help="Số vòng dừng sớm")
 
     args = parser.parse_args()

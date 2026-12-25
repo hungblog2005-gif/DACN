@@ -160,7 +160,7 @@ def main():
     parser.add_argument("--depth", type=int, default=7, help="Độ sâu cây")
     parser.add_argument("--l2_leaf_reg", type=float, default=3.0, help="Hệ số điều chuẩn L2")
     parser.add_argument("--scale_pos_weight", type=float, default=1.0, help="Trọng số cân bằng lớp")
-    parser.add_argument("--threshold", type=float, default=0.46, help="Ngưỡng phân loại cân bằng Precision và Recall")
+    parser.add_argument("--threshold", type=float, default=0.625, help="Ngưỡng phân loại cân bằng Precision và Recall")
     parser.add_argument("--early_stopping", type=int, default=0, help="Số vòng dừng sớm (0 = tắt để tránh dừng sớm ở vòng 25)")
 
     args = parser.parse_args()
