@@ -110,7 +110,7 @@ class Scanner:
         for name, artifact in self.artifacts.items():
             try:
                 model = artifact["model"]
-                if name == "LightGBM":
+                if (name in ("LightGBM", "XGBoost", "Random Forest")) and "vec_char" in artifact and "vec_word" in artifact:
                     frame = pd.DataFrame([numeric])[artifact["num_feature_names"]]
                     cleaned = normalize_url_for_features(url).lower()
                     x = hstack([csr_matrix(frame.values), artifact["vec_char"].transform([cleaned]), artifact["vec_word"].transform([cleaned])]).tocsr()

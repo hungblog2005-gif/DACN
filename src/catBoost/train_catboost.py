@@ -155,13 +155,13 @@ def main():
     parser.add_argument("--test", type=str, default="data/Splits/url_test.csv", help="Đường dẫn file test thô")
     parser.add_argument("--output_dir", type=str, default="models", help="Thư mục lưu mô hình")
     parser.add_argument("--reports_dir", type=str, default="reports", help="Thư mục lưu báo cáo metrics")
-    parser.add_argument("--iterations", type=int, default=2000, help="Số vòng lặp tối đa")
-    parser.add_argument("--learning_rate", type=float, default=0.04, help="Tốc độ học")
+    parser.add_argument("--iterations", type=int, default=450, help="Số vòng lặp")
+    parser.add_argument("--learning_rate", type=float, default=0.06, help="Tốc độ học")
     parser.add_argument("--depth", type=int, default=7, help="Độ sâu cây")
-    parser.add_argument("--l2_leaf_reg", type=float, default=5.0, help="Hệ số điều chuẩn L2")
+    parser.add_argument("--l2_leaf_reg", type=float, default=3.0, help="Hệ số điều chuẩn L2")
     parser.add_argument("--scale_pos_weight", type=float, default=1.0, help="Trọng số cân bằng lớp")
-    parser.add_argument("--threshold", type=float, default=0.55, help="Ngưỡng phân loại cân bằng Precision và Recall")
-    parser.add_argument("--early_stopping", type=int, default=100, help="Số vòng dừng sớm")
+    parser.add_argument("--threshold", type=float, default=0.46, help="Ngưỡng phân loại cân bằng Precision và Recall")
+    parser.add_argument("--early_stopping", type=int, default=0, help="Số vòng dừng sớm (0 = tắt để tránh dừng sớm ở vòng 25)")
 
     args = parser.parse_args()
 
@@ -204,7 +204,7 @@ def main():
     )
 
     t0 = time.time()
-    if val_pool is not None:
+    if val_pool is not None and args.early_stopping > 0:
         model.fit(train_pool, eval_set=val_pool, early_stopping_rounds=args.early_stopping)
     else:
         model.fit(train_pool)
