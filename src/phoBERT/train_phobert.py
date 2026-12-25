@@ -218,18 +218,30 @@ def main() -> None:
         row_counts[split_name] = len(labels)
         print(f"Loaded {split_name}: {len(labels):,} URLs", flush=True)
 
+    ta_params = inspect.signature(TrainingArguments).parameters
     # Transformers renamed evaluation_strategy to eval_strategy in newer versions.
     eval_argument = (
         "eval_strategy"
-        if "eval_strategy" in inspect.signature(TrainingArguments).parameters
+        if "eval_strategy" in ta_params
         else "evaluation_strategy"
     )
+    extra_ta_kwargs: dict[str, Any] = {eval_argument: "epoch"}
+    if "warmup_ratio" in ta_params:
+        extra_ta_kwargs["warmup_ratio"] = training_config.WARMUP_RATIO
+    else:
+        steps_per_epoch = max(
+            1,
+            (row_counts["train"] + args.batch_size * args.gradient_accumulation_steps - 1)
+            // (args.batch_size * args.gradient_accumulation_steps),
+        )
+        total_steps = max(1, int(steps_per_epoch * args.epochs))
+        extra_ta_kwargs["warmup_steps"] = max(1, int(total_steps * training_config.WARMUP_RATIO))
+
     training_arguments = TrainingArguments(
         output_dir=str(args.training_out),
         num_train_epochs=args.epochs,
         learning_rate=args.learning_rate,
         weight_decay=args.weight_decay,
-        warmup_ratio=training_config.WARMUP_RATIO,
         lr_scheduler_type=training_config.LR_SCHEDULER_TYPE,
         max_grad_norm=training_config.MAX_GRAD_NORM,
         adam_beta1=training_config.ADAM_BETA1,
@@ -252,7 +264,7 @@ def main() -> None:
         data_seed=args.seed,
         report_to="none",
         dataloader_num_workers=0,
-        **{eval_argument: "epoch"},
+        **extra_ta_kwargs,
     )
     trainer = Trainer(
         model=model,
