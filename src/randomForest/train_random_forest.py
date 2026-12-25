@@ -91,7 +91,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Train Random Forest Hybrid on PhishVN splits.")
     parser.add_argument("--data-dir", type=Path, default=DEFAULT_DATA_DIR)
     parser.add_argument("--n-estimators", type=int, default=400)
-    parser.add_argument("--threshold", type=float, default=0.54)
+    parser.add_argument("--threshold", type=float, default=0.655)
     parser.add_argument("--model-out", type=Path, default=DEFAULT_MODEL_OUT)
     args = parser.parse_args()
 
@@ -115,9 +115,9 @@ def main() -> None:
     t0 = time.time()
     model = RandomForestClassifier(
         n_estimators=args.n_estimators,
-        max_depth=None,
-        min_samples_split=2,
-        min_samples_leaf=1,
+        max_depth=30,
+        min_samples_split=6,
+        min_samples_leaf=3,
         max_features="sqrt",
         n_jobs=-1,
         random_state=42,

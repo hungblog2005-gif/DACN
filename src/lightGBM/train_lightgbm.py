@@ -168,12 +168,12 @@ def main():
     parser.add_argument("--test", type=str, default="data/Splits/url_test.csv", help="Đường dẫn file test")
     parser.add_argument("--output_dir", type=str, default="models", help="Thư mục lưu mô hình")
     parser.add_argument("--reports_dir", type=str, default="reports", help="Thư mục lưu báo cáo metrics")
-    parser.add_argument("--n_estimators", type=int, default=1500, help="Số cây tối đa")
-    parser.add_argument("--learning_rate", type=float, default=0.03, help="Tốc độ học")
-    parser.add_argument("--num_leaves", type=int, default=95, help="Số lá tối đa mỗi cây")
+    parser.add_argument("--n_estimators", type=int, default=400, help="Số cây tối đa")
+    parser.add_argument("--learning_rate", type=float, default=0.04, help="Tốc độ học")
+    parser.add_argument("--num_leaves", type=int, default=47, help="Số lá tối đa mỗi cây")
     parser.add_argument("--scale_pos_weight", type=float, default=1.0, help="Trọng số cân bằng lớp")
-    parser.add_argument("--threshold", type=float, default=0.44, help="Ngưỡng phân loại cân bằng Precision và Recall")
-    parser.add_argument("--early_stopping", type=int, default=80, help="Số vòng dừng sớm")
+    parser.add_argument("--threshold", type=float, default=0.55, help="Ngưỡng phân loại cân bằng Precision và Recall")
+    parser.add_argument("--early_stopping", type=int, default=0, help="Số vòng dừng sớm (0 = tắt)")
 
     args = parser.parse_args()
 
@@ -213,12 +213,12 @@ def main():
         learning_rate=args.learning_rate,
         num_leaves=args.num_leaves,
         max_depth=-1,
-        min_child_samples=20,
+        min_child_samples=35,
         subsample=0.85,
         subsample_freq=1,
         colsample_bytree=0.70,
-        reg_alpha=0.3,
-        reg_lambda=1.5,
+        reg_alpha=1.0,
+        reg_lambda=5.0,
         scale_pos_weight=args.scale_pos_weight,
         metric='auc',
         random_state=42,
@@ -227,7 +227,7 @@ def main():
     )
 
     t0 = time.time()
-    if X_val is not None:
+    if X_val is not None and args.early_stopping > 0:
         fit_kwargs = {
             'callbacks': [
                 lgb.early_stopping(args.early_stopping, verbose=False),
@@ -251,7 +251,7 @@ def main():
     splits_metrics = {
         'train': evaluate_lightgbm_split(model, X_train, y_train, "train", args.threshold),
     }
-    if X_val is not None:
+    if X_val is not None and args.early_stopping > 0:
         splits_metrics['val'] = evaluate_lightgbm_split(model, X_val, y_val, "val", args.threshold)
     if X_test is not None:
         splits_metrics['test'] = evaluate_lightgbm_split(model, X_test, y_test, "test", args.threshold)
