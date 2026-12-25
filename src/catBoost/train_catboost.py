@@ -155,13 +155,13 @@ def main():
     parser.add_argument("--test", type=str, default="data/Splits/url_test.csv", help="Đường dẫn file test thô")
     parser.add_argument("--output_dir", type=str, default="models", help="Thư mục lưu mô hình")
     parser.add_argument("--reports_dir", type=str, default="reports", help="Thư mục lưu báo cáo metrics")
-    parser.add_argument("--iterations", type=int, default=1500, help="Số vòng lặp tối đa")
-    parser.add_argument("--learning_rate", type=float, default=0.03, help="Tốc độ học")
-    parser.add_argument("--depth", type=int, default=6, help="Độ sâu cây")
-    parser.add_argument("--l2_leaf_reg", type=float, default=15.0, help="Hệ số điều chuẩn L2")
-    parser.add_argument("--scale_pos_weight", type=float, default=0.85, help="Trọng số cân bằng lớp")
-    parser.add_argument("--threshold", type=float, default=0.527, help="Ngưỡng phân loại cân bằng Precision & Recall")
-    parser.add_argument("--early_stopping", type=int, default=80, help="Số vòng dừng sớm")
+    parser.add_argument("--iterations", type=int, default=2000, help="Số vòng lặp tối đa")
+    parser.add_argument("--learning_rate", type=float, default=0.04, help="Tốc độ học")
+    parser.add_argument("--depth", type=int, default=7, help="Độ sâu cây")
+    parser.add_argument("--l2_leaf_reg", type=float, default=5.0, help="Hệ số điều chuẩn L2")
+    parser.add_argument("--scale_pos_weight", type=float, default=1.0, help="Trọng số cân bằng lớp")
+    parser.add_argument("--threshold", type=float, default=0.55, help="Ngưỡng phân loại cân bằng Precision và Recall")
+    parser.add_argument("--early_stopping", type=int, default=100, help="Số vòng dừng sớm")
 
     args = parser.parse_args()
 
@@ -197,7 +197,7 @@ def main():
         l2_leaf_reg=args.l2_leaf_reg,
         scale_pos_weight=args.scale_pos_weight,
         loss_function='Logloss',
-        eval_metric='Logloss',
+        eval_metric='AUC',
         random_seed=42,
         thread_count=-1,
         verbose=100,

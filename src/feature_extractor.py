@@ -8,7 +8,7 @@ Bao gồm:
 
 import math
 import re
-from urllib.parse import urlparse
+from urllib.parse import unquote, urlparse
 import pandas as pd
 import numpy as np
 
@@ -44,14 +44,26 @@ def calculate_entropy(text: str) -> float:
     return -sum((cnt / length) * math.log2(cnt / length) for cnt in char_counts.values())
 
 
+def normalize_url_for_features(raw_url: str) -> str:
+    """
+    Chuẩn hóa URL trước khi trích xuất đặc trưng để loại bỏ collection artefacts:
+    - Bỏ scheme (http://, https://...)
+    - Giải mã phần trăm (%C3%A1 -> á)
+    - Bỏ tiền tố www. để tránh thiên lệch nguồn dữ liệu (chongluadao vs tranco)
+    """
+    u = str(raw_url).strip() if raw_url is not None else ''
+    u = re.sub(r'^[a-zA-Z]+://', '', u)
+    u = unquote(u)
+    u = re.sub(r'^www\.', '', u, flags=re.IGNORECASE)
+    return u
+
+
 def extract_url_features_single(raw_url: str) -> dict:
     """
     Trích xuất vector 33 đặc trưng từ 1 URL duy nhất.
     """
-    u = str(raw_url).strip() if raw_url is not None else ''
-    
-    # 1. Loại bỏ scheme (http://, https://, ftp://...)
-    scheme_stripped = re.sub(r'^[a-zA-Z]+://', '', u)
+    # 1. Chuẩn hóa URL (bỏ scheme, giải mã %XX, bỏ tiền tố www.)
+    scheme_stripped = normalize_url_for_features(raw_url)
     
     # 2. Phân tích thành phần URL
     parsed = urlparse('http://' + scheme_stripped)
@@ -180,8 +192,7 @@ def extract_url_text_signals(raw_url: str) -> dict:
     Trích xuất đặc trưng phân loại (tld) và văn bản (url_tokens, dom_ngrams)
     từ chuỗi URL gốc để khai thác sức mạnh xử lý text/categorical của CatBoost.
     """
-    u = str(raw_url).strip().lower() if raw_url is not None else ''
-    scheme_stripped = re.sub(r'^[a-zA-Z]+://', '', u)
+    scheme_stripped = normalize_url_for_features(raw_url).lower()
     parsed = urlparse('http://' + scheme_stripped)
     domain = parsed.netloc or (scheme_stripped.split('/')[0] if scheme_stripped else '')
     parts = domain.split('.')

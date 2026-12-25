@@ -14,8 +14,9 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from src.feature_extractor import extract_url_features_single, extract_url_text_signals
+from src.feature_extractor import extract_url_features_single, extract_url_text_signals, normalize_url_for_features
 from src.train import verify_whitelist
+from domain_info import capture_screenshot, compute_risk_assessment, gather_domain_info
 import joblib
 import pandas as pd
 from scipy.sparse import csr_matrix, hstack
@@ -71,12 +72,34 @@ class Scanner:
         self.artifacts = {}
         self.errors = {}
         self.pho = None
+        self.pho_checked = False
         for name, filename in [("XGBoost","phishing_pipeline.joblib"), ("Random Forest","random_forest.joblib"), ("LightGBM","lightgbm_pipeline.joblib"), ("CatBoost","catboost_pipeline.joblib")]:
             try:
                 self.artifacts[name] = joblib.load(ROOT / "models" / filename)
             except Exception as exc:
                 self.errors[name] = str(exc)
                 print(name, "unavailable:", exc, flush=True)
+        self._load_phobert_once()
+
+    def _load_phobert_once(self):
+        if self.pho_checked:
+            return
+        self.pho_checked = True
+        path = ROOT / "models/phoBERT_output/model"
+        if not (path / "model.safetensors").is_file() and not (path / "pytorch_model.bin").is_file():
+            self.errors["PhoBERT"] = "Missing model.safetensors/pytorch_model.bin"
+            print("PhoBERT unavailable: missing model weights in", path, flush=True)
+            return
+        try:
+            import torch
+            from transformers import AutoTokenizer, AutoModelForSequenceClassification
+            tokenizer = AutoTokenizer.from_pretrained(path, local_files_only=True)
+            model = AutoModelForSequenceClassification.from_pretrained(path, local_files_only=True)
+            model.eval()
+            self.pho = (torch, tokenizer, model)
+        except Exception as exc:
+            self.errors["PhoBERT"] = str(exc)
+            print("PhoBERT unavailable:", exc, flush=True)
 
     def scan(self, url):
         trusted, reason = verify_whitelist(url)
@@ -89,8 +112,7 @@ class Scanner:
                 model = artifact["model"]
                 if name == "LightGBM":
                     frame = pd.DataFrame([numeric])[artifact["num_feature_names"]]
-                    import re
-                    cleaned = re.sub(r"^[a-zA-Z]+://", "", url).lower()
+                    cleaned = normalize_url_for_features(url).lower()
                     x = hstack([csr_matrix(frame.values), artifact["vec_char"].transform([cleaned]), artifact["vec_word"].transform([cleaned])]).tocsr()
                 else:
                     row = dict(numeric)
@@ -105,23 +127,16 @@ class Scanner:
             except Exception as exc:
                 print(name, "prediction error:", exc, flush=True)
                 failed.append(name)
-        try:
-            import torch
-            from transformers import AutoTokenizer, AutoModelForSequenceClassification
-            if self.pho is None:
-                path = ROOT / "models/phoBERT_output/model"
-                tokenizer = AutoTokenizer.from_pretrained(path, local_files_only=True)
-                model = AutoModelForSequenceClassification.from_pretrained(path, local_files_only=True)
-                model.eval()
-                self.pho = tokenizer, model
-            tokenizer, model = self.pho
-            inputs = tokenizer(url, return_tensors="pt", truncation=True, max_length=128)
-            with torch.no_grad():
-                prob = float(torch.softmax(model(**inputs).logits, dim=-1)[0, 1])
-            scores.append({"name": "PhoBERT", "probability": round(prob * 100, 2)})
-        except Exception as exc:
-            print("PhoBERT unavailable:", exc, flush=True)
-            failed.append("PhoBERT")
+        if self.pho is not None:
+            try:
+                torch, tokenizer, model = self.pho
+                inputs = tokenizer(url, return_tensors="pt", truncation=True, max_length=128)
+                with torch.no_grad():
+                    prob = float(torch.softmax(model(**inputs).logits, dim=-1)[0, 1])
+                scores.append({"name": "PhoBERT", "probability": round(prob * 100, 2)})
+            except Exception as exc:
+                print("PhoBERT prediction error:", exc, flush=True)
+                failed.append("PhoBERT")
         if not scores:
             raise RuntimeError("Không có mô hình khả dụng.")
         score = weighted_score(scores)
@@ -211,6 +226,19 @@ class Handler(BaseHTTPRequestHandler):
                 with connect() as db:
                     db.execute("INSERT INTO scans(user_id,url,score,level,details,created) VALUES(?,?,?,?,?,?)", (user["id"],url,result["score"],result["level"],json.dumps(result),time.time()))
                 return self.reply(200, {"url": url, **result})
+            if self.path == "/inspect":
+                url = validate_url(data.get("url"))
+                info = gather_domain_info(url)
+                ml_score = data.get("ml_score")
+                trusted = bool(data.get("trusted", False))
+                assessment = None
+                if isinstance(ml_score, (int, float)):
+                    assessment = compute_risk_assessment(url, ml_score, trusted, info, extract_url_features_single(url))
+                return self.reply(200, {"url": url, **info, "assessment": assessment})
+            if self.path == "/screenshot":
+                url = validate_url(data.get("url"))
+                shot = capture_screenshot(url)
+                return self.reply(200, {"url": url, **shot})
             self.reply(404, {"error": "Không tìm thấy."})
         except (ValueError, TypeError, json.JSONDecodeError) as exc:
             self.reply(400, {"error": str(exc)})
@@ -220,5 +248,6 @@ class Handler(BaseHTTPRequestHandler):
 
 if __name__ == "__main__":
     init_db()
+    scanner = Scanner()
     print("API listening on http://127.0.0.1:8000", flush=True)
     ThreadingHTTPServer(("127.0.0.1", 8000), Handler).serve_forever()

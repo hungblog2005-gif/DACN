@@ -33,7 +33,11 @@ PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(_
 if PROJECT_ROOT not in sys.path:
     sys.path.insert(0, PROJECT_ROOT)
 
-from src.feature_extractor import extract_features_from_dataframe, extract_url_features_single
+from src.feature_extractor import (
+    extract_features_from_dataframe,
+    extract_url_features_single,
+    normalize_url_for_features,
+)
 from src.train import TRUSTED_ROOT_DOMAINS, resolve_path, verify_whitelist
 
 try:
@@ -45,8 +49,8 @@ except ImportError:
 
 
 def strip_url_scheme(urls) -> list[str]:
-    """Loại bỏ tiền tố scheme (http://, https://...) và chuẩn hóa chữ thường."""
-    return [re.sub(r'^[a-zA-Z]+://', '', str(u).strip().lower()) for u in urls]
+    """Chuẩn hóa URL (bỏ scheme, giải mã %XX, bỏ tiền tố www., chữ thường)."""
+    return [normalize_url_for_features(u).lower() for u in urls]
 
 
 def load_numeric_split(file_path: str, split_name: str):
@@ -164,12 +168,12 @@ def main():
     parser.add_argument("--test", type=str, default="data/Splits/url_test.csv", help="Đường dẫn file test")
     parser.add_argument("--output_dir", type=str, default="models", help="Thư mục lưu mô hình")
     parser.add_argument("--reports_dir", type=str, default="reports", help="Thư mục lưu báo cáo metrics")
-    parser.add_argument("--n_estimators", type=int, default=2000, help="Số cây tối đa")
-    parser.add_argument("--learning_rate", type=float, default=0.02, help="Tốc độ học")
-    parser.add_argument("--num_leaves", type=int, default=63, help="Số lá tối đa mỗi cây")
-    parser.add_argument("--scale_pos_weight", type=float, default=0.90, help="Trọng số cân bằng lớp")
-    parser.add_argument("--threshold", type=float, default=0.51, help="Ngưỡng phân loại cân bằng Precision & Recall")
-    parser.add_argument("--early_stopping", type=int, default=100, help="Số vòng dừng sớm")
+    parser.add_argument("--n_estimators", type=int, default=1500, help="Số cây tối đa")
+    parser.add_argument("--learning_rate", type=float, default=0.03, help="Tốc độ học")
+    parser.add_argument("--num_leaves", type=int, default=95, help="Số lá tối đa mỗi cây")
+    parser.add_argument("--scale_pos_weight", type=float, default=1.0, help="Trọng số cân bằng lớp")
+    parser.add_argument("--threshold", type=float, default=0.14, help="Ngưỡng phân loại cân bằng Precision và Recall")
+    parser.add_argument("--early_stopping", type=int, default=80, help="Số vòng dừng sớm")
 
     args = parser.parse_args()
 
@@ -185,8 +189,8 @@ def main():
     num_feature_names = list(X_train_num.columns)
 
     print("\n[+] Đang xây dựng từ vựng Char N-gram & Word Token TF-IDF trên tập Train...")
-    vec_char = TfidfVectorizer(analyzer='char_wb', ngram_range=(3, 5), max_features=1200, sublinear_tf=True)
-    vec_word = TfidfVectorizer(analyzer='word', token_pattern=r'[a-z0-9]{2,}', ngram_range=(1, 2), max_features=600, sublinear_tf=True)
+    vec_char = TfidfVectorizer(analyzer='char_wb', ngram_range=(2, 5), max_features=3000, sublinear_tf=True, min_df=3)
+    vec_word = TfidfVectorizer(analyzer='word', token_pattern=r'[a-z0-9]{2,}', ngram_range=(1, 2), max_features=1200, sublinear_tf=True, min_df=3)
 
     x_tr_char = vec_char.fit_transform(train_urls)
     x_tr_word = vec_word.fit_transform(train_urls)
@@ -209,14 +213,14 @@ def main():
         learning_rate=args.learning_rate,
         num_leaves=args.num_leaves,
         max_depth=-1,
-        min_child_samples=25,
+        min_child_samples=20,
         subsample=0.85,
         subsample_freq=1,
         colsample_bytree=0.70,
-        reg_alpha=1.0,
-        reg_lambda=8.0,
+        reg_alpha=0.3,
+        reg_lambda=1.5,
         scale_pos_weight=args.scale_pos_weight,
-        metric=['binary_logloss', 'auc'],
+        metric='auc',
         random_state=42,
         n_jobs=-1,
         verbose=-1,

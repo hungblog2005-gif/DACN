@@ -46,7 +46,12 @@ else:
     import training_config
 
 
+import sys
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+from src.feature_extractor import normalize_url_for_features
+
 DEFAULT_DATA_DIR = (
     PROJECT_ROOT / "data" / "PhishVN_v3.1.0_open" / "data" / "splits"
 )
@@ -129,7 +134,8 @@ def load_split(data_dir: Path, split_name: str) -> tuple[list[str], list[int]]:
     if len(set(labels)) < 2:
         raise ValueError(f"Split '{split_name}' must contain both classes: {path}")
 
-    return frame["url"].astype(str).tolist(), labels
+    normalized_urls = [normalize_url_for_features(u) for u in frame["url"].astype(str).tolist()]
+    return normalized_urls, labels
 
 
 def tokenize_split(
@@ -263,6 +269,9 @@ def main() -> None:
         flush=True,
     )
     train_result = trainer.train()
+    train_eval_metrics = trainer.evaluate(
+        eval_dataset=datasets["train"], metric_key_prefix="train_eval"
+    )
     validation_metrics = trainer.evaluate(
         eval_dataset=datasets["validation"], metric_key_prefix="validation"
     )
@@ -296,6 +305,7 @@ def main() -> None:
         "seed": args.seed,
         "rows": row_counts,
         "train": train_result.metrics,
+        "train_eval": train_eval_metrics,
         "validation": validation_metrics,
         "test": test_metrics,
     }
@@ -306,10 +316,15 @@ def main() -> None:
 
     print(f"Model and tokenizer saved to: {args.model_out}")
     print(f"Metrics saved to: {args.metrics_out}")
-    print("Test metrics:")
-    for name, value in test_metrics.items():
-        if isinstance(value, (int, float)):
-            print(f"  {name}: {value:.4f}")
+    for split_label, split_data in (
+        ("Train", train_eval_metrics),
+        ("Validation", validation_metrics),
+        ("Test", test_metrics),
+    ):
+        print(f"{split_label} metrics:")
+        for name, value in split_data.items():
+            if isinstance(value, (int, float)):
+                print(f"  {name}: {value:.4f}")
 
 
 if __name__ == "__main__":

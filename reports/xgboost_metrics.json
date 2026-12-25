@@ -1,0 +1,156 @@
+{
+  "threshold": 0.595,
+  "best_iteration": 145,
+  "splits": {
+    "train": {
+      "rows": 36909,
+      "class_counts": {
+        "benign": 11004,
+        "phishing": 25905
+      },
+      "threshold": 0.595,
+      "accuracy": 0.8859627733073234,
+      "precision_phishing": 0.8964622469117755,
+      "recall_phishing": 0.946882841150357,
+      "f1_phishing": 0.9209829725721366,
+      "roc_auc": 0.9427006048790947,
+      "confusion_matrix_labels_benign_phishing": [
+        [
+          8171,
+          2833
+        ],
+        [
+          1376,
+          24529
+        ]
+      ],
+      "classification_report": {
+        "benign": {
+          "precision": 0.8558709542264585,
+          "recall": 0.7425481643038895,
+          "f1-score": 0.7951924480560557,
+          "support": 11004.0
+        },
+        "phishing": {
+          "precision": 0.8964622469117755,
+          "recall": 0.946882841150357,
+          "f1-score": 0.9209829725721366,
+          "support": 25905.0
+        },
+        "accuracy": 0.8859627733073234,
+        "macro avg": {
+          "precision": 0.876166600569117,
+          "recall": 0.8447155027271233,
+          "f1-score": 0.8580877103140961,
+          "support": 36909.0
+        },
+        "weighted avg": {
+          "precision": 0.8843604130850874,
+          "recall": 0.8859627733073234,
+          "f1-score": 0.8834799534772017,
+          "support": 36909.0
+        }
+      }
+    },
+    "val": {
+      "rows": 7266,
+      "class_counts": {
+        "benign": 1561,
+        "phishing": 5705
+      },
+      "threshold": 0.595,
+      "accuracy": 0.8268648499862372,
+      "precision_phishing": 0.887977665328913,
+      "recall_phishing": 0.8920245398773006,
+      "f1_phishing": 0.8899965022735222,
+      "roc_auc": 0.8714990334630097,
+      "confusion_matrix_labels_benign_phishing": [
+        [
+          919,
+          642
+        ],
+        [
+          616,
+          5089
+        ]
+      ],
+      "classification_report": {
+        "benign": {
+          "precision": 0.5986970684039088,
+          "recall": 0.5887251761691223,
+          "f1-score": 0.5936692506459949,
+          "support": 1561.0
+        },
+        "phishing": {
+          "precision": 0.887977665328913,
+          "recall": 0.8920245398773006,
+          "f1-score": 0.8899965022735222,
+          "support": 5705.0
+        },
+        "accuracy": 0.8268648499862372,
+        "macro avg": {
+          "precision": 0.7433373668664109,
+          "recall": 0.7403748580232115,
+          "f1-score": 0.7418328764597586,
+          "support": 7266.0
+        },
+        "weighted avg": {
+          "precision": 0.8258297143517686,
+          "recall": 0.8268648499862372,
+          "f1-score": 0.8263346746117316,
+          "support": 7266.0
+        }
+      }
+    },
+    "test": {
+      "rows": 8941,
+      "class_counts": {
+        "benign": 3845,
+        "phishing": 5096
+      },
+      "threshold": 0.595,
+      "accuracy": 0.9066099988815569,
+      "precision_phishing": 0.8872932194146519,
+      "recall_phishing": 0.9578100470957613,
+      "f1_phishing": 0.9212041143719921,
+      "roc_auc": 0.9596136494009427,
+      "confusion_matrix_labels_benign_phishing": [
+        [
+          3225,
+          620
+        ],
+        [
+          215,
+          4881
+        ]
+      ],
+      "classification_report": {
+        "benign": {
+          "precision": 0.9375,
+          "recall": 0.8387516254876463,
+          "f1-score": 0.8853809196980096,
+          "support": 3845.0
+        },
+        "phishing": {
+          "precision": 0.8872932194146519,
+          "recall": 0.9578100470957613,
+          "f1-score": 0.9212041143719921,
+          "support": 5096.0
+        },
+        "accuracy": 0.9066099988815569,
+        "macro avg": {
+          "precision": 0.912396609707326,
+          "recall": 0.8982808362917039,
+          "f1-score": 0.9032925170350008,
+          "support": 8941.0
+        },
+        "weighted avg": {
+          "precision": 0.9088842127432128,
+          "recall": 0.9066099988815569,
+          "f1-score": 0.9057986582125621,
+          "support": 8941.0
+        }
+      }
+    }
+  }
+}

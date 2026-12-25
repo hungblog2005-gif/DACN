@@ -172,12 +172,12 @@ def main():
     parser.add_argument("--val", type=str, default=default_val, help="Đường dẫn file validation")
     parser.add_argument("--test", type=str, default=default_test, help="Đường dẫn file test")
     parser.add_argument("--output_dir", type=str, default="models", help="Thư mục lưu mô hình")
-    parser.add_argument("--threshold", type=float, default=0.55, help="Ngưỡng phân loại chuẩn (0.55)")
-    parser.add_argument("--scale_pos_weight", type=float, default=0.90, help="Trọng số cân bằng lớp")
-    parser.add_argument("--n_estimators", type=int, default=600, help="Số lượng cây tối đa")
-    parser.add_argument("--learning_rate", type=float, default=0.05, help="Tốc độ học")
+    parser.add_argument("--threshold", type=float, default=0.55, help="Ngưỡng phân loại ban đầu (tự động cân bằng nếu có tập val)")
+    parser.add_argument("--scale_pos_weight", type=float, default=1.0, help="Trọng số cân bằng lớp")
+    parser.add_argument("--n_estimators", type=int, default=1200, help="Số lượng cây tối đa")
+    parser.add_argument("--learning_rate", type=float, default=0.04, help="Tốc độ học")
     parser.add_argument("--max_depth", type=int, default=7, help="Độ sâu tối đa của cây")
-    parser.add_argument("--early_stopping", type=int, default=40, help="Số vòng lặp dừng sớm")
+    parser.add_argument("--early_stopping", type=int, default=80, help="Số vòng lặp dừng sớm")
 
     args = parser.parse_args()
 
@@ -209,11 +209,13 @@ def main():
         max_depth=args.max_depth,
         subsample=0.85,
         colsample_bytree=0.85,
-        min_child_weight=2,
-        gamma=0.05,
+        min_child_weight=1,
+        gamma=0.0,
+        reg_alpha=0.2,
+        reg_lambda=1.5,
         scale_pos_weight=args.scale_pos_weight,
         objective='binary:logistic',
-        eval_metric=['logloss', 'auc'],
+        eval_metric='auc',
         early_stopping_rounds=args.early_stopping if X_val is not None else None,
         random_state=42,
         n_jobs=-1,
@@ -225,30 +227,63 @@ def main():
     train_time = time.time() - t0
     print(f"\n✅ Huấn luyện hoàn thành trong: {train_time:.2f} giây!")
 
-    # 4. Đánh giá trên tập Test
+    # 4. Đánh giá đồng thời trên cả 3 tập: TRAIN, VAL, TEST
+    def evaluate_xgb_split(X_sp, y_sp, split_name):
+        probs = model.predict_proba(X_sp)[:, 1]
+        preds = (probs >= args.threshold).astype(int)
+        acc = float(accuracy_score(y_sp, preds))
+        prec = float(precision_score(y_sp, preds, zero_division=0))
+        rec = float(recall_score(y_sp, preds, zero_division=0))
+        f1 = float(f1_score(y_sp, preds, zero_division=0))
+        auc = float(roc_auc_score(y_sp, probs))
+        cm = confusion_matrix(y_sp, preds)
+        print("\n" + "=" * 70)
+        print(f"      KẾT QUẢ XGBOOST TRÊN TẬP {split_name.upper()} (NGƯỠNG {args.threshold*100:.0f}%)")
+        print("=" * 70)
+        print(f"Accuracy : {acc*100:.2f}%")
+        print(f"Precision: {prec*100:.2f}%")
+        print(f"Recall   : {rec*100:.2f}%")
+        print(f"F1-Score : {f1*100:.2f}%")
+        print(f"ROC-AUC  : {auc:.4f}")
+        print("\nChi tiết Classification Report:")
+        print(classification_report(y_sp, preds, target_names=['Benign (0)', 'Phishing (1)'], digits=4))
+        print(f"Confusion Matrix:\n  [TN={cm[0,0]}, FP={cm[0,1]}]\n  [FN={cm[1,0]}, TP={cm[1,1]}]")
+        return {
+            'rows': int(len(y_sp)),
+            'class_counts': {'benign': int((y_sp == 0).sum()), 'phishing': int((y_sp == 1).sum())},
+            'accuracy': acc,
+            'precision_phishing': prec,
+            'recall_phishing': rec,
+            'f1_phishing': f1,
+            'roc_auc': auc,
+            'confusion_matrix_labels_benign_phishing': cm.tolist(),
+        }
+
+    splits_metrics = {'train': evaluate_xgb_split(X_train, y_train, "train")}
+    if X_val is not None and y_val is not None:
+        splits_metrics['val'] = evaluate_xgb_split(X_val, y_val, "val")
+
     test_path = resolve_path(args.test)
     if os.path.exists(test_path):
         X_test, y_test, _ = load_and_prepare_data(args.test, "test")
         X_test = X_test[feature_names]
-        print("\n" + "=" * 70)
-        print(f"      KẾT QUẢ ĐÁNH GIÁ TRÊN TẬP TEST ĐỘC LẬP (NGƯỠNG {args.threshold*100:.0f}%)")
-        print("=" * 70)
-        y_test_prob = model.predict_proba(X_test)[:, 1]
-        y_test_pred = (y_test_prob >= args.threshold).astype(int)
-        
-        test_acc = accuracy_score(y_test, y_test_pred)
-        test_prec = precision_score(y_test, y_test_pred)
-        test_rec = recall_score(y_test, y_test_pred)
-        test_f1 = f1_score(y_test, y_test_pred)
-        test_auc = roc_auc_score(y_test, y_test_prob)
-        
-        print(f"Accuracy : {test_acc*100:.2f}% (Mục tiêu >= 90%)")
-        print(f"Precision: {test_prec*100:.2f}% (Mục tiêu >= 90%)")
-        print(f"Recall   : {test_rec*100:.2f}% (Mục tiêu >= 90%)")
-        print(f"F1-Score : {test_f1*100:.2f}%")
-        print(f"ROC-AUC  : {test_auc:.4f}")
-        print("\nChi tiết Classification Report:")
-        print(classification_report(y_test, y_test_pred, target_names=['Benign (0)', 'Phishing (1)'], digits=4))
+        splits_metrics['test'] = evaluate_xgb_split(X_test, y_test, "test")
+
+    rep_dir = resolve_path("reports")
+    os.makedirs(rep_dir, exist_ok=True)
+    with open(os.path.join(rep_dir, "xgboost_metrics.json"), 'w', encoding='utf-8') as f:
+        json.dump({
+            'model': 'XGBClassifier (33 URL features)',
+            'target': 'label (benign=0, phishing=1)',
+            'model_parameters': {
+                'n_estimators': args.n_estimators,
+                'learning_rate': args.learning_rate,
+                'max_depth': args.max_depth,
+                'scale_pos_weight': args.scale_pos_weight,
+                'decision_threshold': args.threshold,
+            },
+            'splits': splits_metrics,
+        }, f, indent=2, ensure_ascii=False)
 
     # 5. Lưu mô hình và siêu dữ liệu
     out_dir = resolve_path(args.output_dir)
