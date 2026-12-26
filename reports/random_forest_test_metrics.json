@@ -7,19 +7,19 @@
       "phishing": 5096
     },
     "threshold": 0.655,
-    "accuracy": 0.9157812325243261,
-    "precision_phishing": 0.9238727308217841,
-    "recall_phishing": 0.9287676609105181,
-    "f1_phishing": 0.9263137293277228,
-    "roc_auc": 0.9715150769720712,
+    "accuracy": 0.9161167654624762,
+    "precision_phishing": 0.9239172844323059,
+    "recall_phishing": 0.9293563579277865,
+    "f1_phishing": 0.9266288397573861,
+    "roc_auc": 0.9715020118280381,
     "confusion_matrix_labels_benign_phishing": [
       [
         3455,
         390
       ],
       [
-        363,
-        4733
+        360,
+        4736
       ]
     ]
   }
