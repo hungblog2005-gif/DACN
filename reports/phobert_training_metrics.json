@@ -1,0 +1,72 @@
+{
+  "model_name": "vinai/phobert-base",
+  "data_dir": "/content/DACN/data/PhishVN_v3.1.0_open/data/splits",
+  "model_out": "/content/DACN/models/phobert",
+  "label_to_id": {
+    "benign": 0,
+    "phishing": 1
+  },
+  "max_length": 128,
+  "epochs": 4.0,
+  "learning_rate": 2e-05,
+  "batch_size": 16,
+  "gradient_accumulation_steps": 1,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "lr_scheduler_type": "linear",
+  "classifier_dropout": 0.1,
+  "hidden_dropout_prob": 0.1,
+  "attention_probs_dropout_prob": 0.1,
+  "gradient_checkpointing": false,
+  "fp16": true,
+  "seed": 42,
+  "rows": {
+    "train": 36909,
+    "validation": 7266,
+    "test": 8941
+  },
+  "train": {
+    "train_runtime": 732.0316,
+    "train_samples_per_second": 201.68,
+    "train_steps_per_second": 12.606,
+    "total_flos": 1098352989490080.0,
+    "train_loss": 0.21855284431872557,
+    "epoch": 4.0
+  },
+  "train_eval": {
+    "train_eval_loss": 0.13478951156139374,
+    "train_eval_accuracy": 0.9599013790674361,
+    "train_eval_precision": 0.9572771183584828,
+    "train_eval_recall": 0.9869137232194557,
+    "train_eval_f1": 0.9718695354671938,
+    "train_eval_roc_auc": 0.9879142314657947,
+    "train_eval_runtime": 21.3028,
+    "train_eval_samples_per_second": 1732.586,
+    "train_eval_steps_per_second": 54.171,
+    "epoch": 4.0
+  },
+  "validation": {
+    "validation_loss": 0.7683385610580444,
+    "validation_accuracy": 0.8363611340489954,
+    "validation_precision": 0.9274895872775464,
+    "validation_recall": 0.8587204206836109,
+    "validation_f1": 0.8917811959588605,
+    "validation_roc_auc": 0.8748343861465464,
+    "validation_runtime": 4.0607,
+    "validation_samples_per_second": 1789.346,
+    "validation_steps_per_second": 56.148,
+    "epoch": 4.0
+  },
+  "test": {
+    "test_loss": 0.2772469222545624,
+    "test_accuracy": 0.922156358349178,
+    "test_precision": 0.922102839600921,
+    "test_recall": 0.9430926216640503,
+    "test_f1": 0.9324796274738067,
+    "test_roc_auc": 0.9745558616564562,
+    "test_runtime": 5.7664,
+    "test_samples_per_second": 1550.528,
+    "test_steps_per_second": 48.557,
+    "epoch": 4.0
+  }
+}

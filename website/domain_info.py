@@ -329,7 +329,7 @@ def _find_browser() -> str | None:
     return None
 
 
-def capture_screenshot(url: str, timeout: float = 15.0) -> dict:
+def capture_screenshot(url: str, timeout: float = 25.0) -> dict:
     """Chụp ảnh màn hình an toàn bằng Chrome/Edge headless (hồ sơ tạm cô lập)."""
     parsed = urlsplit(url)
     host = parsed.hostname

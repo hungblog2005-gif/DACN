@@ -1,1834 +1,4234 @@
 feature,gain_importance
-is_vn_tld,202218.38215970993
-tld_len,59744.155527591705
-char:.vn ,34806.98317146301
-digit_ratio,28083.51780319214
-fake_tld_domain,18872.752584457397
-char:vn ,17844.825045585632
-suspicious_tld,16819.15938615799
-max_consecutive_digits,9296.262568950653
-char:.vn,7773.136209487915
-char:om ,6797.835921764374
-digit_cnt,5738.729051589966
-char:.go,5414.863392829895
-letter_ratio,4930.28625535965
-vowel_ratio,4480.7517104148865
-char:.com ,4454.967344284058
-keyword_cnt,4218.791452407837
-char:net,3583.976508140564
-url_len,3344.9580421447754
-char:.me,2867.8152527809143
-char:gar,2769.1721501350403
-is_gov,2747.9637384414673
-word:awsdns,2587.8294715881348
-spec_ratio,2491.045639038086
-char:org,2388.1387591362
-dom_digit_ratio,2374.117705345154
-word:vn,2255.755344390869
-entropy,2229.225386619568
-letter_cnt,2099.802858352661
-char:nap,2059.835334300995
-char:.ne,1883.076627254486
-char:shop,1810.2903261184692
-char:.cn,1801.1616415977478
-char:.io,1767.0039129257202
-char:.or,1743.9386672973633
-dom_len,1668.9430947303772
-char:vn.,1663.3480887413025
-subdom_cnt,1654.7860207557678
-char:com ,1599.0901126861572
-word:cn,1541.3380308151245
-word:com,1532.9065866470337
-char:.co ,1489.7494206428528
-char:ena,1481.589500427246
-char:.co,1433.7785186767578
-char:vay,1410.6307091712952
-char:.com,1305.5706939697266
-char: vn,1298.742407798767
-char:.me ,1165.6965584754944
-char:.ru,1096.7402648925781
-word:us,956.8435778617859
-char: sh,905.2173986434937
-char:s.c,892.4291973114014
-char:hop,861.7016358375549
-is_edu,828.2148523330688
-word:de,814.8446016311646
-word:co,796.6938982009888
-char:vip,791.7864470481873
-special_cnt,775.1398792266846
-word:ru,762.2424879074097
-char:co ,760.1988973617554
-char:coi,759.2063908576965
-char: nap,757.1481666564941
-char:gare,734.5630826950073
-char:live,731.7241220474243
-char:ong,692.790605545044
-char:.cc,692.3838753700256
-char:.gov,678.7807903289795
-char:.in,634.7713894844055
-char:com,631.1605000495911
-char:sho,598.7399859428406
-char:han,596.2739510536194
-char:r.c,567.4567999839783
-dom_dash_cnt,542.7900433540344
-char:bit,537.6820487976074
-char:de ,537.0284566879272
-char:line,528.1884398460388
-char:asi,497.3759489059448
-dash_cnt,492.90524530410767
-char: shop,471.92750215530396
-char:qua,468.36901092529297
-char:e.c,467.7223916053772
-char:.cn ,466.4066848754883
-char:cn ,457.51575660705566
-char:s.co,455.17828845977783
-char:.cc ,429.2793698310852
-char:clu,411.43924856185913
-char:.org ,408.3357162475586
-char: cl,406.2200679779053
-char:thi,405.4212508201599
-char:o.u,388.22193241119385
-char:.uk,366.8521885871887
-char:.edu,365.42732334136963
-char:app,360.05014085769653
-char:.net ,356.08179330825806
-char:.net,348.5466513633728
-char:me ,344.5932569503784
-char:por,343.51017713546753
-char:net ,342.16159200668335
-char:bank,337.225239276886
-char:ien,329.03905153274536
-char:vn.c,320.4080171585083
-char:ren,312.92240142822266
-char:gia,311.3542776107788
-char:bet,308.85345125198364
-word:org,305.158260345459
-char: bi,302.1491103172302
-word:tk,301.2566967010498
-char:ope,296.40395069122314
-char:om.v,290.8493022918701
-char:.io ,290.8382992744446
-word:io,289.4440870285034
-char:coin,288.4973101615906
-char:club,287.62086963653564
-char:.com.,277.16651582717896
-char:clo,276.97727966308594
-word:jp,273.95850467681885
-char:in ,265.20701837539673
-char:m.vn,263.1993203163147
-char:e.co,258.30419874191284
-char:et ,256.6474895477295
-char:ng.co,253.62375831604004
-dot_cnt,251.68455123901367
-char:ex.,250.06880903244019
-char:min,248.32146072387695
-char:onli,247.3253893852234
-char:edu,246.85379791259766
-char:x.c,245.3115997314453
-word:edu,243.98509883880615
-char:tan,241.71555089950562
-char: tr,241.39206886291504
-char:lin,238.09006929397583
-slash_cnt,236.0498628616333
-char:nk.,235.96311807632446
-char:momo,234.0174617767334
-char:efi,232.970121383667
-char:ive,232.8406286239624
-char:.co.,232.51968002319336
-char:lou,232.36028671264648
-char:ine,232.34183073043823
-char:er.co,228.0399785041809
-word:tv,222.65894985198975
-char:the,221.9768409729004
-char:ieu,221.39942073822021
-char:comb,218.79220581054688
-char:rade,215.13129901885986
-char: na,214.04735136032104
-char:r.com,213.60791110992432
-char:r.co,209.16018724441528
-char:e.ne,207.2793207168579
-char:clm,204.4653024673462
-char:win,197.92402982711792
-char:garen,197.39599800109863
-char:fin,194.3570098876953
-char:mar,193.33637046813965
-char:trade,193.2652997970581
-char:ban,192.588481426239
-char:one,189.45674753189087
-char:.inf,188.97613906860352
-char:hac,187.1813006401062
-char:.org,183.2316541671753
-char:.ga,182.49449920654297
-word:uk,181.10848712921143
-char:vn-,180.82639598846436
-char:sta,176.7314100265503
-char:mom,176.7050266265869
-char:com.v,174.84160614013672
-char:sit,174.25546073913574
-char:ion,171.94145107269287
-char:oon,169.84413242340088
-char:.xyz ,166.5247311592102
-char:er.,164.9486584663391
-char:s.com,161.58289861679077
-char:.xy,157.39607048034668
-char:ing.c,152.48979139328003
-char:ter,152.22873067855835
-char:liv,149.83418083190918
-char:omo,149.5496006011963
-char:m.c,149.39904928207397
-char:x.co,145.3577699661255
-char:pla,141.13678073883057
-char:nk.co,139.38979721069336
-char: th,138.99249982833862
-char:vn.co,134.35000133514404
-char:.li,133.76609182357788
-char: mo,132.98258066177368
-char:cc ,132.257390499115
-char:e.n,123.46705961227417
-char:mem,123.10821723937988
-word:pro,120.49421977996826
-char:om.vn,114.17630004882812
-char:mo.,111.97290897369385
-char:ay.,111.67391872406006
-char:ve.,111.1382007598877
-char:lot,110.03674936294556
-char:in.,109.94862985610962
-char:e.com,108.28290939331055
-char:ing,106.92992115020752
-char:n.c,104.3985800743103
-char:ati,103.24843072891235
-char:lub,102.14810085296631
-char:k.c,101.08810997009277
-char:.uk ,100.85679006576538
-char: ma,100.455970287323
-char:io ,99.70465135574341
-char:ina,98.8633484840393
-char:g.c,98.28802156448364
-char:nhan,97.69543981552124
-char:b.c,97.53778886795044
-char:tec,97.50600910186768
-char:op ,95.8178391456604
-char:g.co,95.62655019760132
-char: vn-,95.19139194488525
-char:ide,94.0274395942688
-char:ne.c,93.9402904510498
-char:y.c,92.67955017089844
-char:vin,92.32774019241333
-char:.ca,92.14919137954712
-char: be,92.08126020431519
-char: co,90.96500062942505
-char:.ed,90.56828927993774
-char:viet,90.03246927261353
-char:.ru ,89.32069969177246
-path_len,88.07059860229492
-char:tai,87.34518098831177
-char:hat,86.87558126449585
-char:mai,86.3698296546936
-char:.gov.,84.98090362548828
-char:ech,84.32895994186401
-word:it,82.79859924316406
-char:run,81.48539066314697
-char: sho,81.06154918670654
-char:rena,78.9394998550415
-char:.xyz,78.81541061401367
-char:ank,78.77372121810913
-char:oup,77.91152048110962
-char:t.c,76.42117023468018
-char:log,76.27585983276367
-char:ana,76.18545913696289
-char:oin,73.01190900802612
-char:gov,72.79450035095215
-word:me,69.0981798171997
-char:et.,69.01684999465942
-char: ga,65.76875066757202
-char:on.,65.52376985549927
-char:uat,63.71562957763672
-word:cc,63.497798919677734
-char:and,63.17046070098877
-char:tco,62.63802909851074
-char:nline,61.7759895324707
-char:org ,60.160101890563965
-char:nli,59.93526029586792
-char:hot,59.145519733428955
-char:co.,58.111000061035156
-char:nk.c,57.745710372924805
-char:na.,56.720369815826416
-char:.onl,55.25039052963257
-char:comba,52.845401763916016
-char:tra,52.62921953201294
-char:vid,52.50800037384033
-char:hai,51.74280023574829
-word:in,51.56924057006836
-char:site,51.568260192871094
-char:y.co,51.17925024032593
-char:vie,50.909390449523926
-char:bet.,50.68255043029785
-char:ive.,50.19297981262207
-char: vi,50.029659271240234
-char:.on,49.99103927612305
-char:int,49.927369117736816
-char:game,49.6874303817749
-char: ch,49.07364082336426
-char:pth,48.12769889831543
-char:ers,47.398630142211914
-char: in,46.11023950576782
-char:en.,45.75643062591553
-char:nan,45.702189445495605
-char:e.net,45.44004964828491
-char:hop ,44.880459785461426
-char:iet,44.45717000961304
-char:ne.,44.234039306640625
-char:du.,44.07728099822998
-char:ent,43.96239995956421
-char:ne ,43.85628938674927
-char:trad,42.9397292137146
-char:vip.,42.79214000701904
-char:m.v,42.62063932418823
-word:nl,42.446800231933594
-char:am.,42.086219787597656
-char:oge,41.86432123184204
-char:u.v,41.76722049713135
-char:ire,41.433990478515625
-char:onl,41.021700859069824
-char:com.,40.25389862060547
-char:sin,38.62386989593506
-char:mbank,38.5880012512207
-char:ste,37.995009899139404
-char:u.vn ,37.90830039978027
-char:tin,37.47545003890991
-char:ite ,36.88301992416382
-char:er.c,36.67604970932007
-char:kie,36.6274094581604
-char:i.c,36.62585926055908
-char:ng.c,36.34123992919922
-char:p.c,35.90738010406494
-word:net,35.609798431396484
-char:es.,35.15599012374878
-char:rad,34.615468978881836
-char:nha,33.90453004837036
-char:pro,33.80665969848633
-char:c.c,33.774449825286865
-char:v.c,33.74130058288574
-char:.bi,33.44169998168945
-char: ng,33.38238048553467
-char:ing.,32.67095994949341
-char:bon,32.119290351867676
-char:mban,31.15489959716797
-char:.pr,31.086040019989014
-char:lan,30.369790077209473
-word:shop,30.061039924621582
-char: gi,30.046069622039795
-char:ot.,29.642169952392578
-char:a.c,29.096980094909668
-char:credi,28.45357036590576
-char:ack,28.428449630737305
-char:aren,28.115800857543945
-char:shop ,27.83864974975586
-char:live.,27.838159561157227
-char:.vi,27.811899185180664
-char:al.,27.5852108001709
-char:.cl,27.468129634857178
-char:m.vn ,27.153300285339355
-char:88.,27.07463026046753
-char:a.com,26.63488006591797
-char:ao.,26.54503059387207
-char:.to,26.485700607299805
-char:.clu,26.052800178527832
-char:fo ,26.03969955444336
-char:cred,25.900819778442383
-char:ore,25.414289951324463
-char:nlin,25.381189823150635
-char:ien.,25.11636972427368
-char:gro,25.09440040588379
-char:t.com,25.076789379119873
-char: ac,24.680490493774414
-char:etc,24.052099227905273
-char:v.v,23.863170623779297
-char:.sh,23.71738052368164
-char:c.co,23.694300174713135
-char:edi,23.659069538116455
-char:nin,23.542180061340332
-char:line.,23.46712017059326
-char:pha,23.424740314483643
-char:ank.,23.408030033111572
-char: st,23.370310306549072
-char:end,23.346160411834717
-char:anc,22.03137969970703
-char:l.c,21.765559673309326
-char:pp.,21.728540420532227
-char:t.co,21.5831298828125
-char:xyz ,21.555010318756104
-char:cas,21.23061990737915
-char:redit,21.195859909057617
-char:1.co,20.93211030960083
-char: vcb,20.750409603118896
-char:u.vn,20.698699951171875
-char:grou,20.698500633239746
-char:xyz,20.631319522857666
-char:sto,20.2218599319458
-char: tru,20.176640510559082
-char:edu.,19.909900665283203
-char:inf,19.723499298095703
-char:k.co,19.63837957382202
-char:cha,19.61226987838745
-char:anh,19.251429557800293
-char:.pro ,19.185959815979004
-char:yz ,18.972000122070312
-char: da,18.875760078430176
-char:ng.,18.500410079956055
-char:g.com,18.455880165100098
-char:etna,18.40287971496582
-word:ga,18.384000778198242
-char: vc,17.941600799560547
-char:ine.,17.874989986419678
-char:nqua,17.07813024520874
-char:chan,16.99935007095337
-char:co.u,16.62220001220703
-word:gov,16.473100662231445
-char:l.com,16.405259609222412
-char:n.co,16.230430126190186
-char:b.co,16.17215061187744
-char:site ,16.170830249786377
-char:ain,16.05780029296875
-char:are,15.983200073242188
-char:eth,15.863510608673096
-char:247,15.843299865722656
-word:com vn,15.728780269622803
-char:inh,15.578129768371582
-char: ta,15.554870128631592
-char:ena.,15.343000411987305
-char:tor,15.21888017654419
-char:le.,15.215009689331055
-char:y.com,14.96830940246582
-char:uoc,14.687110424041748
-char: ku,14.682900428771973
-char:.top,14.608599662780762
-char:ai.,14.471160411834717
-char:xan,13.65491008758545
-char:con,13.540299892425537
-char:ine ,13.475119590759277
-char:.info,13.42490005493164
-char: ba,13.392030239105225
-word:net vn,13.18062973022461
-char:ind,13.085650444030762
-char:4.co,12.201620101928711
-char:ang,11.928430080413818
-char:st.,11.825640201568604
-char:d.c,11.781290054321289
-char:ink.,11.28279972076416
-char:re.,11.208550453186035
-char:.shop,11.172699928283691
-char:o.uk,10.673399925231934
-char:son,10.589099884033203
-char:hin,10.297499656677246
-char:wor,9.984259605407715
-char:v.com,9.90800952911377
-char:erv,9.705699920654297
-char:k.com,9.69884967803955
-char: moo,9.607549667358398
-char:ata,9.335619926452637
-char:uk ,9.328920364379883
-char:bank.,9.307929992675781
-char: go,9.098349571228027
-char:b.com,9.007439613342285
-char:nquan,8.902640342712402
-char:d.com,8.792630195617676
-char: va,8.782259941101074
-char:gam,8.751890182495117
-char:info ,8.669090270996094
-char:ser,8.330610275268555
-char:ket,8.276900291442871
-char:ver,8.270549774169922
-word:ac,8.260580062866211
-char:onlin,8.239620208740234
-char:n.com,8.197600364685059
-char:enh,8.123390197753906
-char:ant,8.057689666748047
-char:mbe,8.039070129394531
-char: ti,8.03501033782959
-char: cr,7.901090145111084
-char:ns.,7.786439895629883
-char:v.co,7.73498010635376
-char:c.com,7.734889984130859
-char:.pro,7.61745023727417
-char: vie,7.5943498611450195
-char:anl,7.532070159912109
-char:tien,7.508490085601807
-char:o.uk ,7.504039764404297
-char:nma,7.503109931945801
-char:ayt,7.484650135040283
-char:te ,7.4699201583862305
-char: te,7.450210094451904
-char:it.,7.402969837188721
-char:v.vn,7.365779876708984
-char:lic,7.296609878540039
-char:g.vn,7.25216007232666
-char:ian,7.220699787139893
-char:ne.co,7.168769836425781
-char:ng.v,7.139939785003662
-char:o.co,7.120850086212158
-char:i.com,7.118599891662598
-word:top,7.0701799392700195
-char:info,7.067969799041748
-char: ha,7.020359992980957
-char:ee.,6.966710090637207
-char:n.v,6.96619987487793
-char:nam,6.921239852905273
-char:ngs,6.869540214538574
-char:m.com,6.724899768829346
-char:ade,6.719880104064941
-char:play,6.696539878845215
-char:ate,6.661190032958984
-char:all,6.625669956207275
-char:ber,6.5803399085998535
-char:ip.,6.381810188293457
-char:e.vn,6.368480205535889
-char:et.c,6.3427300453186035
-char:a.co,6.340680122375488
-char:i.co,6.2774200439453125
-char:u.c,6.20419979095459
-char:ass,6.128530025482178
-char:ran,6.099299907684326
-char:g.v,6.062160015106201
-char: to,5.766670227050781
-char:h.c,5.485730171203613
-char:tech,5.445380210876465
-char:l.co,5.405340194702148
-char:0.c,5.128489971160889
-char:u.co,5.122010231018066
-char:hang,5.0802998542785645
-char:n.vn,5.007659912109375
-char:ame,4.9622697830200195
-char:ite,4.874969959259033
-char:a.v,0.0
-char:a.g,0.0
-char:a-v,0.0
-char:999,0.0
-char:247.,0.0
-char:22.,0.0
-char:21.,0.0
-char:2021.,0.0
-char:2021,0.0
-char:202,0.0
-char:2.com,0.0
-char:ai.go,0.0
-char:ai.g,0.0
-char:ada,0.0
-char:ame.,0.0
-char:amdin,0.0
-char:amdi,0.0
-char:amd,0.0
-char:ama,0.0
-char:am.c,0.0
-char:4.c,0.0
-char:3.com,0.0
-char:3.co,0.0
-char:3.c,0.0
-char:24h.,0.0
-char:24h,0.0
-char:247.c,0.0
-char:anha,0.0
-char:anh.,0.0
-char:angng,0.0
-char:angn,0.0
-char:angia,0.0
-char:angi,0.0
-char:ang.g,0.0
-char:ang.,0.0
-char:an.go,0.0
-char:an.g,0.0
-char:an.co,0.0
-char:an.c,0.0
-char:an.,0.0
-char:apt,0.0
-char:ap.,0.0
-char:aoban,0.0
-char:aoba,0.0
-char:aob,0.0
-char:anoi.,0.0
-char:anoi,0.0
-char:ano,0.0
-char:anle,0.0
-char:ank.c,0.0
-char:anhan,0.0
-char:aut,0.0
-char:au.,0.0
-char:athie,0.0
-char:athi,0.0
-char:ath,0.0
-char:at.,0.0
-char:art,0.0
-char:ari,0.0
-char:arena,0.0
-char:binh,0.0
-char:bin,0.0
-char:bersh,0.0
-char:bers,0.0
-char:bdi,0.0
-char:bbliv,0.0
-char:bbli,0.0
-char:bbl,0.0
-char:bar,0.0
-char:bao,0.0
-char:bang.,0.0
-char:bang,0.0
-char:bac,0.0
-char:caoba,0.0
-char:caob,0.0
-char:cao,0.0
-char:bly.c,0.0
-char:bly.,0.0
-char:bly,0.0
-char:blive,0.0
-char:bliv,0.0
-char:bli,0.0
-char:bink.,0.0
-char:bink,0.0
-char:binh.,0.0
-char:0.com,0.0
-char:0.co,0.0
-char:.weeb,0.0
-char:.wee,0.0
-char:chi,0.0
-char:chau,0.0
-char:chanl,0.0
-char:ch.,0.0
-char:ce.,0.0
-char:cbdi,0.0
-char:cbd,0.0
-char:cb.,0.0
-char:.thu,0.0
-char:.th,0.0
-char:co.uk,0.0
-char:club ,0.0
-char:cli,0.0
-char:chu,0.0
-char:cho,0.0
-char:2.co,0.0
-char:2.c,0.0
-char:11.,0.0
-char:1.com,0.0
-char:1.c,0.0
-char:021.,0.0
-char:021,0.0
-char:cre,0.0
-char:cong,0.0
-char:.we,0.0
-char:.vip ,0.0
-char:.vip,0.0
-char:.vin,0.0
-char:.tr,0.0
-char:.top ,0.0
-char:.thua,0.0
-char:dinh,0.0
-char:din,0.0
-char:dien,0.0
-char:die,0.0
-char:deo,0.0
-char:de.,0.0
-char:dan,0.0
-char:d97,0.0
-char:d94,0.0
-char:d87,0.0
-char:d37,0.0
-char:d16,0.0
-char:d.co,0.0
-char:e.gov,0.0
-char:e.go,0.0
-char:e.g,0.0
-char:duong,0.0
-char:duon,0.0
-char:duo,0.0
-char:dun,0.0
-char:duc,0.0
-char:du.vn,0.0
-char:du.v,0.0
-char:dong.,0.0
-char:dong,0.0
-char:don,0.0
-char:dit,0.0
-char:dinh.,0.0
-char:eeb,0.0
-char:edu.v,0.0
-char:edit,0.0
-char:ebly.,0.0
-char:ebly,0.0
-char:ebl,0.0
-char:eba,0.0
-char:e.vn ,0.0
-char:e.vip,0.0
-char:e.vi,0.0
-char:e.v,0.0
-char:ena-,0.0
-char:ember,0.0
-char:embe,0.0
-char:emb,0.0
-char:efire,0.0
-char:efir,0.0
-char:eefir,0.0
-char:eefi,0.0
-char:eef,0.0
-char:eebly,0.0
-char:eebl,0.0
-char:enm,0.0
-char:enhue,0.0
-char:enhu,0.0
-char:eng,0.0
-char:enb,0.0
-char:.site,0.0
-char:.sit,0.0
-char:.si,0.0
-char:.sho,0.0
-char:.quan,0.0
-char:.qua,0.0
-char:.qu,0.0
-char:et.co,0.0
-char:est,0.0
-char:ershi,0.0
-char:ersh,0.0
-char:eo.,0.0
-char:enqua,0.0
-char:enqu,0.0
-char:enq,0.0
-char:g.gov,0.0
-char:g.go,0.0
-char:g.g,0.0
-char:fun ,0.0
-char:fun,0.0
-char:freef,0.0
-char:free,0.0
-char:fre,0.0
-char:fire,0.0
-char:fir,0.0
-char:etnam,0.0
-char:etn,0.0
-char:gai.g,0.0
-char:gai.,0.0
-char:gai,0.0
-char:g.vn ,0.0
-char:.onli,0.0
-char:.namd,0.0
-char:.nam,0.0
-char:.na,0.0
-char:.mo,0.0
-char:.live,0.0
-char:.liv,0.0
-char:group,0.0
-char:gov.v,0.0
-char:gov.,0.0
-char:go88,0.0
-char:go8,0.0
-char:gngai,0.0
-char:gnga,0.0
-char:gng,0.0
-char:giang,0.0
-char:gian,0.0
-char:ghi,0.0
-char:ganha,0.0
-char:ganh,0.0
-char:gan,0.0
-char:hanoi,0.0
-char:hano,0.0
-char:hanle,0.0
-char:hanl,0.0
-char:hanh.,0.0
-char:hanh,0.0
-char:h.gov,0.0
-char:h.go,0.0
-char:h.g,0.0
-char:h.com,0.0
-char:h.co,0.0
-is_ip,0.0
-char:gth,0.0
-char:gta,0.0
-char:hoi,0.0
-char:hoan,0.0
-char:hoabi,0.0
-char:hoab,0.0
-char:hoa.,0.0
-char:hoa,0.0
-char:ho.,0.0
-char:hip,0.0
-char:hinh,0.0
-char:hienh,0.0
-char:hien,0.0
-char:hie,0.0
-char:her,0.0
-char:hau,0.0
-char:hap,0.0
-char:hue.g,0.0
-char:hue.,0.0
-char:hue,0.0
-char:huc,0.0
-char:huath,0.0
-char:huat,0.0
-char:hua,0.0
-char:hth,0.0
-char:hph,0.0
-char:hotli,0.0
-char:hotl,0.0
-char:hopee,0.0
-char:hope,0.0
-char:hong,0.0
-char:hon,0.0
-char:iang.,0.0
-char:iang,0.0
-char:ia.,0.0
-char:i.gov,0.0
-char:i.go,0.0
-char:i.g,0.0
-char:huy,0.0
-char:huong,0.0
-char:huon,0.0
-char:huo,0.0
-char:hung,0.0
-char:hun,0.0
-char:ienh,0.0
-char:iem,0.0
-char:idv,0.0
-char:ideo,0.0
-char:ick,0.0
-char:ich,0.0
-char:ice,0.0
-char:.la,0.0
-char:.hoab,0.0
-char:.hoa,0.0
-char:.ho,0.0
-char:.hano,0.0
-char:.han,0.0
-char:.ha,0.0
-char:in.co,0.0
-char:in.c,0.0
-char:ile,0.0
-char:iki,0.0
-char:ife,0.0
-char:ietna,0.0
-char:ietn,0.0
-char:ient,0.0
-char:ienqu,0.0
-char:ienq,0.0
-char:ienm,0.0
-char:ienhu,0.0
-char:inhd,0.0
-char:inh.g,0.0
-char:inh.,0.0
-char:.fun ,0.0
-char:.fun,0.0
-char:.fu,0.0
-char:.edu.,0.0
-char:.dong,0.0
-char:.don,0.0
-char:.do,0.0
-char:.co.u,0.0
-char:ive ,0.0
-char:ip.co,0.0
-char:ip.c,0.0
-char:ip ,0.0
-char:ink.c,0.0
-char:ink,0.0
-char:ini,0.0
-char:inhth,0.0
-char:inht,0.0
-char:king,0.0
-char:kin,0.0
-char:kim,0.0
-char:kien,0.0
-char:kho,0.0
-char:kha,0.0
-char:k.v,0.0
-char:ive.v,0.0
-char:.bar,0.0
-char:.bac,0.0
-char:live ,0.0
-char:line ,0.0
-char:life,0.0
-char:lif,0.0
-char:lienq,0.0
-char:lien,0.0
-char:lie,0.0
-char:lay,0.0
-char:lam,0.0
-char:m.co,0.0
-char:ly.co,0.0
-char:ly.c,0.0
-char:ly.,0.0
-char:lub ,0.0
-char:long,0.0
-char:lon,0.0
-char:.club,0.0
-char:.ch,0.0
-char:.caob,0.0
-char:.cao,0.0
-char:.binh,0.0
-char:.bin,0.0
-char:me.,0.0
-char:mdo,0.0
-char:mdinh,0.0
-char:mdin,0.0
-char:mdi,0.0
-char:mbers,0.0
-char:mber,0.0
-char:mba,0.0
-char:may,0.0
-char:man,0.0
-char:n.t,0.0
-char:n.n,0.0
-char:n.gov,0.0
-char:n.go,0.0
-char:n.g,0.0
-char:n.b,0.0
-char:moo,0.0
-char:mon,0.0
-char:momo.,0.0
-char:mobi,0.0
-char:mob,0.0
-char:minh,0.0
-char:membe,0.0
-char:memb,0.0
-char:-ga,0.0
-char: xa,0.0
-char: wi,0.0
-char: we,0.0
-char: vin,0.0
-char:namdi,0.0
-char:namd,0.0
-char:nam.,0.0
-char:na.co,0.0
-char:na.c,0.0
-char:na-,0.0
-char:n.vn ,0.0
-char:nch,0.0
-char:nce,0.0
-char:nba,0.0
-char:napt,0.0
-char:.ba,0.0
-char:.angi,0.0
-char:.ang,0.0
-char:.an,0.0
-char:-vn.,0.0
-char:-vn,0.0
-char:-vi,0.0
-char:-gare,0.0
-char:-gar,0.0
-char:ngd,0.0
-char:nganh,0.0
-char:ngan,0.0
-char:ngai.,0.0
-char:ngai,0.0
-char:nga,0.0
-char:ng.go,0.0
-char:ng.g,0.0
-char:ng-,0.0
-char:nfo ,0.0
-char:nfo,0.0
-char:new,0.0
-char:nh.c,0.0
-char:nh.,0.0
-char:ngv,0.0
-char:ngth,0.0
-char:ngta,0.0
-char:ngt,0.0
-char:ngo,0.0
-char:ngnga,0.0
-char:ngng,0.0
-char:ngn,0.0
-char:ngian,0.0
-char:ngia,0.0
-char:ngi,0.0
-char:nghi,0.0
-char:ngh,0.0
-char:ninh,0.0
-char:nhue.,0.0
-char:nhue,0.0
-char:nhu,0.0
-char:nhth,0.0
-char:nht,0.0
-char:nhph,0.0
-char:nhp,0.0
-char:nho,0.0
-char:nhh,0.0
-char:nhd,0.0
-char:nhang,0.0
-char:nh.go,0.0
-char:nh.g,0.0
-char:nti,0.0
-char:nth,0.0
-char:nt.,0.0
-char:nqu,0.0
-char:noi.g,0.0
-char:noi.,0.0
-char:noi,0.0
-char:nle,0.0
-char:nki,0.0
-char:ninh.,0.0
-char:oai,0.0
-char:oabin,0.0
-char:oabi,0.0
-char:oab,0.0
-char:oa.,0.0
-char:o88,0.0
-char:o.vn,0.0
-char:o.v,0.0
-char:o.g,0.0
-char:o.com,0.0
-char:o.c,0.0
-char:ntu,0.0
-char:ntr,0.0
-char: tin,0.0
-char: tik,0.0
-char:om.,0.0
-char:oi.go,0.0
-char:oi.g,0.0
-char:oi.,0.0
-char:ode,0.0
-char:oc.,0.0
-char:obi,0.0
-char:obang,0.0
-char:oban,0.0
-char:oba,0.0
-char:oan,0.0
-char:on.c,0.0
-char:omo.,0.0
-char:omban,0.0
-char:omba,0.0
-char:omb,0.0
-char: viet,0.0
-char: vcbd,0.0
-char: vay,0.0
-char: tt,0.0
-char: tra,0.0
-char:otl,0.0
-char:ort,0.0
-char:opee,0.0
-char:op.,0.0
-char:ongth,0.0
-char:ongt,0.0
-char:ongd,0.0
-char:ongan,0.0
-char:onga,0.0
-char:ong.g,0.0
-char:ong.c,0.0
-char:ong.,0.0
-char: sd94,0.0
-char: sd9,0.0
-char:phon,0.0
-char:pho,0.0
-char:pee,0.0
-char:pay,0.0
-char:p.v,0.0
-char:p.com,0.0
-char:p.co,0.0
-char:ov.vn,0.0
-char:ov.v,0.0
-char:ov.,0.0
-char:otliv,0.0
-char:otli,0.0
-char:pro ,0.0
-char:phuo,0.0
-char:phu,0.0
-char: tha,0.0
-char: tai,0.0
-char: su,0.0
-char: so,0.0
-char: si,0.0
-char: se,0.0
-char: sd97,0.0
-char:rg ,0.0
-char:res,0.0
-char:rena.,0.0
-char:rena-,0.0
-char:reefi,0.0
-char:reef,0.0
-char:ree,0.0
-char:redi,0.0
-char:red,0.0
-eq_cnt,0.0
-qm_cnt,0.0
-amp_cnt,0.0
-char:quang,0.0
-char:quan,0.0
-under_cnt,0.0
-char:sd16,0.0
-char:sd1,0.0
-char:s.vn ,0.0
-char:s.vn,0.0
-char:s.v,0.0
-char:rung,0.0
-char:ru ,0.0
-char:rship,0.0
-char:rshi,0.0
-char:rsh,0.0
-char:roup,0.0
-char:rou,0.0
-char:ron,0.0
-char:ro.,0.0
-char:ro ,0.0
-char:ria,0.0
-word:web,0.0
-word:website,0.0
-word:weebly,0.0
-word:weebly com,0.0
-char:shope,0.0
-word:wefinex,0.0
-char:ship,0.0
-char:shi,0.0
-word:win,0.0
-char:sd97,0.0
-char:sd94,0.0
-char:sd9,0.0
-char:sd87,0.0
-char:sd8,0.0
-char:sd37,0.0
-char:sd3,0.0
-char: ri,0.0
-char: qua,0.0
-char: qu,0.0
-char: phu,0.0
-char: ph,0.0
-char: nha,0.0
-char: nh,0.0
-word:win456,0.0
-char:sukie,0.0
-char:suki,0.0
-char:suk,0.0
-char:stor,0.0
-word:win456 com,0.0
-word:work,0.0
-word:vongquay,0.0
-char:ss.,0.0
-char:tau.,0.0
-char:tau,0.0
-char:tal,0.0
-char:t.vn ,0.0
-char:t.vn,0.0
-char:t.v,0.0
-word:vnembassy,0.0
-word:vnconsulate,0.0
-char: sd87,0.0
-char: sd8,0.0
-char: sd37,0.0
-char: sd3,0.0
-char: sd16,0.0
-char: sd1,0.0
-char: sd,0.0
-char: sa,0.0
-char:thuo,0.0
-char:thuat,0.0
-char:thua,0.0
-char:thu,0.0
-char:thong,0.0
-char:thon,0.0
-char:tho,0.0
-char:thien,0.0
-char:thie,0.0
-char:ther,0.0
-char:thanh,0.0
-char:than,0.0
-char:tha,0.0
-word:vnbiddv com,0.0
-char:te.,0.0
-word:vnbiddv,0.0
-word:vn xyz,0.0
-word:vn com,0.0
-is_punycode,0.0
-char:top ,0.0
-char:top,0.0
-char:tnam,0.0
-char:tna,0.0
-char:tlive,0.0
-char:tliv,0.0
-char:tli,0.0
-has_at,0.0
-char:tiki,0.0
-char:tik,0.0
-query_len,0.0
-char:tie,0.0
-char:thuon,0.0
-char:uan,0.0
-word:vip,0.0
-word:vinhphuc gov,0.0
-word:vinhphuc,0.0
-char:u.gov,0.0
-char:u.go,0.0
-char:u.g,0.0
-char:u.com,0.0
-word:vinhloi,0.0
-char:5.com,0.0
-char:trung,0.0
-char:trun,0.0
-char:tru,0.0
-char:tro,0.0
-char:tri,0.0
-char:tran,0.0
-char:un ,0.0
-char:ukien,0.0
-char:ukie,0.0
-char:uki,0.0
-char:8.co,0.0
-char:ue.go,0.0
-char:ue.g,0.0
-char:ue.,0.0
-char:uc.,0.0
-char:ub.,0.0
-char:ub ,0.0
-char:uathi,0.0
-char:uath,0.0
-char:uangn,0.0
-char:uang,0.0
-char:uan.,0.0
-char:8.c,0.0
-char:789,0.0
-char:7.com,0.0
-char:7.co,0.0
-char:7.c,0.0
-char:uyen,0.0
-char:uye,0.0
-char:uth,0.0
-char:uong.,0.0
-char:uong,0.0
-char:uon,0.0
-char:68.c,0.0
-char:ungta,0.0
-char:ungt,0.0
-char:ung.,0.0
-char:ung,0.0
-char: ki,0.0
-char:68.,0.0
-char: hotl,0.0
-char:67.,0.0
-char:video,0.0
-char:vide,0.0
-char:66.co,0.0
-char:66.c,0.0
-char:ve.vi,0.0
-char:ve.v,0.0
-char:ve ,0.0
-char:vcbdi,0.0
-char:vcbd,0.0
-char:vcb,0.0
-char:van,0.0
-char:v.vn ,0.0
-char:vungt,0.0
-char:vung,0.0
-char:vun,0.0
-char:66.,0.0
-char:vip ,0.0
-char:vinh,0.0
-char:vietn,0.0
-char: ne,0.0
-char:6.com,0.0
-char: mi,0.0
-char: me,0.0
-char: lu,0.0
-char: lo,0.0
-char: li,0.0
-char: la,0.0
-char:6.co,0.0
-word:2021 com,0.0
-word:2021,0.0
-char:6.c,0.0
-char:yti,0.0
-char:yen,0.0
-char:567,0.0
-char:99.c,0.0
-char:99.,0.0
-char:9.com,0.0
-char:9.co,0.0
-char:x.com,0.0
-char:9.c,0.0
-char:weebl,0.0
-char:weeb,0.0
-char:wee,0.0
-char:web,0.0
-word:ar,0.0
-word:apple,0.0
-word:app,0.0
-word:anphu angiang,0.0
-word:anphu,0.0
-word:angiang gov,0.0
-word:angiang,0.0
-word:amazon,0.0
-word:ai,0.0
-word:account,0.0
-word:acb vn,0.0
-word:acb,0.0
-char:8vn,0.0
-word:567live,0.0
-word:24live,0.0
-word:247,0.0
-word:bactanuyen binhduong,0.0
-word:bactanuyen,0.0
-word:bacninh gov,0.0
-word:bacninh,0.0
-word:baclieu gov,0.0
-word:baclieu,0.0
-word:backan gov,0.0
-word:backan,0.0
-word:bachthong gov,0.0
-word:bachthong,0.0
-word:bacgiang gov,0.0
-word:bacgiang,0.0
-word:babe gov,0.0
-word:babe,0.0
-word:au,0.0
-word:asia,0.0
-word:baria,0.0
-word:bar,0.0
-word:baolam caobang,0.0
-word:baolam,0.0
-word:baolac caobang,0.0
-word:baolac,0.0
-word:baohiemxahoi gov,0.0
-word:baohiemxahoi,0.0
-word:baohay24 net,0.0
-word:baohay24,0.0
-word:bank,0.0
-word:bandantoc,0.0
-word:badinh hanoi,0.0
-word:badinh,0.0
-word:bactuliem hanoi,0.0
-word:bactuliem,0.0
-word:binhphuoc,0.0
+is_vn_tld,93110.79527950287
+tld_len,35313.95351147652
+char:.vn ,19348.84581232071
+char:.vn,13347.160906791687
+suspicious_tld,10348.252747535706
+digit_cnt,10192.053020715714
+fake_tld_domain,10093.764857292175
+char:vn ,7887.4768986701965
+digit_ratio,6857.054422855377
+letter_ratio,5032.646004915237
+char:vn,4864.338681101799
+char:n ,4388.780846118927
+char:.go,4309.181152820587
+max_consecutive_digits,3762.389820098877
+keyword_cnt,3241.9752337932587
+vowel_ratio,3111.0823484659195
+char:.gov,2872.677674293518
+char:or,2743.066287279129
+entropy,2674.9928710460663
+is_gov,2503.7468366622925
+dom_digit_ratio,2209.378838300705
+char:m ,2082.1106445789337
+char:dn,2010.445873260498
+spec_ratio,1946.9492678642273
+char:om ,1832.5064904689789
+url_len,1793.1914238929749
+char:er,1788.0996270179749
+char:.me,1569.0671441555023
+char:gar,1457.9371433258057
+char:.c,1433.3290977478027
+letter_cnt,1414.1779186725616
+char:s.,1389.2722249031067
+char:net,1301.1026213169098
+char:st,1247.754034280777
+char:.co,1231.7071301937103
+subdom_cnt,1212.670679807663
+char:.com ,1195.2517249584198
+char:co,1174.7387917041779
+dom_len,1113.6388614177704
+word:vn,1061.6121654510498
+char:nap,1018.9312026500702
+char:vay,1015.3524074554443
+char:r ,998.2107563018799
+char:t ,997.8682417869568
+char: v,969.164148569107
+char:.cn,959.9440536499023
+char:vip,950.9778757095337
+char:ed,950.9349873065948
+char:g ,898.5225472450256
+char:ru,880.5505173206329
+char:ena,855.4270913600922
+char:el,812.3240706920624
+char:e.,807.0939662456512
+char:.d,780.5489830970764
+char:hop,776.0554928779602
+char:dns,759.0821015834808
+char: 1,743.8092784881592
+char:le,732.5782762765884
+char:o ,719.469010591507
+word:co,709.187283039093
+char:u ,709.0027105808258
+char:ar,691.2712714672089
+char:te,690.6074230670929
+char: sh,684.2557988166809
+char:c ,661.0033423900604
+char:.com,642.5748131275177
+char:ir,636.6475949287415
+char:ad,626.1728389263153
+char:ne,618.1243283748627
+word:gov,614.5309529304504
+char:shop,600.4893646240234
+char:oi,600.0627870559692
+char:ai,589.5591232776642
+char:.me ,578.6443786621094
+char:no,578.4974174499512
+char:gare,567.3978395462036
+char:s-,559.6698803901672
+char:ex,559.0212342739105
+char:live,558.6649084091187
+char:et,534.8912839889526
+char:nd,533.8377718925476
+word:cn,528.6892585754395
+char:x.,528.1303508281708
+char:cl,512.4934995174408
+char:om,505.74249029159546
+char:en,501.12403988838196
+char:nt,500.9360110759735
+char:.r,493.3844075202942
+dot_cnt,484.34772777557373
+char:du,478.1260588169098
+char:in,468.94066047668457
+dash_cnt,465.6845529079437
+char:cb,463.94095373153687
+char:ic,454.3117690086365
+char:bit,453.29017519950867
+char:ns,450.318302154541
+char:ch,448.1313810348511
+char:ou,447.4927544593811
+char:ep,444.93111205101013
+char:il,441.20442748069763
+char:.cn ,440.0362482070923
+char:.io,429.7080945968628
+word:org,426.6011781692505
+char:lo,421.7094831466675
+char:.g,420.2484996318817
+char:me ,419.4017527103424
+char:88,418.23584628105164
+char:la,413.77915263175964
+char:ra,411.43706130981445
+char: nap,407.43211245536804
+char:ao,405.3407300710678
+char:r.,403.90332889556885
+char:.i,401.81371808052063
+char:is,396.2249205112457
+char:bo,390.17113065719604
+char:bet,385.81972098350525
+char:an,383.6915109157562
+char: g,383.5022192001343
+char:pa,381.1521713733673
+char:li,379.9470329284668
+char:bank,377.0182909965515
+char:re,374.3812298774719
+char:pe,373.3537209033966
+char:ii,370.40766072273254
+char:go,361.8778977394104
+char:.co ,359.9108028411865
+char:.u,357.7936329841614
+char: t,351.04689931869507
+word:ru,347.51931071281433
+char:fx,344.4429107904434
+char:com,336.35891222953796
+char: a,333.61926913261414
+char:ac,330.3822681903839
+char:ha,326.3404688835144
+char: i,324.05318880081177
+char: p,321.2059705257416
+char:cc,320.14686155319214
+char:fb,317.85706186294556
+char:es,310.5952625274658
+char:e ,305.879350066185
+char:on,303.4744790792465
+char:us,302.44628620147705
+char:sd,300.81311893463135
+char:ba,299.0421885251999
+char:coi,298.45788192749023
+char: th,298.11204767227173
+char:na,296.3906192779541
+char:.n,291.2982530593872
+char:thi,287.37315917015076
+char:s.co,287.00188422203064
+char:se,286.6901798248291
+char: s,286.39600920677185
+char:oo,282.39133954048157
+char:ro,281.8285303115845
+char:ri,281.61539697647095
+char:l ,280.1612904071808
+char:at,278.9957790374756
+char:de,278.169716835022
+char:mp,277.4049913883209
+char:com.v,269.9947917461395
+char:cd,267.8539500236511
+word:com,267.6511414051056
+char:sp,265.5694274902344
+char:ma,262.35586977005005
+char: sho,262.32285952568054
+char:p ,261.3959491252899
+char:.us ,259.7227964401245
+char:ien,258.7183406352997
+char:my,256.80762100219727
+char:lm,256.68202018737793
+char:pla,256.6077516078949
+char:ka,256.54568910598755
+char:o.,256.36217975616455
+char:si,253.74190020561218
+char:ca,251.64698958396912
+char:jp,249.26446080207825
+char:mo,247.58172035217285
+char:han,244.9757491350174
+char:os,244.60746812820435
+char:log,243.712651014328
+char:pi,240.9228286743164
+slash_cnt,239.74940025806427
+char:if,239.5001573562622
+char:efi,237.53090977668762
+char:nve,236.33258986473083
+char: f,235.80129075050354
+char: na,235.61400973796844
+char:pl,234.08120918273926
+char:.e,234.0789918899536
+char:ec,233.76048922538757
+char:ho,233.7394711971283
+word:io,229.10400009155273
+char: b,228.75094962120056
+char:mi,228.71487855911255
+char:sl,228.42466139793396
+char:ip,228.34315955638885
+char:ot,227.60560131072998
+char:36,226.21247029304504
+char:g.,225.88931894302368
+char:ya,225.13953065872192
+char:lin,224.7112581729889
+char:hos,223.7698199748993
+char:id,223.35852122306824
+char:cn,221.7838010787964
+char:y.,219.9368405342102
+char:im,219.4478006362915
+char:vc,216.6275680065155
+char:n-,215.8506293296814
+char: shop,215.65557050704956
+char:ng,214.33104848861694
+char:di,213.8703203201294
+char: n,213.81630849838257
+char:mm,213.43127012252808
+char:po,212.58284997940063
+char:br,211.53445053100586
+char:coin,210.179172873497
+char:clu,206.95888924598694
+char:.com.,204.5407271385193
+char:al,204.15059971809387
+char:nh,202.9189691543579
+char:ud,201.4760298728943
+char:ci,199.25513863563538
+char:g.co,197.59795761108398
+char:a.,196.19471979141235
+char:co ,196.16392040252686
+char:can,194.09504985809326
+char:me,193.57995891571045
+char:ect,190.8544626235962
+char: c,190.48228979110718
+char:ta,190.41902899742126
+char:d.,187.10504961013794
+special_cnt,186.92704963684082
+char:qua,186.52501940727234
+char:ge,186.23959064483643
+char:he,186.04875898361206
+char:sy,184.78108024597168
+char:ie,184.7809100151062
+char:mo.,184.2526412010193
+char:ga,184.02597784996033
+char:as,183.56429016590118
+char:it,182.94516134262085
+char:u.,182.6694312095642
+char:ong,181.18618893623352
+char:enc,179.82410037517548
+char:co.,178.53822255134583
+char:8.,177.41752886772156
+char:k ,177.23518657684326
+char:.edu,176.3656394481659
+char:liv,174.70780110359192
+char:m.vn ,173.9429898262024
+char:the,171.80512070655823
+char:e.co,171.72839033603668
+char:omo,171.19740116596222
+char:ck,170.66427946090698
+char:ok,170.2325804233551
+char:ox,169.91034865379333
+char:tu,169.87065958976746
+char:win,169.44231986999512
+char:ov,169.0105230808258
+char:m.,168.98516941070557
+char:t.,168.52154922485352
+char: l,167.11049032211304
+char:rade,166.52857947349548
+char:9.,165.64129877090454
+char:tai,165.3189399242401
+char:op,164.8455708026886
+char:xo,163.24961030483246
+char:fr,162.7402002811432
+char:ke,162.09819054603577
+char:.l,161.88712000846863
+char: d,160.78765070438385
+char:.v,159.69956016540527
+char:al.,156.32554984092712
+char:str,155.8931291103363
+char: u,155.5903799533844
+char:tang,154.40363001823425
+char:l.,153.17901921272278
+dom_dash_cnt,153.07752084732056
+char:ati,152.32963919639587
+char:au,151.8614604473114
+char:clou,151.20995998382568
+char:s.c,149.99813997745514
+char:n.,149.8727993965149
+char: e,149.2127902507782
+char:clo,148.55086040496826
+char:con,147.78286933898926
+char:um,147.03724992275238
+char:com ,146.44514656066895
+char:am,146.35572934150696
+char:gp,146.10333061218262
+char:nk,145.48098921775818
+char:lou,145.30091094970703
+char:hin,144.16867089271545
+char:ua,144.05441009998322
+char:ti,143.44948077201843
+char:.t,143.14190077781677
+char:ide,142.96501874923706
+char:por,142.2182011604309
+char:.or,140.71359634399414
+char:rn,140.25311970710754
+char:.de,140.11109828948975
+char:mb,139.44124031066895
+char:oc,138.63087940216064
+char:hi,138.42662048339844
+char:ap,136.46331930160522
+char:lq,135.48009943962097
+char:ea,135.0390396118164
+char:.co.,134.09974026679993
+char:ic.,133.83884048461914
+char:fin,133.42547941207886
+char:ion,133.17477989196777
+char:ang,132.17735958099365
+char:.cc ,131.93062019348145
+char:s.com,131.8773798942566
+char:y.c,131.38259029388428
+char:rt,131.1018705368042
+char:phu,130.89725065231323
+char:od,130.81476068496704
+char:rk,130.13398051261902
+char:nhan,129.2139401435852
+word:jp,128.05770063400269
+char:av,127.92115020751953
+char:da,127.6238899230957
+char:mom,126.55876016616821
+char:ll,126.55802011489868
+char:tr,125.62825965881348
+char:un,125.51494932174683
+char:trade,124.25121068954468
+char:ws,124.01917862892151
+char:m.vn,122.28688216209412
+char:eu,122.24661898612976
+char:.m,121.53303146362305
+char:bi,121.1559386253357
+char:cred,120.76474976539612
+char:com.,120.20367240905762
+char:ss,120.11332058906555
+char:hat,120.08239984512329
+char:k.,119.84632015228271
+char:club,119.37562036514282
+char:vi,119.0242805480957
+char:ur,118.96734929084778
+char:on.,117.86988019943237
+char:dat,117.4035096168518
+char:ope,116.58980083465576
+char:ae,115.3832495212555
+char:loud,114.53220057487488
+char:iv,114.16490864753723
+char:th,114.03845071792603
+char:vo,112.39482092857361
+char: pr,112.31285953521729
+char:z ,112.23620057106018
+char:nh.,112.08271074295044
+char:ay,110.88981080055237
+char:fl,110.42509031295776
+char:cr,110.39672064781189
+char:ik,109.42937159538269
+char:4.,108.4553713798523
+char:nm,108.16148090362549
+char:ni,107.59049010276794
+char:to,107.21387028694153
+char:tam,106.35088992118835
+char:ban,105.85770988464355
+word:cc,105.78680849075317
+char:ja,105.16235017776489
+char:bl,104.25487041473389
+char:tn,103.50040984153748
+char:tv,103.35267210006714
+word:de,102.8646399974823
+char:io ,102.51839876174927
+char:cs,102.23444044589996
+word:shop,101.98494052886963
+char:cu,101.74725914001465
+char:pt,100.86280059814453
+char:ki,100.50473022460938
+char:ko,100.12790966033936
+char:ix,99.52916920185089
+char:om.v,99.32255744934082
+char:edu,98.92201209068298
+char:oon,98.82413101196289
+char:hot,98.77158975601196
+char:ul,98.42610001564026
+char:.ru,98.38285064697266
+char:sho,98.17806839942932
+char: bi,98.02229046821594
+char:s ,97.95476174354553
+char:eb,97.4910192489624
+char:ron,96.4410091638565
+char: w,96.32112002372742
+char:lu,96.17421007156372
+char:ji,95.10085105895996
+char: m,94.90484023094177
+char: h,94.70460987091064
+char:yt,93.20293092727661
+char:k.c,92.90266990661621
+char:line,92.89137887954712
+char:ich,92.53459048271179
+char:d.com,92.0516197681427
+char:lic,92.04351115226746
+char:.o,92.02294135093689
+char: r,90.52142882347107
+char:g.com,88.57295989990234
+char:ome,88.56819820404053
+is_edu,88.42349910736084
+char:om.,88.41840052604675
+char:ist,87.99780082702637
+char:mai,87.63816046714783
+char:do,87.20394039154053
+char:hac,87.20144987106323
+char:lt,87.06933951377869
+char:.a,86.9670798778534
+char:pp,86.04411911964417
+word:uk,85.73750114440918
+char:min,85.57248997688293
+char:aw,84.6040688753128
+char: tr,84.16647028923035
+char: x,83.31307911872864
+char:rd,83.14460051059723
+char: ku,83.09332084655762
+char:in ,83.01081025600433
+char:ve,82.97792029380798
+char:kin,82.92271947860718
+char:am.,80.78258097171783
+char:sh,79.76461982727051
+char:sit,79.47019064426422
+char:io,79.05884099006653
+char:ig,78.15912997722626
+char:fi,77.50503087043762
+char:.net,77.00915050506592
+char: be,76.34964060783386
+char:r.com,76.14652061462402
+char:np,75.53773927688599
+char:gia,75.27989959716797
+char:.vi,74.33943033218384
+char:we,74.26652956008911
+char:sc,74.1304202079773
+char:tc,73.87603974342346
+char:anc,73.78693962097168
+word:net,73.4968490600586
+char:pth,73.36179959774017
+char:onli,72.58381080627441
+char:ub,72.13986158370972
+char:rena,71.59595942497253
+char:ow,71.56831002235413
+char:ly,71.56097054481506
+char: vn,71.53770923614502
+char:ook,71.14784073829651
+char:bs,71.05657029151917
+char:ket,70.98805952072144
+char:o.u,70.88390350341797
+char:e.c,70.75836944580078
+char:bc,69.94391131401062
+char:momo,69.4148006439209
+char: re,68.7434093952179
+char:ks,68.72571992874146
+char:nl,68.71367025375366
+char:e.com,68.7011206150055
+char:.io ,68.63173007965088
+char:of,67.88474011421204
+char:be,67.69617938995361
+char:tien,67.50242853164673
+char:em,67.30109024047852
+char:.in,67.23059964179993
+char:ld,66.73197031021118
+char:ark,66.65903067588806
+char:hoa,65.98487043380737
+char:.tk ,64.76229858398438
+char:ab,63.55667972564697
+char:ner,63.20609962940216
+char:vid,63.067439913749695
+char:gi,62.714590311050415
+char:ing,62.49345016479492
+char:ive,61.678410053253174
+char:ia,59.88926029205322
+char:db,59.86101961135864
+char:5.,59.76144003868103
+char:s.n,59.718090295791626
+word:tv,58.90999984741211
+char:mem,58.62036919593811
+char:ze,58.54587984085083
+char:rg,58.39130902290344
+char:sto,58.02891969680786
+char:vie,57.8027286529541
+char:trad,57.76656889915466
+char:mua,57.69240093231201
+char:z.c,57.60404992103577
+char:.net ,57.141369581222534
+char:.in ,56.81979942321777
+char:gd,56.699780225753784
+char:mar,56.649059772491455
+char:yn,56.64057993888855
+char:ung,56.48917055130005
+char:uan,56.13558006286621
+char:gu,56.135550022125244
+char:p.,55.71840047836304
+char:xy,55.53458881378174
+char:bar,55.50633978843689
+char:game,55.44168043136597
+char:ih,55.40883982181549
+char:re.,55.210350036621094
+char:.tk,55.1234016418457
+char:nfo,54.92975926399231
+char:nk.,54.87527942657471
+char:r.co,54.457239389419556
+char:vien,54.32068061828613
+char:i.,54.10688006877899
+char:12,53.646400451660156
+char:c.,53.60459041595459
+char: ga,53.55008053779602
+char:gh,53.35071015357971
+char:et.,53.03616976737976
+char:et ,52.6635000705719
+char:inh.,52.65077996253967
+char:cloud,52.62500047683716
+char:der,51.97046947479248
+char:nc,51.86325001716614
+char: su,51.8437397480011
+char:365,51.228620529174805
+char:ol,51.120569944381714
+char:vn-,50.66682004928589
+char:ste,50.54877996444702
+char:v ,50.522098541259766
+char:ty,49.91807985305786
+char:.ga ,49.895301818847656
+char:vin,49.7516303062439
+char:son,49.52939009666443
+word:us,49.14102053642273
+char:ax,49.08569002151489
+char:x.c,48.93792009353638
+char:one,48.83310008049011
+char:ps,48.59340047836304
+char:.s,48.588600635528564
+char:bu,48.06293988227844
+char:res,47.97872996330261
+char: in,47.85244083404541
+char: mo,47.635021448135376
+char:ndu,47.62184035778046
+char:1.,47.47781038284302
+char:ny,47.117000341415405
+char: al,46.61138939857483
+char:nha,46.53320932388306
+char:s.v,46.45819926261902
+char:.ed,45.73962926864624
+char:giai,45.375619411468506
+char:qu,45.291311264038086
+char:kh,45.290899991989136
+char:ng.,45.030359983444214
+char:ers,44.976059794425964
+char:ne.co,44.97420954704285
+char:y.co,44.887139558792114
+char:xc,44.8341498374939
+char:56,44.79113054275513
+char:int,44.49341034889221
+char:uk,44.2420597076416
+char:ail,44.03920102119446
+char:ce,43.96249985694885
+char:ola,43.5353102684021
+word:com vn,43.36759948730469
+char:uy,42.84826946258545
+char:gr,42.130759954452515
+char:v.,41.7894092798233
+char:.ga,41.75790023803711
+char:eam,41.7153799533844
+char:ess,41.603129625320435
+char:sa,41.28230965137482
+char:fo,41.27413058280945
+char:web,41.23390030860901
+char:68,41.171210169792175
+char:tan,41.11636018753052
+word:edu,41.025699615478516
+char:asi,40.74868035316467
+path_len,40.59664988517761
+char:ng.c,40.451119899749756
+char:.us,40.359100341796875
+char:su,39.91656970977783
+char:ent,39.59839916229248
+word:co uk,39.42811155319214
+char:pc,39.407739877700806
+char:8.com,39.253599643707275
+char: o,38.97020959854126
+char:n.c,38.928709983825684
+char:vn.,38.58950996398926
+char:6.,38.58200001716614
+char:tie,38.46137022972107
+char:tru,38.18378043174744
+char:in.,38.16725945472717
+char: la,37.693270206451416
+char:.on,37.42892074584961
+char:hk,37.08884000778198
+char:bet.,36.36496949195862
+char:x.co,36.28094029426575
+char:uat,36.191850662231445
+char: 9,36.10986042022705
+char:eth,35.88942050933838
+char: z,35.84892988204956
+char: k,35.833839416503906
+char:nes,35.64228010177612
+char:lmm,35.630099296569824
+char:t.vn,35.60890984535217
+char: an,35.60415983200073
+char:rea,35.4791898727417
+char:oj,35.46369981765747
+char:anl,35.32042956352234
+char:so,35.226359128952026
+char:cc ,35.12361025810242
+char:d.co,35.10771942138672
+char:uc,34.98030972480774
+char:ben,34.610350131988525
+char:credi,34.23227024078369
+char:e.n,34.22940969467163
+char:ng.co,34.153559923172
+char:tel,34.032010316848755
+char:va,33.7445387840271
+char:a.com,33.641979932785034
+char:aren,33.63649082183838
+char:ren,33.51729965209961
+char: vi,33.31955027580261
+char:m.c,33.30190992355347
+char:m.v,33.20882034301758
+char:up,33.02233004570007
+char:free,32.79727017879486
+char: ve,32.79309844970703
+char:ob,32.6434600353241
+char:gam,32.58559966087341
+char:ch.,32.46275997161865
+char:ing.,32.403380393981934
+word:me,32.33960008621216
+char:nli,32.339229345321655
+char:per,32.214149713516235
+char: ma,31.841439962387085
+char:23,31.30438995361328
+char:ff,31.30043053627014
+char:ex.,31.113239526748657
+char:mine,30.83307981491089
+char:ph,30.649120092391968
+char:0.,30.54121994972229
+char:nk.co,30.526220560073853
+char:o.v,30.39763045310974
+char:nde,30.264890432357788
+char:st.,30.066659927368164
+char:arena,30.03179931640625
+char:.uk,29.89109992980957
+char:01,29.570350408554077
+char:app,29.47271966934204
+char:fu,29.37816023826599
+char:er.co,28.72029972076416
+char:tor,28.50047016143799
+char:rs,28.44623041152954
+char:link,28.3570499420166
+char:ia.,28.214680194854736
+char:uo,27.673710346221924
+char:ts,27.59422993659973
+char:fe,27.548269748687744
+char:car,27.405330181121826
+char:t-,27.39557981491089
+char:eg,27.24002981185913
+char:ve.c,27.227920055389404
+char:onl,27.152389764785767
+char:ach,27.11166024208069
+char:es.,27.043049573898315
+char:tre,26.624019622802734
+char:ct,26.56990957260132
+char:oge,26.561960220336914
+char:an.c,26.53124976158142
+char:mt,26.5132896900177
+char:ak,26.462900161743164
+char:king,26.361519932746887
+char:ade,26.348099946975708
+char:ack,26.295900344848633
+char:t.c,26.015850067138672
+char:wo,25.89657974243164
+char: ng,25.89343023300171
+char:hu,25.879629611968994
+char:ek,25.812180042266846
+char:og,25.681030750274658
+char:oe,25.54891037940979
+char:cn ,25.532700538635254
+char:ind,25.48846983909607
+char:ew,25.434669733047485
+char:ms,25.366889715194702
+char:o.c,25.355340003967285
+char:nb,25.30684006214142
+char:ag,25.193809986114502
+char:enh,24.92816948890686
+char:t.com,24.848729848861694
+char:net ,24.67241072654724
+char:ity,24.633260250091553
+char:nn,24.629709482192993
+char:t.v,24.216769695281982
+char:.ne,24.128000259399414
+char:ey,24.117679834365845
+char:h.,24.03145980834961
+char:ne.,23.978879690170288
+char:ys,23.78175973892212
+char:ami,23.47400975227356
+char:dd,23.380549669265747
+char:boo,23.269099950790405
+char:rc,23.22819983959198
+char:-g,23.054349660873413
+char:ah,22.971179962158203
+char:rr,22.96153974533081
+char:ite,22.93201971054077
+char:.cc,22.89985966682434
+char: au,22.863070487976074
+char:ee,22.830970287322998
+char:xn,22.79281997680664
+char:ona,22.78492021560669
+char:pro,22.51502013206482
+char: bo,22.42877960205078
+char:gro,22.412099838256836
+char:shi,22.20192003250122
+char:cm,22.10325002670288
+char:tt,22.09110999107361
+char: ho,22.032970190048218
+char:n.com,21.742589950561523
+char:.x,21.642639636993408
+char:quat,21.5379695892334
+char:vide,21.486350059509277
+char:ao.,21.344989776611328
+char:t.co,21.33016014099121
+char:oan,21.120240449905396
+char:nlin,21.07670021057129
+char:tal,20.893699884414673
+char: si,20.772149801254272
+char:onlin,20.732319831848145
+char:cli,20.500629425048828
+char:ine,20.492859601974487
+char:hie,20.366529941558838
+char:fa,20.033080339431763
+char:.onl,19.97392976284027
+char:nex,19.859070539474487
+char:88.,19.79416036605835
+char:e.vn,19.56654977798462
+char:za,19.22859025001526
+char:pu,19.13238000869751
+char:dc,19.114269971847534
+char:n.co,18.992779970169067
+char:zo,18.807469844818115
+char:viet,18.771429777145386
+char:ank,18.682109832763672
+char:gy,18.644970178604126
+char:tra,18.59187960624695
+char:dr,18.499489545822144
+char:ut,18.216609954833984
+char:ana,18.031449794769287
+char:ice,17.90928053855896
+char:end,17.79532027244568
+char:pre,17.794139862060547
+char:ay.,17.78611993789673
+char:ube,17.640490531921387
+char:2.,17.61467981338501
+char: mu,17.57242977619171
+char:8.co,17.557480335235596
+char:ter,17.459709644317627
+char:tea,17.45607018470764
+char:up.,17.362979888916016
+char: ra,17.345149993896484
+char:iai,17.30526041984558
+char:6.co,17.269279718399048
+char: sd,17.18943977355957
+char:x.com,17.120320081710815
+char:rp,17.11404037475586
+char:b ,16.87640953063965
+char:tio,16.81284999847412
+char: ri,16.735480070114136
+char:oa,16.6901798248291
+char:yz,16.6105797290802
+char: lo,16.60657000541687
+char:hn,16.37962031364441
+char:.w,16.288779973983765
+char:65.,16.05286979675293
+char:sta,16.011460065841675
+char:book,15.918590068817139
+word:xyz,15.904250144958496
+char:info,15.793560266494751
+char:h.c,15.520060300827026
+char:aid,15.509939670562744
+char:top,15.467699766159058
+char:cs.,15.322720050811768
+char:ink,15.2708101272583
+char:du.,15.249910354614258
+char:nt.,15.178809642791748
+char:ef,15.106879711151123
+char:el.,15.10204005241394
+char:a ,15.096680164337158
+char:yu,15.053209781646729
+char: the,14.9404296875
+char:nqu,14.657419919967651
+char:11.,14.533560037612915
+char:ukie,14.525220394134521
+char:uk ,14.473600387573242
+char:ieu,14.456000328063965
+char:ear,14.345159769058228
+char:r.c,14.208669662475586
+char:hang,14.1386399269104
+char: fa,14.106669902801514
+char:.club,14.092599868774414
+char:99,14.090929746627808
+char:z.,13.886629819869995
+char:thu,13.859389781951904
+char:pm,13.766640186309814
+char:hl,13.73104977607727
+char:ate,13.679459810256958
+char:u.vn,13.620739936828613
+char:rik,13.541809797286987
+char:6.c,13.493380308151245
+char:rv,13.318589925765991
+char:dn.,13.304440259933472
+char:.p,13.293470025062561
+char:s.vn,13.271650075912476
+char:thanh,13.197940349578857
+char:sin,13.101399660110474
+char:nta,12.994899988174438
+char:g.c,12.928600311279297
+char:ht,12.836770057678223
+char:org,12.822849988937378
+char:ott,12.73984980583191
+char:me.,12.710269927978516
+char:site,12.645280361175537
+char:gc,12.601460218429565
+char:02,12.577349662780762
+char: 3,12.569449663162231
+char:an.co,12.372099876403809
+char:ts.c,12.370779991149902
+char:ntu,12.34555983543396
+char:pr,12.317320108413696
+char:gov,12.175469875335693
+char:.org ,12.09572982788086
+char:ser,12.06845998764038
+char:pp.,12.046540260314941
+char:nam,11.967740058898926
+char:sieu,11.740619778633118
+char:yp,11.7355797290802
+char:.pr,11.714500427246094
+char:na.,11.594520092010498
+char:lan,11.529320478439331
+char:e-,11.433909893035889
+char:ena.,11.431500434875488
+char:v.v,11.376859664916992
+char:atr,11.322329759597778
+char:mu,11.237500190734863
+char:ath,11.191489934921265
+char:s.ne,11.186740159988403
+char:bn,11.123980045318604
+char:uong,11.12112045288086
+char:app.,11.120200157165527
+char:1.c,11.085910081863403
+char: da,11.013620138168335
+char:h.v,10.817000389099121
+char:are,10.757569789886475
+char:ry,10.67956018447876
+char:ost,10.643109798431396
+char:man,10.539590120315552
+char:b.,10.538269758224487
+char:60,10.40529990196228
+char:pha,10.371739864349365
+char:en.,10.353400230407715
+char:77,10.329450011253357
+char:wa,10.30637001991272
+char:tte,10.292190313339233
+char:.b,10.252830266952515
+char:op ,10.134689807891846
+char:tec,9.857789993286133
+char:rac,9.855180263519287
+char:ree,9.852629661560059
+char:ly.co,9.825929880142212
+char:yen,9.785980105400085
+char:ng.v,9.784990310668945
+char:3.co,9.719269752502441
+char:te.,9.706360101699829
+char:anle,9.691749930381775
+char:3.,9.684069871902466
+char:o.com,9.534349918365479
+char:.gov.,9.531539916992188
+char:n.v,9.522429943084717
+char: 8,9.468909859657288
+char:sk,9.463759899139404
+char:e2,9.39894962310791
+char:hien,9.378380060195923
+char: am,9.368459701538086
+char:z.co,9.363420248031616
+char:g.v,9.297509908676147
+char:ck.,9.271160125732422
+char:fc,9.264760255813599
+char:nhho,9.25944995880127
+char: ba,9.230279922485352
+char:ace,9.195300102233887
+char:ali,9.189499855041504
+char:.org,9.134620189666748
+char:den,9.067800045013428
+char:mh,9.045469999313354
+char:er.c,9.034600019454956
+char:tin,9.017099857330322
+char:.ru ,8.887669563293457
+char:run,8.751519918441772
+char:24,8.723210096359253
+char:oud,8.710870265960693
+char:d ,8.697129964828491
+char:ss.,8.646460056304932
+char:ain,8.56469988822937
+char: nh,8.56203007698059
+char:nce,8.560069799423218
+char:11,8.541260242462158
+char:ine.c,8.499780178070068
+char:td,8.47648000717163
+char: me,8.476269960403442
+char:ong.,8.397259950637817
+char:xa,8.323129892349243
+char:inh,8.321550130844116
+char:idi,8.31482982635498
+char: te,8.288919925689697
+char:.xyz ,8.27499008178711
+char:iet,8.244190216064453
+char:i ,8.199910163879395
+char:ame,8.155980110168457
+char:0.c,8.13008999824524
+char:rl,8.06318998336792
+char:66,8.048270225524902
+char:rav,8.004940032958984
+char:f.,7.98813009262085
+char:gl,7.911269903182983
+char:ool,7.842350006103516
+char:cas,7.839200258255005
+char:am.co,7.802060127258301
+char:nq,7.68956995010376
+char:o.vn,7.640260219573975
+char:a.co,7.581319808959961
+char:ds,7.533179879188538
+char: ch,7.518130302429199
+char: j,7.488279819488525
+char:2.c,7.439330339431763
+char:dun,7.41254997253418
+char:.app ,7.3182902336120605
+char: sc,7.238539934158325
+char:oup,7.226840019226074
+char:e.net,7.105179786682129
+char: ro,7.092900037765503
+char:z.com,7.068059921264648
+char:3.com,7.056510090827942
+char:uon,7.043630123138428
+char:vip.,7.017719984054565
+char:ech,6.987800121307373
+char:nic,6.799069881439209
+char: vie,6.768860101699829
+char:din,6.765190124511719
+char:inc,6.7590601444244385
+char: fi,6.72223973274231
+char:lott,6.706360101699829
+char:ant,6.651109933853149
+char:.li,6.614130020141602
+char:oca,6.598510026931763
+char:serv,6.584100008010864
+char:nk.c,6.531750202178955
+char:30,6.505029916763306
+char: se,6.486030101776123
+char:47,6.479249954223633
+char:tri,6.477799892425537
+char:uyen,6.4551100730896
+char:org ,6.453439950942993
+char:.xy,6.433629989624023
+char:mark,6.4221601486206055
+char:-v,6.307410001754761
+char:memb,6.304440021514893
+char: min,6.295179843902588
+word:pro,6.284789800643921
+char:kr,6.277320146560669
+char: con,6.23091983795166
+char:eo,6.126349925994873
+char:o.co,6.1128997802734375
+char:ard,6.10191011428833
+char:rad,6.095019817352295
+char:ku,6.092939853668213
+char:.app,6.068180084228516
+char:nga,6.051650047302246
+char:ngo,5.953809976577759
+char:d.c,5.932829856872559
+char:ne ,5.910630226135254
+char:yc,5.874989986419678
+char:.to,5.8529698848724365
+char:an.,5.7972400188446045
+char:lot,5.76347017288208
+char:-a,5.7622199058532715
+char:all,5.760010004043579
+char:ian,5.732030153274536
+char:e.v,5.664079904556274
+char:dv,5.521500110626221
+char:ds.,5.481820106506348
+char:20,5.407050132751465
+char:dh,5.401810169219971
+char:mal,5.4014599323272705
+char:net.,5.369349956512451
+char:bank.,5.347630023956299
+char:ann,5.3159499168396
+char:m.com,5.268090009689331
+char:ast,5.162480115890503
+char:b.co,5.157060146331787
+char:89,5.137880086898804
+char:uto,5.120890140533447
+char:ty.,5.034689903259277
+char: cr,4.980449914932251
+char:gen,4.973439931869507
+char:m.co,4.927989959716797
+char: 2,4.92795991897583
+char:m.b,4.8940300941467285
+char: gia,4.868370056152344
+char: ti,4.829969882965088
+char:u.com,4.7830400466918945
+char:1.co,4.77866005897522
+char:blo,4.731750011444092
+char: pla,4.697199821472168
+char:roup.,4.697160005569458
+char:sm,4.690589904785156
+char:.clu,4.664639949798584
+char:ym,4.658890008926392
+char:art,4.637209892272949
+char:ts.co,4.623799800872803
+char:c.com,4.621260166168213
+char:65,4.615509986877441
+char: viet,4.592440128326416
+char:ore,4.54911994934082
+char:che,4.529620170593262
+char:.co.u,4.528160095214844
+char:a2,4.509380102157593
+char:mbe,4.423250198364258
+char:adi,4.391409873962402
+char:g.vn,4.380630016326904
+char:tik,4.358409881591797
+char:uni,4.28971004486084
+char:a.vn,4.286129951477051
+char:ank.,4.266729831695557
+char: li,4.253310203552246
+char:nline,4.226260185241699
+char:cong,4.2246198654174805
+char:one.,4.2227702140808105
+char:on.c,4.216650009155273
+char:tl,4.135190010070801
+char:ngd,4.129479885101318
+char:ina,4.125349998474121
+char:ky,4.116869926452637
+char:co.uk,4.116730213165283
+char:mr,4.064899921417236
+char:ly.,4.063779830932617
+char: cl,3.975369930267334
+char:uoc,3.9197800159454346
+char: de,3.91444993019104
+char:mx,3.8754498958587646
+char:new,3.7267301082611084
+char:ai.,3.725759983062744
+char:lien,3.7010600566864014
+char: nha,3.6931700706481934
+char:ngl,3.6894500255584717
+char:uatan,3.6741299629211426
+char:wi,3.6410601139068604
+char:hau,3.626970052719116
+char:ts.,3.623389959335327
+char:har,3.5840699672698975
+char:ft,3.5800399780273438
+char: pha,3.553529977798462
+char:ro.,3.5522499084472656
+char:iba,3.519289970397949
+char:ics,3.518779993057251
+char: co,3.4685399532318115
+char:es.c,3.45632004737854
+char:inan,3.4179599285125732
+char:ls,3.3905200958251953
+char:cor,3.371809959411621
+char:ash,3.3624401092529297
+char:ly.c,3.3278799057006836
+char:ame.,3.3196299076080322
+char:ver,3.3188600540161133
+char:yo,3.306149959564209
+char:18,3.3049299716949463
+char:9.c,3.2483999729156494
+char:dic,3.2456400394439697
+char:y.v,3.2393300533294678
+char:ve.co,3.229140043258667
+char:opt,3.172800064086914
+char: q,3.171190023422241
+char:iao,3.141550064086914
+char:rm,3.128730058670044
+char:wor,3.1233699321746826
+char:e.o,3.109220027923584
+char:ideo,3.106839895248413
+char: moon,3.0880699157714844
+char:fun,3.087290048599243
+char:ue,3.0733299255371094
+char:store,3.0716400146484375
+char: ea,3.036259889602661
+char:mn,3.0238800048828125
+char:47.,3.01419997215271
+char:sg,2.9952900409698486
+char:ion.,2.9806599617004395
+char: do,2.9434800148010254
+char:k.com,2.9369099140167236
+char:oba,2.935460090637207
+char:biz,2.922369956970215
+char:nle,2.9193499088287354
+char:tha,2.8903698921203613
+char:tnam.,2.886699914932251
+char:3.c,2.8770699501037598
+char:af,2.8745100498199463
+char:hong,2.852750062942505
+char:redi,2.819770097732544
+char:erv,2.7797999382019043
+char:ews,2.775830030441284
+char:nam.,2.7585999965667725
+char:ei,2.7568399906158447
+char:nhat,2.751159906387329
+char:sn,2.6917099952697754
+char:a.c,2.6687099933624268
+char:hop.,2.6294798851013184
+char:o.vn ,2.6237800121307373
+char: sm,2.6143999099731445
+char:ns.,2.6131699085235596
+char:p.c,2.5907599925994873
+char:mon,2.5861799716949463
+char:rf,2.533329963684082
+char:nf,2.5244901180267334
+char:ien.,2.5119900703430176
+char:eta,2.5077500343322754
+char:-c,2.504080057144165
+char:gb,2.501929998397827
+char:c.co,2.4989099502563477
+char:ari,2.491339921951294
+char:22,2.476020097732544
+char:arke,2.4751200675964355
+char:k.co,2.4517199993133545
+char:ton,2.4472200870513916
+char:35,2.4335899353027344
+char:tb,2.4151499271392822
+char:-n,2.4123198986053467
+char:to.,2.4029700756073
+char:g.vn ,2.396239995956421
+char:tm,2.382960081100464
+char:o.n,2.3824799060821533
+char:nv,2.3792099952697754
+char:15,2.3729300498962402
+char:b.com,2.3556699752807617
+char:evi,2.334350109100342
+char:6.com,2.3156700134277344
+char:2.com,2.3091399669647217
+char:dt,2.295259952545166
+char:-t,2.2934300899505615
+char:ode,2.2837400436401367
+char:chu,2.265120029449463
+char:ug,2.257810115814209
+char:c.c,2.2168400287628174
+char: ha,2.216360092163086
+char:ye,2.1899399757385254
+char:.ca,2.1877100467681885
+char:us ,2.176419973373413
+char:i.v,2.1370999813079834
+char:8.c,2.121579885482788
+char:cit,2.1178500652313232
+char:laza,2.11217999458313
+char:91,2.087130069732666
+char:live.,1.899999976158142
+word:banks xyz,0.0
+word:binhdinh vn,0.0
+char:t.l,0.0
+char:t.n,0.0
+word:bifa,0.0
+word:binanex,0.0
+word:binhdinh gov,0.0
+word:banks,0.0
+word:binhdinh edu,0.0
+word:binhdinh,0.0
+word:binhchon,0.0
+word:bitcoin,0.0
 word:binhduong gov,0.0
 word:binhduong,0.0
-word:binhdinh gov,0.0
-word:binhdinh,0.0
-word:binanex,0.0
-word:bidv,0.0
-word:bet,0.0
-word:bentre gov,0.0
-word:bentre,0.0
-word:be,0.0
-word:bcl,0.0
-word:bato quangngai,0.0
-word:bato,0.0
-word:baria vungtau,0.0
-word:baria baria,0.0
-word:br,0.0
-word:bocongan gov,0.0
-word:bocongan,0.0
-word:blogspot com,0.0
+word:binhphuoc,0.0
 word:blogspot,0.0
 word:blog,0.0
+char:sy-,0.0
+char:t.b,0.0
+word:binhphuoc gov,0.0
+word:bk,0.0
+word:beecredit,0.0
 word:biz,0.0
 word:bitono,0.0
 word:bitly cx,0.0
-word:bitly,0.0
-word:bitcoin,0.0
-word:binhthuan gov,0.0
-word:binhthuan,0.0
-word:binhson quangngai,0.0
 word:binhson,0.0
-word:binhphuoc gov,0.0
-word:center,0.0
-word:cdn,0.0
-word:cb,0.0
-word:casino,0.0
-word:cash,0.0
-word:capital,0.0
-word:caobang gov,0.0
-word:caobang,0.0
-word:cantho gov,0.0
-word:cantho,0.0
-word:camkhe phutho,0.0
-word:camkhe,0.0
-word:ca,0.0
-word:buzz,0.0
-word:brvt edu,0.0
-word:brvt,0.0
-char: do,0.0
-char: di,0.0
-char:89.,0.0
-char:888.,0.0
-char: con,0.0
-word:chauthanh angiang,0.0
-word:chauthanh,0.0
-word:chauphu angiang,0.0
-word:chauphu,0.0
-word:chauduc brvt,0.0
-word:chauduc baria,0.0
-word:chauduc,0.0
-word:chanlemomo,0.0
-word:chanle,0.0
-word:ch,0.0
-word:cf,0.0
-word:cl,0.0
-word:chongluadao,0.0
-word:chomoi gov,0.0
-word:chomoi angiang,0.0
-word:chomoi,0.0
-word:chodon gov,0.0
-word:chodon backan,0.0
-word:chodon,0.0
-char: hot,0.0
-char: ho,0.0
-char:888,0.0
-char:88.co,0.0
-char:88.c,0.0
-char: gare,0.0
-char: gar,0.0
-char: fa,0.0
-char:8.xyz,0.0
-word:com cn,0.0
-word:com br,0.0
-word:com au,0.0
-word:com ar,0.0
-word:coin,0.0
-word:co uk,0.0
-word:co kr,0.0
-word:co jp,0.0
-word:club,0.0
-word:cltx,0.0
-word:cloud,0.0
-word:clone,0.0
-word:clmomo,0.0
+word:bitly,0.0
+word:binhson quangngai,0.0
+word:binhthuan,0.0
+word:binhthuan gov,0.0
+word:bidv com,0.0
+char:sw,0.0
+word:aresbo,0.0
+word:art,0.0
+word:as,0.0
+char:tau.,0.0
+word:asia,0.0
+word:at,0.0
+word:au,0.0
+word:be,0.0
+word:bavi,0.0
+word:bavi hanoi,0.0
+word:bayvip,0.0
+word:bb,0.0
+char:te ,0.0
+word:bcl,0.0
+word:bctt,0.0
+word:bd,0.0
+word:auth,0.0
+word:bachthong,0.0
+word:bachthong gov,0.0
+word:backan,0.0
+word:backan gov,0.0
+word:backancity,0.0
+word:backancity gov,0.0
+word:awsdns,0.0
+word:ar,0.0
+word:ax,0.0
+char:tau.g,0.0
+word:az,0.0
+word:azsao,0.0
+word:b52,0.0
+word:b52vn,0.0
+word:babe,0.0
+word:babe gov,0.0
+char:tay,0.0
+word:baolac,0.0
+word:baolac caobang,0.0
+word:baolam,0.0
+char:tech,0.0
+word:baolam caobang,0.0
+char:sv,0.0
+char:sun,0.0
+word:bdt,0.0
+word:badinh hanoi,0.0
+word:bandantoc,0.0
+char:sukie,0.0
+word:bank,0.0
+char:suki,0.0
+char:suk,0.0
+word:bank com,0.0
+word:banking,0.0
+word:badinh,0.0
+word:baoloc,0.0
+word:baoloc lamdong,0.0
+char:tcomb,0.0
+char:tcom,0.0
+word:bar,0.0
+word:baria,0.0
+word:baria baria,0.0
+word:baria vungtau,0.0
+word:baohiemxahoi gov,0.0
+word:bato quangngai,0.0
+char:tco,0.0
+char:tc.,0.0
+char:tg,0.0
+word:baohay24,0.0
+char:tf,0.0
+word:baohay24 net,0.0
+word:baohiemxahoi,0.0
+word:bato,0.0
+char:sia,0.0
 word:clmm,0.0
-word:click,0.0
-word:dateh lamdong,0.0
-word:dateh,0.0
-word:datdo,0.0
-word:danphuong hanoi,0.0
-word:danphuong,0.0
-word:dalat lamdong,0.0
-word:dalat,0.0
-word:daknong gov,0.0
-word:daknong,0.0
-word:daklak gov,0.0
-word:daklak,0.0
+word:clmm247,0.0
+word:clmm88,0.0
+word:cy,0.0
+word:cyou,0.0
 word:cz,0.0
-word:cx,0.0
+word:daklak,0.0
+word:daklak gov,0.0
+word:br,0.0
+word:daknong gov,0.0
+word:dalat,0.0
+word:credit com,0.0
 word:cskh,0.0
-word:credit,0.0
-word:congan,0.0
-word:dogecoin mine,0.0
-word:doge mine,0.0
-word:doge,0.0
-word:dns,0.0
-word:discord,0.0
-word:dinotube,0.0
-word:dilinh lamdong,0.0
+word:ct,0.0
+word:cucthongke,0.0
+word:cujut,0.0
+word:cujut daknong,0.0
+word:cv,0.0
+word:cx,0.0
+word:daknong,0.0
+word:com co,0.0
+word:co id,0.0
+word:co in,0.0
+word:co jp,0.0
+word:co kr,0.0
+word:co za,0.0
+word:coin,0.0
+word:clmomo,0.0
+word:clone,0.0
+word:click,0.0
+word:cltx,0.0
+char:sie,0.0
+word:cltx88,0.0
+char:sia ,0.0
+word:club,0.0
+word:cm,0.0
+word:chuongmy hanoi,0.0
+word:chuthapdo,0.0
+word:cic,0.0
+word:cl,0.0
+word:cloud,0.0
+word:digibank,0.0
+char:soc,0.0
+word:digital,0.0
 word:dilinh,0.0
-word:dienmayxanh,0.0
-word:dien,0.0
-word:dichvucong,0.0
-word:dev,0.0
+word:dilinh lamdong,0.0
+word:dinotube,0.0
+word:discord,0.0
+word:dk,0.0
+word:dns,0.0
+char:smrtb,0.0
 word:deniex,0.0
-word:defi,0.0
-word:dcs vn,0.0
-word:dcs,0.0
-word:edu vn,0.0
-word:ebanking,0.0
-word:ebank,0.0
-word:easy,0.0
-word:ducpho quangngai,0.0
-word:ducpho,0.0
-word:dongthap gov,0.0
-word:dongthap,0.0
-word:dongnai gov,0.0
-word:dongnai,0.0
-word:dongda hanoi,0.0
-word:dongda,0.0
-word:donganh hanoi,0.0
-word:donganh,0.0
-word:donduong lamdong,0.0
-word:donduong,0.0
-word:game,0.0
-char:8.xy,0.0
-word:fun,0.0
-word:freefire,0.0
-word:fr,0.0
-word:fo4,0.0
-word:finance,0.0
-word:fi,0.0
-word:ff member,0.0
-word:ff garena,0.0
-word:ff,0.0
-word:facebook,0.0
-word:eximbank,0.0
-word:eu,0.0
-word:eth,0.0
-word:es,0.0
-word:github io,0.0
-word:github,0.0
-word:giftcode,0.0
-word:gialam hanoi,0.0
-word:gialam,0.0
-word:gg,0.0
-word:gentinggroup,0.0
-word:garrena,0.0
-word:garenavn com,0.0
-word:garenavn,0.0
-word:garena vn,0.0
-word:garena vi,0.0
-word:garena membership,0.0
-word:garena com,0.0
-word:garena,0.0
-word:games,0.0
-word:haiduong,0.0
-word:haibatrung hanoi,0.0
-word:haibatrung,0.0
-word:h5,0.0
-word:group,0.0
-word:grn,0.0
-word:gr,0.0
-word:gq,0.0
-word:gov vn,0.0
-char:8.x,0.0
-word:google,0.0
-word:gob,0.0
-word:go88vn,0.0
-word:go88,0.0
-word:go,0.0
-word:global,0.0
-word:hdnd,0.0
-word:haugiang gov,0.0
-word:haugiang,0.0
-word:haquang caobang,0.0
-word:haquang,0.0
-word:hanoi gov,0.0
-word:hanoi,0.0
-word:hanam gov,0.0
-word:hanam,0.0
-word:halang caobang,0.0
-word:halang,0.0
-word:haiphong gov,0.0
-word:haiphong,0.0
-word:haihau namdinh,0.0
-word:haihau,0.0
-word:haiduong gov,0.0
-word:icu,0.0
-word:ic,0.0
-word:ib,0.0
-word:hungyen gov,0.0
-word:hungyen,0.0
-word:html,0.0
-word:hotro,0.0
-word:hotlive,0.0
-word:hotidol,0.0
-word:home,0.0
-word:hoangmai hanoi,0.0
-word:hoangmai,0.0
-word:hoabinh gov,0.0
-word:hoabinh,0.0
-word:hoaan caobang,0.0
-word:hoaan,0.0
-word:kr,0.0
-word:kiengiang gov,0.0
-word:kiengiang,0.0
-word:kienan haiphong,0.0
-word:kienan,0.0
-word:khanhhoa edu,0.0
-word:khanhhoa,0.0
-word:jaccs,0.0
-word:ir,0.0
-word:ipay,0.0
-word:io vn,0.0
-word:instagram,0.0
-word:info,0.0
-word:inc,0.0
-char:8.com,0.0
-word:id,0.0
-word:live,0.0
-word:link,0.0
-word:life,0.0
-word:lienquanmobile,0.0
-word:lienquan garena,0.0
-word:lienquan,0.0
-word:lienminh,0.0
-word:lazada,0.0
-word:laocai gov,0.0
-word:laocai,0.0
-word:lamdong gov,0.0
-word:lamdong,0.0
-word:la,0.0
-word:kz,0.0
-word:kucasino,0.0
-word:kubet,0.0
-word:membership,0.0
-word:member,0.0
-word:mail,0.0
-word:ltd,0.0
-word:lt,0.0
-word:lotte,0.0
-word:longxuyen angiang,0.0
-word:longxuyen,0.0
-word:longbien hanoi,0.0
-word:longbien,0.0
-word:longan gov,0.0
-word:longan,0.0
-word:loginame,0.0
-word:login,0.0
-word:lmhtx,0.0
-word:lmht,0.0
-word:namdinh,0.0
-word:myduc hanoi,0.0
-word:myduc,0.0
-word:my,0.0
-word:moonlive,0.0
-word:moj gov,0.0
-word:moj,0.0
-word:mofa gov,0.0
-word:mofa,0.0
-word:moduc quangngai,0.0
-word:moduc,0.0
-word:mobi,0.0
-word:ml,0.0
-word:mine,0.0
-word:membershipp,0.0
-word:membership com,0.0
-word:nhanqua,0.0
-word:nguyenbinh caobang,0.0
-word:nguyenbinh,0.0
-word:nghiahanh quangngai,0.0
-word:nghiahanh,0.0
-word:nganhang,0.0
-word:network,0.0
-char:ach,0.0
-char:ace,0.0
-word:napthe,0.0
-word:namtuliem hanoi,0.0
-word:namtuliem,0.0
-word:namtruc namdinh,0.0
-word:namtruc,0.0
-word:name,0.0
-word:namdinh gov,0.0
-word:pl,0.0
-word:phutho gov,0.0
-word:phutho,0.0
-word:phutan angiang,0.0
-word:phutan,0.0
-word:phumy baria,0.0
-word:phumy,0.0
-word:org vn,0.0
-word:online,0.0
-word:one,0.0
-word:ol,0.0
-word:nt khanhhoa,0.0
-word:nt,0.0
-char:acc,0.0
-word:ninhthuan gov,0.0
-word:ninhthuan,0.0
-word:quangninh,0.0
-word:quangngai gov,0.0
-word:quangngai,0.0
-word:quanghoa caobang,0.0
-word:quanghoa,0.0
-word:quangbinh gov,0.0
-word:quangbinh,0.0
-word:qc,0.0
-word:pw,0.0
-word:pt,0.0
-word:privateserverlinkcode,0.0
-word:pocinex,0.0
-word:plus,0.0
-word:playtogether com,0.0
-word:playtogether,0.0
-word:play,0.0
-word:scb,0.0
-word:sc0m,0.0
-word:sacombank vn,0.0
-word:sacombank com,0.0
-word:sacombank,0.0
-word:roblox com,0.0
-word:roblox,0.0
-word:ro,0.0
-word:rest,0.0
-word:red88,0.0
-word:raidenbo,0.0
-word:quocoai thudo,0.0
-word:quocoai,0.0
-word:quatanthu,0.0
-word:quatang,0.0
-word:quangninh gov,0.0
-word:sldtbxh,0.0
-word:skhdt,0.0
-word:skhcn,0.0
-word:site,0.0
-word:sin88,0.0
-word:shopee vn,0.0
-word:shopee,0.0
-char:abinh,0.0
-word:shinhan,0.0
-word:sgtvt,0.0
-word:sg,0.0
-word:service,0.0
-word:security,0.0
-word:se,0.0
-word:sct,0.0
-word:scb com,0.0
-word:sontay hanoi,0.0
-word:sontay,0.0
-word:sonoivu,0.0
-word:sonnptnt,0.0
-word:sonha quangngai,0.0
-word:sonha,0.0
-word:soldtbxh,0.0
-word:sokhdt,0.0
-word:sogtvt,0.0
-word:soctrang gov,0.0
-word:soctrang,0.0
-word:socongthuong,0.0
-word:snv,0.0
-word:snnptnt,0.0
-word:smrtbiidvv com,0.0
-word:smrtbiidvv,0.0
-word:stttt,0.0
-word:stp,0.0
-word:store,0.0
-word:stnmt,0.0
-word:stc,0.0
+char:st.c,0.0
+word:dev,0.0
+word:dhl,0.0
+word:dichvucong,0.0
+word:dien,0.0
+word:dien may,0.0
+word:dienmayxanh,0.0
+word:dienmayxanh com,0.0
+word:dateh lamdong,0.0
+char:stor,0.0
+char:smrt,0.0
+word:combined,0.0
+word:combined bps,0.0
+word:company,0.0
+word:congan,0.0
+word:congbao,0.0
+char:smr,0.0
+word:cool,0.0
+char:sma,0.0
+char:son.,0.0
+word:credit,0.0
+word:com et,0.0
+word:com my,0.0
+word:com scb,0.0
+word:com tr,0.0
+word:com tw,0.0
+word:com ua,0.0
+char:site ,0.0
+word:com ut,0.0
+char:spo,0.0
+word:cr,0.0
+word:caobang gov,0.0
+word:capital,0.0
+word:brvt,0.0
+word:brvt edu,0.0
+word:btc,0.0
+word:btcsmk,0.0
+word:btcsmk com,0.0
+word:buzz,0.0
+word:by,0.0
+word:com cn,0.0
+word:blogspot com,0.0
+word:bocongan,0.0
+word:bocongan gov,0.0
+word:bps,0.0
+word:bps uniswap,0.0
+word:bqlkcn,0.0
+word:bqlkkt,0.0
+word:bacgiang gov,0.0
+word:chodon gov,0.0
+word:choiiwinclub,0.0
+word:bz,0.0
+word:bemmomo,0.0
+word:bentre,0.0
+word:bentre gov,0.0
+word:best,0.0
+word:bet,0.0
+word:bidv,0.0
+word:cash,0.0
+word:casino,0.0
+word:cb,0.0
+word:caobang,0.0
+word:cb top,0.0
+word:cdn,0.0
+word:center,0.0
+word:center com,0.0
+word:ca,0.0
+word:camkhe,0.0
+word:camkhe phutho,0.0
+word:cantho,0.0
+char:t.edu,0.0
+word:cantho gov,0.0
+char:t.h,0.0
+word:chaudoc angiang,0.0
+char:t.t,0.0
+char:t.net,0.0
+word:chauduc,0.0
+word:chauduc baria,0.0
+word:chauduc brvt,0.0
+word:centralvip,0.0
+word:cf,0.0
+word:cfd,0.0
+word:chomoi,0.0
+word:chanle,0.0
+word:chanle196,0.0
+char:t.ne,0.0
+word:chanle38,0.0
+word:chanle88,0.0
+word:com ab,0.0
+word:com ar,0.0
+word:com au,0.0
+word:com br,0.0
+word:com cb,0.0
+word:ch,0.0
+word:chomoi angiang,0.0
+word:chomoi gov,0.0
+word:chongluadao,0.0
+char:t.ed,0.0
+word:chu,0.0
+char:t.e,0.0
+word:chuongmy,0.0
+word:chauphu,0.0
+word:chauphu angiang,0.0
+word:chauthanh,0.0
+char:t.vn ,0.0
+word:check,0.0
+char:t88,0.0
+word:checkscam,0.0
+word:chodon,0.0
+word:chodon backan,0.0
+word:chanlemm,0.0
+word:chanlemomo,0.0
+word:chat,0.0
+word:chaudoc,0.0
+char:t8,0.0
+word:chauthanh angiang,0.0
+char:u.co,0.0
+char:u.c,0.0
+char:vip.c,0.0
+char:vn-c,0.0
+char:tx,0.0
+char:vn-i,0.0
+char:vn-s,0.0
+char:tlive,0.0
+char:tliv,0.0
+word:aoec0,0.0
+char:vietn,0.0
+char:vin ,0.0
+char:vina,0.0
+char:vinh,0.0
+char:tli,0.0
+char:vip ,0.0
+char:vice,0.0
+char:tk ,0.0
+char:video,0.0
+char:vietc,0.0
+char: iwin,0.0
+char: ke,0.0
+char: kh,0.0
+char:truon,0.0
+char: hi,0.0
+char:twin,0.0
+char: hoa,0.0
+char: hot,0.0
+char: hotl,0.0
+char:ttt,0.0
+char: hu,0.0
+char: gare,0.0
+char:tw,0.0
+char: ge,0.0
+char:uv,0.0
+char:ux,0.0
+char:uye,0.0
+char:tv.,0.0
+char:tuy,0.0
+char:uyen.,0.0
+char:twi,0.0
+char:w.,0.0
+char:top ,0.0
+char:vong,0.0
+char:vp,0.0
+char:vt,0.0
+char:vt.,0.0
+char:vu,0.0
+char:vun,0.0
+char:toget,0.0
+char:tk,0.0
+char:vung,0.0
+char:vungt,0.0
+char:vn-t,0.0
+char:tog,0.0
+char:trang,0.0
+char:vn.c,0.0
+char:vn.co,0.0
+char:tran,0.0
+char:vne,0.0
+char:toge,0.0
+char:tion,0.0
+char:viet.,0.0
+char:ve.v,0.0
+char:ve.vi,0.0
+char:ve0,0.0
+char:ven,0.0
+char:ves,0.0
+char:toc,0.0
+char:vic,0.0
+char:tore,0.0
+char:weeb,0.0
+char:weebl,0.0
+char:win ,0.0
+char:tnam,0.0
+char:win.,0.0
+char:vv,0.0
+char:tna,0.0
+char:vv.,0.0
+char:vv.c,0.0
+char:vv.co,0.0
+char:wee,0.0
+char:uan.,0.0
+char:uan.g,0.0
+char: ne,0.0
+char: napt,0.0
+char: phu,0.0
+char:uang,0.0
+char:uangn,0.0
+char:uata,0.0
+char:uath,0.0
+char: iwi,0.0
+char:u.go,0.0
+char:u.gov,0.0
+char:u.v,0.0
+char: ph,0.0
+char:u.vn ,0.0
+char:us.,0.0
+char: pa,0.0
+char:uth,0.0
+char:ungta,0.0
+char:u.g,0.0
+char:trian,0.0
+char: lu,0.0
+char:tro,0.0
+char: my,0.0
+char:truc,0.0
+char:trun,0.0
+char:trung,0.0
+char:uck,0.0
+char:uct,0.0
+char:uc.,0.0
+char:udu,0.0
+char:ue.,0.0
+char:ue.g,0.0
+char:uathi,0.0
+char:uay,0.0
+char: moo,0.0
+char:ub ,0.0
+char:ub.,0.0
+char: momo,0.0
+char: mom,0.0
+char:udo,0.0
+char:vayt,0.0
+char:vayti,0.0
+char: gi,0.0
+char:vb,0.0
+char:v.c,0.0
+char:v.co,0.0
+char:v.com,0.0
+char:tria,0.0
+char:v.vn,0.0
+char: on,0.0
+char:uu,0.0
+char: cltx,0.0
+char: com,0.0
+char: cong,0.0
+char:tt.,0.0
+char: ki,0.0
+char: le,0.0
+char: lie,0.0
+char: lien,0.0
+char: iw,0.0
+char:v.vn ,0.0
+char:uoc.,0.0
+char: nhan,0.0
+char:uong.,0.0
+char:ukien,0.0
+char:un ,0.0
+char:ung.,0.0
+char:ungt,0.0
+char: go88,0.0
+char: go8,0.0
+char:vat,0.0
+char:uh,0.0
+char:ui,0.0
+char:uki,0.0
+char: go,0.0
+char:vcb,0.0
+char:vcbd,0.0
+char:vcbdi,0.0
+char:ve ,0.0
+char:ve.,0.0
+char:van,0.0
+char:ue.go,0.0
+char: sd97,0.0
+char: fb,0.0
+char: ff,0.0
+char: cs,0.0
+char: sd94,0.0
+char: di,0.0
+char: die,0.0
+char: dien,0.0
+char: clmm,0.0
+char:vns,0.0
+char:yz ,0.0
+char: sd9,0.0
+char: sd87,0.0
+word:aoec0 com,0.0
+word:api,0.0
+word:app,0.0
+word:app com,0.0
+word:app explore,0.0
+word:apple,0.0
+char: clt,0.0
+char:zada,0.0
+char:zi,0.0
+char: rik,0.0
+char: quan,0.0
+char: qua,0.0
+char:zon,0.0
+char:zz,0.0
+char:yxanh,0.0
+char: sd37,0.0
+char: eb,0.0
+char: ac,0.0
+char: sd16,0.0
+char: sd1,0.0
+char: fr,0.0
+char: fre,0.0
+char: gam,0.0
+char: game,0.0
+char: gar,0.0
+char: du,0.0
+char: sa,0.0
+char: sd3,0.0
+word:ac,0.0
+word:ac id,0.0
+word:ac jp,0.0
+word:ac uk,0.0
+word:acb,0.0
+char:tbiid,0.0
+char:tbii,0.0
+word:acb com,0.0
+word:acb vn,0.0
+word:apple support,0.0
+char:tbi,0.0
+word:baclieu gov,0.0
+word:bacninh,0.0
+word:bacninh gov,0.0
+word:bactanuyen,0.0
+word:bactanuyen binhduong,0.0
+word:bactuliem,0.0
+word:bactuliem hanoi,0.0
+word:bacgiang,0.0
+word:baclieu,0.0
+word:am,0.0
+word:amazon,0.0
+word:amazon clone,0.0
+word:angiang,0.0
+word:angiang gov,0.0
+word:annhon,0.0
+word:anphu,0.0
+word:anphu angiang,0.0
+word:account,0.0
+word:ab,0.0
+word:active tick,0.0
+word:agribank,0.0
+char: sd8,0.0
+char: mi,0.0
+word:agribanks,0.0
+char: memb,0.0
+word:ai,0.0
+char: mem,0.0
+word:aimarketing,0.0
+word:alwayswin,0.0
+word:active,0.0
+char:thon,0.0
+char:tho.,0.0
+char:xac,0.0
+char:xah,0.0
+char:tho,0.0
+char:xaho,0.0
+char:xahoi,0.0
+char:thien,0.0
+char:xan,0.0
+char: phuo,0.0
+char:work,0.0
+char:ww,0.0
+char:thie,0.0
+char:yto,0.0
+char:ytog,0.0
+char:ytoge,0.0
+char:ther,0.0
+char:yv,0.0
+char:tic,0.0
+char:xanh,0.0
+char:von,0.0
+char:xt,0.0
+char:tp,0.0
+char:thap.,0.0
+char:thap,0.0
+char:than,0.0
+char:xu,0.0
+char:th99,0.0
+char:xua,0.0
+char:xs,0.0
+char:xyz,0.0
+char:xyz ,0.0
+char:y-,0.0
+char:xe,0.0
+char:xh,0.0
+char:xi,0.0
+char:xm,0.0
+char:th9,0.0
+char:xp,0.0
+char:thong,0.0
+char:xuan,0.0
+word:66club,0.0
+word:789bet,0.0
+word:789club,0.0
+word:7v,0.0
+word:88,0.0
+word:92lottery,0.0
+char:tim,0.0
+word:0840113vn,0.0
+char:tiki,0.0
+char:yx,0.0
+word:2021 com,0.0
+word:24,0.0
+word:247,0.0
+char:tau,0.0
+word:24h,0.0
+word:24h com,0.0
+word:24live,0.0
+char:tar,0.0
+char: pl,0.0
+char:zad,0.0
+word:2021,0.0
+char:yxa,0.0
+char:yxan,0.0
+char:yl,0.0
+char:thuon,0.0
+char:thuo,0.0
+char:yti,0.0
+char:yb,0.0
+char:thuat,0.0
+char:yd,0.0
+word:567live,0.0
+char:thua,0.0
+char:tinh,0.0
+char:yen.,0.0
+char:yg,0.0
+char:yh,0.0
+char:y.com,0.0
+char:y.vn,0.0
+char:y.vn ,0.0
+char:ting,0.0
+word:365bet,0.0
+char:thuan,0.0
 word:sso,0.0
-word:space,0.0
-word:soyte,0.0
-word:soxaydung,0.0
-word:sovhttdl,0.0
-word:sotuphap,0.0
-word:sotttt,0.0
-word:sotaichinh,0.0
-word:sontinh quangngai,0.0
-word:sontinh,0.0
-word:sontay quangngai,0.0
-word:team,0.0
-word:tdtc,0.0
-word:tayninh gov,0.0
-word:tayninh,0.0
-word:task,0.0
-word:tanchau angiang,0.0
-word:tanchau,0.0
-word:taikhoan,0.0
-word:tai,0.0
-word:syt,0.0
-word:sxd,0.0
-word:svhttdl,0.0
-word:support,0.0
-word:sunvn,0.0
-word:sun,0.0
-word:sukien,0.0
-word:thanhtri hanoi,0.0
-word:thanhtri,0.0
-word:thanhtra,0.0
-word:thanhpho quangngai,0.0
-word:thanhpho,0.0
-word:thanhoai hanoi,0.0
-word:thanhoai,0.0
-word:thaibinh gov,0.0
-word:thaibinh,0.0
-word:thachthat hanoi,0.0
-word:thachthat,0.0
-word:thachan caobang,0.0
+word:sso garena,0.0
+word:stc,0.0
+word:thabet,0.0
+word:thabet88,0.0
 word:thachan,0.0
-word:techcombank vn,0.0
-word:techcombank,0.0
+word:thachan caobang,0.0
+word:thachthat,0.0
+word:thachthat hanoi,0.0
+word:thaibinh,0.0
+word:thaibinh gov,0.0
 word:tech,0.0
-word:today,0.0
-word:to,0.0
-word:tinhbien angiang,0.0
-word:tinhbien,0.0
-word:tindung,0.0
-word:tiki,0.0
-word:tiengiang gov,0.0
-word:tiengiang,0.0
-word:thudo gov,0.0
-word:thudo,0.0
-word:thuathienhue gov,0.0
-word:thuathienhue,0.0
-word:thoaison angiang,0.0
-word:thoaison,0.0
+word:eu,0.0
+word:techcombank com,0.0
+word:techcombank online,0.0
+word:techcombank vn,0.0
+word:tel,0.0
+word:tg,0.0
+word:th,0.0
+word:tayninh,0.0
+word:tayninh gov,0.0
+word:tb,0.0
+word:tc,0.0
+word:tcdbt,0.0
+word:tcdbt edu,0.0
+word:tdtc,0.0
+word:techcombank,0.0
+word:syt,0.0
+word:tai,0.0
+word:tai789,0.0
+word:taib52,0.0
+word:taib52 vin,0.0
+word:taikhoan,0.0
+word:su,0.0
+word:sukien,0.0
+word:sukien com,0.0
+word:sun,0.0
+word:sunvn,0.0
+word:support,0.0
+word:ssc,0.0
+word:svip,0.0
+word:steam,0.0
+word:stnmt,0.0
+word:store,0.0
+word:stormkit,0.0
+word:stormkit dev,0.0
+word:stp,0.0
+word:stttt,0.0
+word:studio,0.0
+word:soyte,0.0
+word:sp,0.0
+word:sp0m,0.0
+word:space,0.0
+word:svhttdl,0.0
 word:thanhxuan hanoi,0.0
-word:thanhxuan,0.0
-char:abin,0.0
-char:abi,0.0
-char: 567,0.0
-char: 56,0.0
-char: 24,0.0
-word:travinh gov,0.0
+word:the,0.0
+word:thegioididong,0.0
+word:thoaison,0.0
+word:thainguyen,0.0
+word:thainguyen gov,0.0
+word:thanhcong,0.0
+word:thanhoai,0.0
+word:thanhoai hanoi,0.0
+word:thanhpho,0.0
+word:thanhpho namdinh,0.0
+word:thanhpho quangngai,0.0
+word:team,0.0
 word:travinh,0.0
-word:trade,0.0
-word:trabong quangngai,0.0
-word:trabong,0.0
-word:tr,0.0
-word:tphcm gov,0.0
-word:tphcm,0.0
-word:tpbank,0.0
-char:a.vn ,0.0
-word:tokyo,0.0
-word:tunghia,0.0
-word:tuangiao gov,0.0
-word:tuangiao,0.0
-word:trx,0.0
-word:trungkhanh caobang,0.0
-word:trungkhanh,0.0
-word:triton angiang,0.0
+word:travinh gov,0.0
+word:trian,0.0
 word:triton,0.0
-char: chan,0.0
-char: cha,0.0
-char:a.vn,0.0
-char: ca,0.0
-char: bo,0.0
-char: bbli,0.0
-char: bbl,0.0
-char: bb,0.0
-word:vaytien,0.0
-word:vaynganhang,0.0
-word:vay com,0.0
-word:vay,0.0
-word:vass gov,0.0
-word:vass,0.0
-word:uz,0.0
-word:ut,0.0
-word:usdt,0.0
-word:unghoa thudo,0.0
-word:unghoa,0.0
-word:ubndtp caobang,0.0
-word:ubndtp,0.0
-word:ua,0.0
-word:tw,0.0
-word:tunghia quangngai,0.0
-word:vietnam com,0.0
-word:vietnam,0.0
-word:vietinbank,0.0
-word:vietcombank247 com,0.0
-word:vietcombank247,0.0
-word:vietcombank,0.0
-word:video xyz,0.0
-word:video,0.0
-word:vi com,0.0
-word:vi,0.0
-word:vercel app,0.0
-word:vercel,0.0
-word:vc,0.0
-word:vb,0.0
-word:vayvon,0.0
-word:vaytinchap,0.0
-word:vin,0.0
-word:yenbai gov,0.0
-word:yenbai,0.0
-word:yd,0.0
-word:xyz,0.0
-word:xuyenmoc baria,0.0
-word:xuyenmoc,0.0
-word:xuantruong namdinh,0.0
-word:xuantruong,0.0
-word:vungtau gov,0.0
-word:vungtau baria,0.0
-word:vungtau,0.0
-word:vpubnd,0.0
-word:vps,0.0
-word:vpbbank com,0.0
+word:triton angiang,0.0
+word:tron,0.0
+word:trungkhanh,0.0
+word:tphcm gov,0.0
+word:tq,0.0
+word:tqc,0.0
+word:tr,0.0
+word:trabong,0.0
+word:trabong quangngai,0.0
+word:trang,0.0
+word:taikhoan garena,0.0
+word:taiv8,0.0
+word:tanchau,0.0
+word:tanchau angiang,0.0
+word:tanlap,0.0
+word:task,0.0
+word:tayho,0.0
+word:tayho hanoi,0.0
+word:tick,0.0
+word:tick tooltip,0.0
+word:tiengiang,0.0
+word:tiengiang gov,0.0
+word:tiki,0.0
+word:thanhxuan,0.0
+word:tikivip,0.0
+word:tindung,0.0
+word:thoaison angiang,0.0
+word:thongtin,0.0
+word:thuathienhue,0.0
+word:thuathienhue gov,0.0
+word:thudaumot,0.0
+word:thudaumot binhduong,0.0
+word:thudo,0.0
+word:thudo gov,0.0
+word:thanhtra,0.0
+word:thanhtri,0.0
+word:thanhtri hanoi,0.0
+word:tikishop,0.0
+word:rs,0.0
+word:rc,0.0
+word:re,0.0
+word:red88,0.0
+word:remitex,0.0
+word:rest,0.0
+word:rf,0.0
+word:rf gd,0.0
+word:rik,0.0
+word:quatang,0.0
+word:quatangshopee,0.0
+word:quatangshopee online,0.0
+word:sxd,0.0
+word:quiz,0.0
+word:quocoai,0.0
+word:quocoai thudo,0.0
+word:raidenbo,0.0
+word:shopmsuong,0.0
+word:sieumomo,0.0
+word:sieuno,0.0
+word:sin88,0.0
+word:site,0.0
+word:sk,0.0
+word:skhcn,0.0
+word:skhdt,0.0
+word:shinhan,0.0
+word:quatanthu,0.0
+word:pools,0.0
+word:pools ethereum,0.0
+word:pr,0.0
+word:privateserverlinkcode,0.0
+word:profile,0.0
+word:pt,0.0
+word:phutho gov,0.0
+word:pk,0.0
+word:pl,0.0
+word:play,0.0
+word:playgo88,0.0
+word:playtogether,0.0
+word:playtogether com,0.0
+word:rootpp,0.0
+word:run,0.0
+word:sabasports,0.0
+word:sacombank,0.0
+word:sacombank com,0.0
+word:sacombank vn,0.0
+word:sbv,0.0
+word:sbv gov,0.0
+word:rik678,0.0
+word:rikvip,0.0
+word:rn,0.0
+word:ro,0.0
+word:roblox,0.0
+word:roblox com,0.0
+word:plus,0.0
+word:soxaydung,0.0
+word:sonha,0.0
+word:sonha quangngai,0.0
+word:sonnptnt,0.0
+word:sonoivu,0.0
+word:sonongnghiep,0.0
+word:sontay,0.0
+word:sontay hanoi,0.0
+word:sontay quangngai,0.0
+word:soctrang gov,0.0
+word:sogtvt,0.0
+word:soicau247,0.0
+word:shinhan com,0.0
+word:sokhdt,0.0
+word:soldtbxh,0.0
+word:solutions,0.0
+word:songoaivu,0.0
+word:sldtbxh,0.0
+word:smrtbiidvv,0.0
+word:smrtbiidvv com,0.0
+word:sngv,0.0
+word:snnptnt,0.0
+word:snv,0.0
+word:socongthuong,0.0
+word:soctrang,0.0
+word:svip com,0.0
+word:sokhcn,0.0
+word:shinhanbank,0.0
+word:shopee,0.0
+word:shopee com,0.0
+word:shopee vn,0.0
+word:shopeetro,0.0
+word:sendo,0.0
+word:service,0.0
+word:sg,0.0
+word:sgddt,0.0
+word:sgtvt,0.0
+word:sh,0.0
+word:shb,0.0
+word:shb com,0.0
+word:sovhttdl,0.0
+word:sc0m,0.0
+word:scb,0.0
+word:scb com,0.0
+word:sct,0.0
+word:sdklll,0.0
+word:se,0.0
+word:security,0.0
+word:sontinh,0.0
+word:sontinh quangngai,0.0
+word:sotaichinh,0.0
+word:sotnmt,0.0
+word:sotttt,0.0
+word:sotuphap,0.0
+word:sc,0.0
+word:vn ebank,0.0
+word:vn hc,0.0
+word:vn ic,0.0
 word:vpbank,0.0
+word:vpbank com,0.0
+word:vpbank vn,0.0
 word:vpbbank,0.0
-char:5.co,0.0
-char:5.c,0.0
-char:4h.,0.0
-char:47.co,0.0
-char:47.c,0.0
-char:47.,0.0
-char:4.com,0.0
-word:xn,0.0
-word:xacminh,0.0
-word:x8vn,0.0
-word:www,0.0
-word:ww,0.0
-word:ws,0.0
-word:world,0.0
+word:vpbbank com,0.0
+word:vps,0.0
+word:vps com,0.0
+word:vpub,0.0
+word:vngame,0.0
+word:trade,0.0
+word:vnipay info,0.0
+word:vnloto,0.0
+word:vnn,0.0
+word:vnpt,0.0
+word:vongquay,0.0
+word:vp,0.0
+word:vn zg,0.0
+word:vn zr,0.0
+word:vn88,0.0
+word:vnbiddv,0.0
+word:vnbiddv com,0.0
+word:yenbai gov,0.0
+word:yo88vn,0.0
+word:vnipay,0.0
+word:vn tb,0.0
+word:vn tc,0.0
+word:vn th,0.0
+word:vn tiki,0.0
+word:vn tk,0.0
+word:vn tn,0.0
+word:vn top,0.0
+word:vn nhanquatang,0.0
+word:vn nt,0.0
+word:vn ol,0.0
+word:vn pl,0.0
+word:vn re,0.0
+word:vn ro,0.0
+word:vn cv,0.0
+word:vn security,0.0
+word:vn ipay,0.0
+word:vn iu,0.0
+word:vn iy,0.0
+word:vn iz,0.0
+word:vn lt,0.0
+word:vn ly,0.0
+word:vn nc,0.0
+word:vn nhanqua,0.0
+word:vn cn,0.0
+word:vn com,0.0
+word:vn cr,0.0
+word:vn ct,0.0
+word:vn sc,0.0
+word:vnembassy,0.0
+word:vng,0.0
+word:vn tq,0.0
+word:vn ty,0.0
+under_cnt,0.0
+char: ca,0.0
+char: 5,0.0
+char: cha,0.0
+char: chan,0.0
+char: cho,0.0
+char: clm,0.0
+char: bbl,0.0
 word:you88,0.0
+char: bin,0.0
+char: binh,0.0
+char: bit,0.0
+char: ap,0.0
+char: ban,0.0
+char: bao,0.0
+char: bb,0.0
+char: 6,0.0
+char: 7,0.0
+word:vn ur,0.0
+word:vn uz,0.0
+word:vn vc,0.0
+word:vn vi,0.0
+char: bbli,0.0
+word:za,0.0
+word:zg,0.0
+word:zing,0.0
+word:zing vn,0.0
+char: 24,0.0
+word:xuantruong,0.0
+word:xuantruong namdinh,0.0
+word:xuyenmoc,0.0
+word:xuyenmoc baria,0.0
+word:yanglyang,0.0
+word:yd,0.0
+word:yenbai,0.0
+word:xacminhtaikhoan,0.0
+word:vnconsulate,0.0
+word:xacnhan vn,0.0
+word:xanh,0.0
+word:xanh net,0.0
+word:xn,0.0
+word:xoilac,0.0
+word:xtgem,0.0
+word:world,0.0
+word:ws,0.0
+char:789,0.0
+char:789.,0.0
+char:79,0.0
+char:79.,0.0
+char: 56,0.0
+word:xacnhan,0.0
+word:unghoa thudo,0.0
+word:unicefcicr,0.0
+word:unikey,0.0
+word:tuyendung,0.0
+word:tuyenquang,0.0
+word:tuyenquang gov,0.0
+word:tw,0.0
+word:ty,0.0
+word:ua,0.0
+word:ubmttq,0.0
+word:trungkhanh caobang,0.0
+word:truongchinhtri,0.0
+word:vn sp,0.0
+word:tt,0.0
+word:tuangiao,0.0
+word:tuangiao gov,0.0
+word:tunghia,0.0
+word:tunghia quangngai,0.0
+word:vc,0.0
+word:vcb,0.0
+word:vercel,0.0
+word:vercel app,0.0
+word:vi,0.0
+word:vi com,0.0
+word:vi ga,0.0
+word:vib,0.0
+word:trx,0.0
+word:trade com,0.0
+word:today,0.0
+word:tokyo,0.0
+word:tools,0.0
+word:tooltip,0.0
+word:tooltip combined,0.0
+word:top,0.0
+word:tpbank,0.0
+word:tphcm,0.0
+word:tindungnganhang,0.0
+word:tinhbien,0.0
+word:tinhbien angiang,0.0
+word:tinhdoan,0.0
+word:unghoa,0.0
+word:tn,0.0
+word:to,0.0
+word:tobet88,0.0
+word:uniswap,0.0
+word:uniswap vercel,0.0
+word:update,0.0
+word:ur,0.0
+word:usdt,0.0
+word:usdt com,0.0
+word:usename,0.0
+word:ubndtp,0.0
+word:ubndtp caobang,0.0
+word:ukraine,0.0
+word:tk,0.0
+word:vn cb,0.0
+word:vn cm,0.0
+word:vimomo,0.0
+word:vin,0.0
+word:vinally,0.0
+word:vinhloi,0.0
+word:vinhloi baclieu,0.0
+word:vinhphuc,0.0
+word:vinhphuc gov,0.0
+word:vip,0.0
+word:vietcredit,0.0
+word:vietinbank,0.0
+word:vaynhanh,0.0
+word:vietnam,0.0
+word:vietnam com,0.0
+word:vietnam vn,0.0
+word:vietnamairslines,0.0
+word:viettel,0.0
+word:video,0.0
+word:video xyz,0.0
+word:vidientu,0.0
+word:vidientu com,0.0
+word:vietcombank,0.0
+word:vietcombank com,0.0
+word:vietcombank247,0.0
+word:vietcombank247 com,0.0
+word:vietinbank com,0.0
+word:vaytheoluong,0.0
+word:vaytien,0.0
+word:vaytieudung,0.0
+word:vaytinchap,0.0
+word:vayvon,0.0
+word:vayvonnganhang,0.0
+word:vb,0.0
+word:v99,0.0
+word:vaobo88,0.0
+word:vass,0.0
+word:vass gov,0.0
+word:vast,0.0
+word:vay,0.0
+word:vn ac,0.0
+word:vaynganhang,0.0
+word:user,0.0
+word:users,0.0
+word:ut,0.0
+word:ut top,0.0
+word:utt,0.0
+word:uz,0.0
+word:v66pm,0.0
+word:v66pm com,0.0
+word:vip com,0.0
+word:vipham,0.0
+word:vipoasis,0.0
+word:vn 7v,0.0
+word:vay com,0.0
+word:github,0.0
+word:github io,0.0
+word:haugiang,0.0
+word:haugiang gov,0.0
+word:hc,0.0
+word:hdnd,0.0
+word:help,0.0
+word:hlhpn,0.0
+word:hnd,0.0
+word:hoaan,0.0
+word:halleydragon,0.0
+word:hanam,0.0
+word:pocinex,0.0
+word:hanoi,0.0
+word:hanoi gov,0.0
+word:hanvely,0.0
+word:haquang,0.0
+word:haquang caobang,0.0
+word:haiduong,0.0
+word:haiduong gov,0.0
+word:haihau,0.0
+word:haihau namdinh,0.0
+word:haiphong,0.0
+word:haiphong gov,0.0
+word:halang,0.0
+word:halang caobang,0.0
+word:hanam gov,0.0
+word:google com,0.0
+word:goshopee,0.0
+word:gov br,0.0
+word:gov cn,0.0
+word:gov in,0.0
+word:gov vn,0.0
+word:go88vip,0.0
+word:go88vn,0.0
+word:go88vn fun,0.0
+word:gob,0.0
+word:goe,0.0
+word:goe defi,0.0
+word:gold,0.0
+word:gionghatvietnhi,0.0
+word:gkfxprime,0.0
+word:global,0.0
+word:global com,0.0
+word:go,0.0
+word:go 88,0.0
+word:go789,0.0
+word:go88,0.0
+word:go88v2,0.0
+word:gialam,0.0
+word:gialam hanoi,0.0
+word:gift,0.0
+word:giftcode,0.0
+word:giftcode com,0.0
+word:goldenvips,0.0
+word:hotlive3,0.0
+word:hotlive4,0.0
+word:hotlive5,0.0
+word:hoaan caobang,0.0
+word:hoabinh,0.0
+word:hoabinh gov,0.0
+word:hoangmai,0.0
+word:hoangmai hanoi,0.0
+word:home,0.0
+word:homes,0.0
+word:host,0.0
+word:iu,0.0
+word:gplxgov,0.0
+word:iy,0.0
+word:iz,0.0
+word:jaccs,0.0
+word:jdb66,0.0
+word:jun88,0.0
+word:io amazon,0.0
+word:io netflix,0.0
+word:io vn,0.0
+word:ipay,0.0
+word:ir,0.0
+word:is,0.0
+word:it,0.0
+word:inc,0.0
+word:iwin9,0.0
+word:gq,0.0
+word:gr,0.0
+word:grn,0.0
+word:group,0.0
+word:h5,0.0
+word:haibatrung,0.0
+word:haibatrung hanoi,0.0
+word:hotlive8,0.0
+word:hotlive9,0.0
+word:hotro,0.0
+word:html,0.0
+word:hu,0.0
+word:hungyen,0.0
+word:hotlive2,0.0
+word:ib,0.0
+word:hotlive6,0.0
+word:hotlive7,0.0
+word:hotlive73,0.0
+word:hotlive74,0.0
+word:hotlive75,0.0
+word:hotlive76,0.0
+word:hotlive78,0.0
+word:hotlive79,0.0
+word:hotidol,0.0
+word:hotlive,0.0
+word:hotlive1,0.0
+word:hotlive10,0.0
+word:hungyen gov,0.0
+word:easy,0.0
+word:donduong lamdong,0.0
+word:donganh,0.0
+word:donganh hanoi,0.0
+word:dongda,0.0
+word:dongda hanoi,0.0
+word:dongnai,0.0
+word:dongnai gov,0.0
+word:dongthap,0.0
+word:do,0.0
+word:doge,0.0
+word:doge mine,0.0
+word:google,0.0
+word:dogecoin mine,0.0
+word:dogeminer,0.0
+word:dogemining,0.0
+word:donduong,0.0
+word:fix,0.0
+word:fix active,0.0
+word:fo4,0.0
+word:fo4 garena,0.0
+word:fpttrolynhansu,0.0
+word:fr,0.0
+word:free,0.0
+word:free fire,0.0
+word:ff member,0.0
+word:dogecoin,0.0
+word:dcs,0.0
+word:dcs vn,0.0
+word:dd7,0.0
+word:ddns,0.0
+word:ddns net,0.0
+word:defi,0.0
+word:dalat lamdong,0.0
+word:danguykhoibinhthuan,0.0
+word:danguykhoibinhthuan vn,0.0
+word:danphuong,0.0
+word:danphuong hanoi,0.0
+word:datdo,0.0
+word:datdo baria,0.0
+word:earn buzz,0.0
+word:ebank,0.0
+word:ebank com,0.0
+word:ebanking,0.0
+word:edu vn,0.0
+word:ee88,0.0
+word:eg,0.0
+word:es,0.0
+word:dongthap gov,0.0
+word:ducpho,0.0
+word:ducpho quangngai,0.0
+word:ductrong,0.0
+word:ductrong lamdong,0.0
+word:earn,0.0
+word:dateh,0.0
+word:gg,0.0
+word:gi8vn,0.0
+word:garena xyz,0.0
+word:garenaa,0.0
+word:garenafreefire,0.0
+word:garenamembership,0.0
+word:garenas,0.0
+word:garenavn,0.0
+word:garenavn com,0.0
+word:garenavn xyz,0.0
+word:garena com,0.0
+word:garena ff,0.0
+word:ff membership,0.0
+word:garena membership,0.0
+word:garena net,0.0
+word:garena sukien,0.0
+word:garena vi,0.0
+word:garena vn,0.0
+word:freefire,0.0
+word:freefiremembership,0.0
+word:fun,0.0
+word:fund,0.0
+word:ga,0.0
+word:game,0.0
+word:games,0.0
+word:garena,0.0
+word:garena freefire,0.0
+word:ffgarena,0.0
+word:fi,0.0
+word:fi88,0.0
+word:finance,0.0
+word:fire,0.0
+word:fit,0.0
+word:exness,0.0
+word:exness com,0.0
+word:facebook,0.0
+word:facebook blogspot,0.0
+word:facebook com,0.0
+word:ff,0.0
+word:ff com,0.0
+word:gentinggroup,0.0
+word:et,0.0
+word:et games,0.0
+word:eth,0.0
+word:eth com,0.0
+word:ethereum,0.0
+char:sd1,0.0
+word:exchange,0.0
+word:eximbank,0.0
+word:garrena,0.0
+word:garrena com,0.0
+word:gay,0.0
+word:gd,0.0
+word:gdn,0.0
+word:ff garena,0.0
+word:mmlive,0.0
+word:mobi,0.0
+word:mobile,0.0
+word:ng,0.0
+word:nganhang,0.0
+word:nganhang online,0.0
+word:nghiahanh,0.0
+word:nghiahanh quangngai,0.0
+word:nguyenbinh,0.0
+word:nguyenbinh caobang,0.0
+word:nhanqua,0.0
+word:net vn,0.0
+word:inc com,0.0
+word:netflix clone,0.0
+word:network,0.0
+word:new,0.0
+word:new vietcombank,0.0
+word:newname,0.0
+word:news,0.0
+word:napgame,0.0
+word:napthe,0.0
+word:naptheff,0.0
+word:napthefreefire,0.0
+word:naptheplaytogether,0.0
+word:nc,0.0
+word:neo,0.0
+word:netflix,0.0
+word:mpos,0.0
+word:msci1,0.0
+word:mu9,0.0
+word:mx,0.0
+word:my,0.0
+word:myduc,0.0
+word:myduc hanoi,0.0
+word:moj,0.0
+word:moj gov,0.0
+word:mom,0.0
+word:momo,0.0
+word:money,0.0
+word:moneygram,0.0
+word:ml,0.0
+word:moon,0.0
+word:moduc,0.0
+word:moduc quangngai,0.0
+word:mof,0.0
+word:mof gov,0.0
+word:mofa,0.0
+word:mofa gov,0.0
+word:moh,0.0
+word:moh gov,0.0
+word:miner,0.0
+word:minhlong,0.0
+word:minhlong quangngai,0.0
+word:mining,0.0
+word:monster,0.0
+word:online,0.0
+word:online com,0.0
+word:nhanquatang,0.0
+word:nhnn,0.0
+word:nic,0.0
+word:ninhthuan,0.0
+word:ninhthuan gov,0.0
+word:nl,0.0
+word:no,0.0
+word:nongthonmoi,0.0
+word:quangbinh gov,0.0
+word:quanghoa,0.0
+word:mylotte,0.0
+word:quangngai,0.0
+word:quangngai gov,0.0
+word:quangninh,0.0
+word:quangninh gov,0.0
+word:quangtrung,0.0
+word:pubg,0.0
+word:pubgmobile,0.0
+word:pubgmobilevn,0.0
+word:pubgmobilevn com,0.0
+word:pw,0.0
+word:qc,0.0
+word:qt,0.0
+word:quangbinh,0.0
+word:quanghoa caobang,0.0
+word:namdinh,0.0
+word:namdinh gov,0.0
+word:name,0.0
+word:namtruc,0.0
+word:namtruc namdinh,0.0
+word:namtuliem,0.0
+word:namtuliem hanoi,0.0
+word:ph,0.0
+word:phumy,0.0
+word:phumy baria,0.0
+word:phuoclong,0.0
+word:phuoclong baclieu,0.0
+word:phutan,0.0
+word:one com,0.0
+word:phutho,0.0
+word:or,0.0
+word:org uk,0.0
+word:org vn,0.0
+word:pay,0.0
+word:payment,0.0
+word:payon,0.0
+word:pbgdpl,0.0
+word:nt,0.0
+word:nt khanhhoa,0.0
+word:office,0.0
+word:ol,0.0
+word:one,0.0
+word:phutan angiang,0.0
+word:laocai,0.0
+word:laocai gov,0.0
+word:kr,0.0
+word:ku,0.0
+word:kubet,0.0
+word:kubet88,0.0
+word:kucasino,0.0
+word:kz,0.0
+word:la,0.0
+word:lamdong,0.0
+word:khanhhoa,0.0
+word:khanhhoa edu,0.0
+word:moonlive,0.0
+word:kienan,0.0
+word:kienan haiphong,0.0
+word:kiengiang,0.0
+word:kiengiang gov,0.0
+word:km,0.0
+word:lottolyzer,0.0
+word:love,0.0
+word:lqmb,0.0
+word:lqmb com,0.0
+word:lr,0.0
+word:ls,0.0
+word:lt,0.0
+word:ltd,0.0
+word:khobac,0.0
+word:info,0.0
+word:info vn,0.0
+word:ink,0.0
+word:instagram,0.0
+word:install,0.0
+word:invest,0.0
+word:ibank,0.0
+word:ic,0.0
+word:icu,0.0
+word:id,0.0
+word:ie,0.0
+word:il,0.0
+word:im,0.0
+word:langson gov,0.0
+word:lazada,0.0
+word:lazada1,0.0
+word:lazada1vn,0.0
+word:lazada6,0.0
+word:lazadaapp,0.0
+word:ldld,0.0
+word:lg,0.0
+word:lienminh,0.0
+word:lamdong dcs,0.0
+word:lamdong gov,0.0
+word:lamgiau,0.0
+word:langddys,0.0
+word:langson,0.0
+word:in,0.0
+word:mic,0.0
+word:mic gov,0.0
+word:mine,0.0
+word:member com,0.0
+word:member garena,0.0
+word:memberrship,0.0
+word:membership,0.0
+word:membership com,0.0
+word:membershipp,0.0
+word:membershipp garena,0.0
+word:memberships,0.0
+word:matrix,0.0
+word:longbien,0.0
+word:may xanh,0.0
+word:may88,0.0
+word:mc,0.0
+word:media,0.0
+word:member,0.0
+word:lv,0.0
+word:ly,0.0
+word:ma,0.0
+word:mail,0.0
+word:manclub,0.0
+word:mard,0.0
+word:mard gov,0.0
+word:marketing,0.0
+word:may,0.0
+word:longbien hanoi,0.0
+word:longdien,0.0
+word:longdien baria,0.0
+word:longthanh,0.0
+word:longxuyen,0.0
+word:longxuyen angiang,0.0
+word:lotte,0.0
+word:liximomo,0.0
+word:lmht,0.0
+word:lmhtx,0.0
+word:login,0.0
+word:loginame,0.0
+word:lol,0.0
+word:menberships,0.0
+word:longan gov,0.0
+word:lienquan,0.0
+word:lienquan com,0.0
+word:lienquan garena,0.0
+word:lienquanmobile,0.0
+word:life,0.0
+word:link,0.0
+word:live,0.0
+word:liweike,0.0
+word:memberships com,0.0
+word:membershipsvn,0.0
+word:membeship,0.0
+word:menber,0.0
+word:longan,0.0
+char:eng,0.0
+char:engi,0.0
+char:ember,0.0
+char:emi,0.0
+char:emo,0.0
+char:en-,0.0
+char:en.c,0.0
+char:eli,0.0
+char:em.,0.0
+char:ema,0.0
+char:emb,0.0
+char:pba,0.0
+char:efir,0.0
+char:efire,0.0
+char:ega,0.0
+char:eh,0.0
+char:ere,0.0
+char:ersh,0.0
+char:ershi,0.0
+char:ervi,0.0
+char:eo.x,0.0
+char:eo.xy,0.0
+char:er.,0.0
+char:embe,0.0
+char:51,0.0
+char:52,0.0
+char:52.,0.0
+char:4h,0.0
+char:4h.,0.0
+char:4h.c,0.0
+char:4h.co,0.0
+char:4l,0.0
+char:5.c,0.0
+char:5.co,0.0
+char:45,0.0
+char:enb,0.0
+char:47.c,0.0
+char:47.co,0.0
+char:48,0.0
+char:49,0.0
+char:4.x,0.0
+char:4.xy,0.0
+char:eas,0.0
+char:eba,0.0
+char:eban,0.0
+char:ebank,0.0
+char:ena-,0.0
+char:ena.c,0.0
+char:46,0.0
+char:etc,0.0
+char:etco,0.0
+char:etcom,0.0
+char:ethe,0.0
+char:es.co,0.0
+char:18.,0.0
+char:19,0.0
+char:2.co,0.0
+char:37,0.0
+char:38,0.0
+char:39,0.0
+char:erc,0.0
+char:4.co,0.0
+char:4.com,0.0
+char:32,0.0
+char:33,0.0
+char:33.,0.0
+char:33.c,0.0
+char:33.co,0.0
+char:34,0.0
+char:3.x,0.0
+char:3.xy,0.0
+char:3.xyz,0.0
+char:31,0.0
+char:4.c,0.0
+char:enqu,0.0
+char:enqua,0.0
+char:ens,0.0
+char:entr,0.0
+char:entu,0.0
+char:eo.,0.0
+char:engia,0.0
+char:enhu,0.0
+char:enhue,0.0
+char:enm,0.0
+char:enma,0.0
+char:et.v,0.0
+char:enq,0.0
+char:eu.,0.0
+char:ev,0.0
+char:evn,0.0
+char:ether,0.0
+char:eti,0.0
+char:etn,0.0
+char:etna,0.0
+char:etnam,0.0
+char:etr,0.0
+char:ett,0.0
+char:et.co,0.0
+char:enmay,0.0
+char:de.,0.0
+char:de.c,0.0
+char:de.co,0.0
+char:deo,0.0
+char:deo.,0.0
+char:da.,0.0
+char:dai,0.0
+char:dan,0.0
+char:du.vn,0.0
+char:duc,0.0
+char:dung,0.0
+char:50,0.0
+char:duon,0.0
+char:duong,0.0
+char:dt.,0.0
+char:du.v,0.0
+char:do.,0.0
+char:dog,0.0
+char:doge,0.0
+char:don,0.0
+char:dong,0.0
+char:dong.,0.0
+char:dongt,0.0
+char:dinh.,0.0
+char:duo,0.0
+char:d94,0.0
+char:d97,0.0
+char:cy,0.0
+char:d-,0.0
+char:d1,0.0
+char:ct.,0.0
+char:cuo,0.0
+char:cuon,0.0
+char:cuong,0.0
+char:cv,0.0
+char:cx,0.0
+char:de ,0.0
+char:cre,0.0
+char:dich,0.0
+char:die,0.0
+char:dien,0.0
+char:dienm,0.0
+char:dient,0.0
+char:dig,0.0
+char:dinh,0.0
+char:deo.x,0.0
+char:df,0.0
+char:dg,0.0
+char:dia,0.0
+char:cp,0.0
+char:eebl,0.0
+char:eebly,0.0
+char:eef,0.0
+char:eefi,0.0
+char:eefir,0.0
+char:edi,0.0
+char:edit,0.0
+char:edu.,0.0
+char:edu.v,0.0
+char:ee.,0.0
+char:ebl,0.0
+char:dit,0.0
+char:ebly.,0.0
+char:ebo,0.0
+char:eco,0.0
+char:24l,0.0
+char:25,0.0
+char:26,0.0
+char:28,0.0
+char:29,0.0
+char:5.com,0.0
+char:5.x,0.0
+char:5.xy,0.0
+char:5.xyz,0.0
+char:ebly,0.0
+char:dk,0.0
+char:dl,0.0
+char:dm,0.0
+char:e0,0.0
+char:e1,0.0
+char:e3,0.0
+char:e5,0.0
+char:e7,0.0
+char:e8,0.0
+char:e88,0.0
+char:e.vi,0.0
+char:eeb,0.0
+char:e.vn ,0.0
+char:e.x,0.0
+char:e.xy,0.0
+char:e.xyz,0.0
+char:e.go,0.0
+char:e.gov,0.0
+char:e.ne,0.0
+char:e.s,0.0
+char:e.t,0.0
+char:dv.,0.0
+char:e.g,0.0
+char:ee.c,0.0
+char:e.vip,0.0
+char:2.xy,0.0
+char:2.xyz,0.0
+char:202,0.0
+char:2021,0.0
+char:2021.,0.0
+char:2022,0.0
+char:17,0.0
+char:guye,0.0
+char:guyen,0.0
+char:gv,0.0
+char:h-,0.0
+char:24h.,0.0
+char:hec,0.0
+char:her,0.0
+char:her.,0.0
+char:het,0.0
+char:heth,0.0
+char:hh,0.0
+char:hau.,0.0
+char:haud,0.0
+char:hb,0.0
+char:hc,0.0
+char:hco,0.0
+char:hd,0.0
+char:he.,0.0
+char:h.g,0.0
+char:h.go,0.0
+char:h.gov,0.0
+char:h.h,0.0
+char:guy,0.0
+char:021.c,0.0
+char:022,0.0
+char:022.,0.0
+char:03,0.0
+char:04,0.0
+char:05,0.0
+char:2.x,0.0
+char:23.,0.0
+char:247,0.0
+char:247.,0.0
+char:247.c,0.0
+char:24h,0.0
+char:2022.,0.0
+char:21,0.0
+char:21.,0.0
+char:21.c,0.0
+char:21.co,0.0
+char:22.,0.0
+char:22.c,0.0
+char:22.co,0.0
+char:hoabi,0.0
+char:hienh,0.0
+char:hinh,0.0
+char:hinha,0.0
+char:hip,0.0
+char:hip.,0.0
+char:hho,0.0
+char:hhoa,0.0
+char:hhoa.,0.0
+char:hia,0.0
+char:hiem,0.0
+char:hdi,0.0
+char:huc,0.0
+char:huc.,0.0
+char:hud,0.0
+char:hue,0.0
+char:hue.,0.0
+char:hue.g,0.0
+char:hun,0.0
+char:hthua,0.0
+char:htr,0.0
+char:hu.,0.0
+char:hua,0.0
+char:huan,0.0
+char:huath,0.0
+char:hanq,0.0
+char:hanqu,0.0
+char:hant,0.0
+char:hap,0.0
+char:hap.,0.0
+char:hat.,0.0
+char:hang.,0.0
+char:hanh,0.0
+char:hanh.,0.0
+char:hanhh,0.0
+char:hanl,0.0
+char:hoab,0.0
+char:hano,0.0
+char:hanoi,0.0
+char:hoai,0.0
+char:hoan,0.0
+char:hoi,0.0
+char:hoi.,0.0
+char:hom,0.0
+char:hon,0.0
+char:hong.,0.0
+char:hm,0.0
+char:ho.,0.0
+char:hoa.,0.0
+char:hanle,0.0
+char:gai.g,0.0
+char:game.,0.0
+char:gan,0.0
+char:g.n,0.0
+char:g.t,0.0
+char:g1,0.0
+char:g2,0.0
+char:g.b,0.0
+char:g.g,0.0
+char:g.go,0.0
+char:g.gov,0.0
+char:h.com,0.0
+char:fun ,0.0
+char:g-,0.0
+char:gian,0.0
+char:giang,0.0
+char:giao,0.0
+char:gif,0.0
+char:gift,0.0
+char:gio,0.0
+char:gethe,0.0
+char:gf,0.0
+char:gg,0.0
+char:ghi,0.0
+char:g.h,0.0
+char:24h.c,0.0
+char:est,0.0
+char:et.c,0.0
+char:fo ,0.0
+char:for,0.0
+char:fre,0.0
+char:freef,0.0
+char:ff-,0.0
+char:ff.,0.0
+char:fina,0.0
+char:fir,0.0
+char:gai.,0.0
+char:fire.,0.0
+char:fa.g,0.0
+char:fa.go,0.0
+char:fac,0.0
+char:fe ,0.0
+char:f-,0.0
+char:f.c,0.0
+char:f.co,0.0
+char:f.com,0.0
+char:fa.,0.0
+char:ga ,0.0
+char:gai,0.0
+char:fire,0.0
+char:go88,0.0
+char:goc,0.0
+char:gov.,0.0
+char:gov.v,0.0
+char:gk,0.0
+char:glo,0.0
+char:gm,0.0
+char:gn,0.0
+char:gng,0.0
+char:gnga,0.0
+char:gngai,0.0
+char:ghia,0.0
+char:ha.,0.0
+char:hai,0.0
+char:ham,0.0
+char:h.n,0.0
+char:h.t,0.0
+char:h.vn,0.0
+char:h.vn ,0.0
+char:h1,0.0
+char:h2,0.0
+char:h9,0.0
+char:h.b,0.0
+char:h.co,0.0
+char:h99,0.0
+char:gho,0.0
+char:gda,0.0
+char:ge.,0.0
+char:get,0.0
+char:geth,0.0
+char:gan.,0.0
+char:ganh,0.0
+char:ganha,0.0
+char:garen,0.0
+char:gbi,0.0
+char:gt,0.0
+char:go8,0.0
+char:gtau,0.0
+char:gtau.,0.0
+char:gth,0.0
+char:gtha,0.0
+char:gthap,0.0
+char:gtr,0.0
+char:gq,0.0
+char:gqu,0.0
+char:gqua,0.0
+char:grou,0.0
+char:group,0.0
+char:gs,0.0
+char:gta,0.0
+char:alo,0.0
+char:am.c,0.0
+char:ama,0.0
+char:amd,0.0
+char:ait,0.0
+char:ala,0.0
+char:ale,0.0
+char:ank.c,0.0
+char:ank.v,0.0
+char:anki,0.0
+char:ankin,0.0
+char:d9,0.0
+char:anh.c,0.0
+char:anha,0.0
+char:anhan,0.0
+char:anhh,0.0
+char:anhho,0.0
+char:anht,0.0
+char:ang.g,0.0
+char:angi,0.0
+char:angia,0.0
+char:angn,0.0
+char:angng,0.0
+char:angt,0.0
+char:anm,0.0
+char:ahoi,0.0
+char:ai.g,0.0
+char:ai.go,0.0
+char:aik,0.0
+char:ade.,0.0
+char:aho,0.0
+char:acl,0.0
+char:acn,0.0
+char:aco,0.0
+char:act,0.0
+char:ada,0.0
+char:amt,0.0
+char:abin,0.0
+char:abinh,0.0
+char:ac.,0.0
+char:acb,0.0
+char:acc,0.0
+char:an-,0.0
+char:an.g,0.0
+char:an.go,0.0
+char:amdi,0.0
+char:amdin,0.0
+char:amdo,0.0
+char:amdon,0.0
+char:abi,0.0
+char:67.,0.0
+char:67.l,0.0
+char:67.li,0.0
+char:68.,0.0
+char:85,0.0
+char:86,0.0
+char:86.,0.0
+char:87,0.0
+char:88.c,0.0
+char:88.co,0.0
+char:8.x,0.0
+char:anh,0.0
+char:8.xyz,0.0
+char:80,0.0
+char:81,0.0
+char:82,0.0
+char:83,0.0
+char:84,0.0
+char:8.cl,0.0
+char:8.clu,0.0
+char:8.n,0.0
+char:8.v,0.0
+char:8.vi,0.0
+char:8.vip,0.0
+char:8.xy,0.0
+char:anh.,0.0
+char:anb,0.0
+char:ance,0.0
+char:anch,0.0
+char:and,0.0
+char:ang.,0.0
+char:ang.c,0.0
+char:apt,0.0
+char:apth,0.0
+char:apthe,0.0
+char:ara,0.0
+char:67,0.0
+char:aohi,0.0
+char:aohie,0.0
+char:aot,0.0
+char:ap.,0.0
+char:app ,0.0
+char:anth,0.0
+char:anv,0.0
+char:aob,0.0
+char:aoba,0.0
+char:aoban,0.0
+char:ano,0.0
+char:anoi,0.0
+char:aoh,0.0
+word:work,0.0
+query_len,0.0
+word:webflow io,0.0
+word:website,0.0
+word:wedefi,0.0
+word:weebly,0.0
+word:weebly com,0.0
+word:wefinex,0.0
+word:westernunion,0.0
+word:wiki,0.0
+word:vungtau baria,0.0
+char:999.,0.0
+word:wang,0.0
+word:wap,0.0
+word:wealth,0.0
+word:web,0.0
+word:web fix,0.0
+word:webflow,0.0
+word:vpubnd,0.0
+word:vss,0.0
+word:wtyun4,0.0
+word:wtyun4 com,0.0
+word:ww,0.0
+word:www,0.0
+word:vungtau gov,0.0
+is_punycode,0.0
+qm_cnt,0.0
+amp_cnt,0.0
+word:vss gov,0.0
+word:vt,0.0
+word:vuabongda,0.0
+word:vuachanle,0.0
+word:vuimomo,0.0
+char:90,0.0
+word:workers,0.0
+word:vn vip,0.0
+word:wordpress,0.0
+eq_cnt,0.0
+word:vungtau,0.0
+char: 567,0.0
+word:xacminh,0.0
+word:workers dev,0.0
+word:zingmp3,0.0
+char: 0,0.0
+word:vn xyz,0.0
+word:win,0.0
+word:win456,0.0
+word:win456 com,0.0
+word:win88,0.0
+is_ip,0.0
+char:88vn.,0.0
+char:89.,0.0
+char:a.vn ,0.0
+char:a1,0.0
+char:a8,0.0
+char:aa,0.0
+char:aba,0.0
+char:a.e,0.0
+char:a.ed,0.0
+char:a.edu,0.0
+char:a.g,0.0
+word:x8vn,0.0
+char:a.gov,0.0
+char:a.t,0.0
+char:a.v,0.0
+char:a-,0.0
+char:a-v,0.0
+char:a-vu,0.0
+char:a-vun,0.0
+char:98,0.0
+char:99.,0.0
+char:99.c,0.0
+char:99.co,0.0
+char:999,0.0
+char:a.go,0.0
+char:92,0.0
+char:93,0.0
+char:94,0.0
+char:95,0.0
+char:96,0.0
+char:97,0.0
+char:9.co,0.0
+char:9.com,0.0
+char:9.v,0.0
+char:9.vi,0.0
+char:9.x,0.0
+char:88vn,0.0
+char:9.xyz,0.0
+char:89.c,0.0
+char:89.co,0.0
+char:8b,0.0
+char:8v,0.0
+char:8vn,0.0
+char:8vn.,0.0
+char:8vn.c,0.0
+char:888,0.0
+char:888.,0.0
+char:888.c,0.0
+char:88v,0.0
+char:9.xy,0.0
+char:cai,0.0
+char:cao,0.0
+char:caob,0.0
+char:caoba,0.0
+char:cap,0.0
+char:c.g,0.0
+char:c.go,0.0
+char:c.gov,0.0
+char:c.n,0.0
+char:c.t,0.0
+char:c.v,0.0
+char:78,0.0
+char:bv,0.0
+char:by,0.0
+char:c-,0.0
+char:cla,0.0
+char:clie,0.0
+char:chc,0.0
+char:chi,0.0
+char:chin,0.0
+char:chinh,0.0
+char:cho,0.0
+char:chv,0.0
+char:cg,0.0
+char:bt,0.0
+char:70,0.0
+char:71,0.0
+char:72,0.0
+char:68.c,0.0
+char:68.co,0.0
+char:69,0.0
+char:7.,0.0
+char:7.c,0.0
+char:7.co,0.0
+char:7.com,0.0
+char:7.l,0.0
+char:cbi,0.0
+char:666.,0.0
+char:biidv,0.0
+char:bil,0.0
+char:bile,0.0
+char:bin,0.0
+char:binh,0.0
+char:binh.,0.0
+char:cb.,0.0
+char:cb.c,0.0
+char:cb.co,0.0
+char:cbd,0.0
+char:cbdi,0.0
+char:666,0.0
+char:64,0.0
+char:66.,0.0
+char:66.c,0.0
+char:66.co,0.0
+char:6.x,0.0
+char:6.xy,0.0
+char:6.xyz,0.0
+char:61,0.0
+char:62,0.0
+char:567,0.0
+char:567.,0.0
+char:cha,0.0
+char:57,0.0
+char:58,0.0
+char:59,0.0
+char:53,0.0
+char:54,0.0
+char:clt,0.0
+char:cltx,0.0
+char:d16,0.0
+char:d3,0.0
+char:d37,0.0
+char:d8,0.0
+char:d87,0.0
+char:567.l,0.0
+char:chan,0.0
+char:chanl,0.0
+char:chau,0.0
+char:chaud,0.0
+char:ce.,0.0
+char:cen,0.0
+char:cent,0.0
+char:cf,0.0
+char:com-,0.0
+char:comb,0.0
+char:comba,0.0
+char:63,0.0
+char:cod,0.0
+char:code,0.0
+char:club ,0.0
+char:club.,0.0
+char:clm,0.0
+char:clmm,0.0
+char:4.xyz,0.0
+char:40,0.0
+char:41,0.0
+char:42,0.0
+char:43,0.0
+char:44,0.0
+char:co.u,0.0
+char:bac,0.0
+char:bai,0.0
+char:ayxa,0.0
+char:ayxan,0.0
+char:az,0.0
+char:aza,0.0
+char:azad,0.0
+char:azada,0.0
+char:b-,0.0
+char:ay.c,0.0
+char:ay.co,0.0
+char:7.xyz,0.0
+char:ayt,0.0
+char:ayti,0.0
+char:ayto,0.0
+char:aytog,0.0
+char:ayx,0.0
+char:aut,0.0
+char:auto,0.0
+char:avi,0.0
+char:bers,0.0
+char:bersh,0.0
+char:bg,0.0
+char:bid,0.0
+char:ayn,0.0
+char:78.,0.0
+char:anoi.,0.0
+char:anp,0.0
+char:anq,0.0
+char:anqu,0.0
+char:anqua,0.0
+char:ans,0.0
+char:athie,0.0
+char:au.,0.0
+char:au.g,0.0
+char:au.go,0.0
+char:b.v,0.0
+char:at.,0.0
+char:ata,0.0
+char:atan,0.0
+char:athi,0.0
+char:as.,0.0
+char:asia,0.0
+char:asia ,0.0
+char:ass,0.0
+char:aria,0.0
+char:aria-,0.0
+char:arket,0.0
+char:b.c,0.0
+char:aud,0.0
+char:bm,0.0
+char:binhd,0.0
+char:bink,0.0
+char:bink.,0.0
+char:biz ,0.0
+char:bk,0.0
+char:bii,0.0
+char:biid,0.0
+char:55,0.0
+char:55.,0.0
+char:55.c,0.0
+char:big,0.0
+char:555,0.0
+char:73,0.0
+char:74,0.0
+char:75,0.0
+char:76,0.0
+char:77.,0.0
+char:77.c,0.0
+char:777,0.0
+char:7.li,0.0
+char:7.liv,0.0
+char:7.x,0.0
+char:7.xy,0.0
+char:55.co,0.0
+char:bbli,0.0
+char:bbliv,0.0
+char:bd,0.0
+char:bdi,0.0
+char:ber,0.0
+char:baoh,0.0
+char:baohi,0.0
+char:bari,0.0
+char:baria,0.0
+char:bas,0.0
+char:bb,0.0
+char:bly.c,0.0
+char:bal,0.0
+char:bang,0.0
+char:bang.,0.0
+char:banki,0.0
+char:bao,0.0
+char:bon,0.0
+char:bong,0.0
+char:bli,0.0
+char:bliv,0.0
+char:blive,0.0
+char:bly,0.0
+char:bly.,0.0
+char:bbl,0.0
+char:o.gov,0.0
+char:oi.,0.0
+char:oi.g,0.0
+char:oi.go,0.0
+char:oin,0.0
+char:oit,0.0
+char:oget,0.0
+char:ogeth,0.0
+char:ogi,0.0
+char:oh,0.0
+char:ohi,0.0
+char:huan.,0.0
+char:ohiem,0.0
+char:odo,0.0
+char:ofa,0.0
+char:ofa.,0.0
+char:ofa.g,0.0
+char:obile,0.0
+char: xa,0.0
+char: y,0.0
+char: ye,0.0
+char:-b,0.0
+char:.bi,0.0
+char:ohie,0.0
+char:nsh,0.0
+char:noi,0.0
+char:noi.,0.0
+char:noi.g,0.0
+char:non,0.0
+char:nph,0.0
+char:oai,0.0
+char:oban,0.0
+char:obang,0.0
+char:obi,0.0
+char:obil,0.0
+char:o.go,0.0
+char:o88,0.0
+char:o88.,0.0
+char:oa.,0.0
+char:oab,0.0
+char:oabi,0.0
+char:oabin,0.0
+char:o.uk,0.0
+char:o.uk ,0.0
+char:o.x,0.0
+char:o.xy,0.0
+char:o.xyz,0.0
+char:o.g,0.0
+char:o8,0.0
+char:ongan,0.0
+char:ongd,0.0
+char:ongda,0.0
+char:ongh,0.0
+char:on-,0.0
+char:on.co,0.0
+char:om.vn,0.0
+char:omb,0.0
+char:omba,0.0
+char:omban,0.0
+char:omo.,0.0
+char:.bin,0.0
+char:old,0.0
+char:om-,0.0
+char:opm,0.0
+char:opp,0.0
+char:ork,0.0
+char:oonl,0.0
+char:oonli,0.0
+char:op.,0.0
+char:opee,0.0
+char:opee.,0.0
+char:onliv,0.0
+char:ons,0.0
+char:ol.,0.0
+char:.binh,0.0
+char:.biz,0.0
+char:.biz ,0.0
+char:.cao,0.0
+char:.ba,0.0
+char:.bac,0.0
+char:.bao,0.0
+char:.baoh,0.0
+char:.bar,0.0
+char:.bari,0.0
+char:.be,0.0
+char:onga,0.0
+char:.angi,0.0
+char:.ap,0.0
+char:.as,0.0
+char:.asi,0.0
+char:.asia,0.0
+char:-vn,0.0
+char:-vn.,0.0
+char:oc.,0.0
+char:oco,0.0
+char:oct,0.0
+char:ong.c,0.0
+char:ong.g,0.0
+char:.ang,0.0
+char:ngan.,0.0
+char:nganh,0.0
+char:ngb,0.0
+char:ngc,0.0
+char:nho,0.0
+char:nhp,0.0
+char:nhph,0.0
+char:nhphu,0.0
+char:nht,0.0
+char:nhth,0.0
+char:nhthu,0.0
+char:ns.c,0.0
+char:nhc,0.0
+char:nhd,0.0
+char:nhh,0.0
+char:nhhoa,0.0
+char:nhi,0.0
+char:nhl,0.0
+char:nhn,0.0
+char:nh.c,0.0
+char:nh.co,0.0
+char:nh.g,0.0
+char:nh.go,0.0
+char:nhang,0.0
+char:nhu,0.0
+char:ngq,0.0
+char:ngqu,0.0
+char:ngqua,0.0
+char:ngs,0.0
+char:ngt,0.0
+char:ngta,0.0
+char:ngtau,0.0
+char:ngth,0.0
+char:ngk,0.0
+char:ngm,0.0
+char:ngn,0.0
+char:ngan,0.0
+char:ngnga,0.0
+char:ngp,0.0
+char:ngda,0.0
+char:ngh,0.0
+char:nghi,0.0
+char:nghia,0.0
+char:ngho,0.0
+char:ngi,0.0
+char:ngia,0.0
+char:ngian,0.0
+char:ngai,0.0
+char:ngai.,0.0
+char:ngng,0.0
+char:nmo,0.0
+char:nliv,0.0
+char:nlive,0.0
+char:nk.v,0.0
+char:nki,0.0
+char:nkin,0.0
+char:nking,0.0
+char:nhue,0.0
+char:nhue.,0.0
+char:nin,0.0
+char:ning,0.0
+char:ngtha,0.0
+char:ninh.,0.0
+char:nvi,0.0
+char:nvn,0.0
+char:nx,0.0
+char:o-,0.0
+char:nte,0.0
+char:nth,0.0
+char:nti,0.0
+char:ntr,0.0
+char:nu,0.0
+char:nqua,0.0
+char:nquan,0.0
+char:ninh,0.0
+char:ngtr,0.0
+char:-vn.c,0.0
+char:-vu,0.0
+char:-vun,0.0
+char:-vung,0.0
+char:.an,0.0
+char:.dong,0.0
+char:.edu.,0.0
+char:.f,0.0
+char:.fu,0.0
+char:.fun,0.0
+char:nmin,0.0
+char:.de ,0.0
+char:.do,0.0
+char:.don,0.0
+char:.caob,0.0
+char:ngu,0.0
+char:nguy,0.0
+char:nguye,0.0
+char:ngv,0.0
+char:nma,0.0
+char:nmay,0.0
+char:nmayx,0.0
+char:nmi,0.0
+char:.da,0.0
+char:quo,0.0
+char:quoc,0.0
+char:r-,0.0
+char:rou,0.0
+char:roup,0.0
+char:rke,0.0
+char:rket,0.0
+char:ro ,0.0
+char:rg ,0.0
+char:ria,0.0
+char:ria-,0.0
+char:ont,0.0
+char:rian,0.0
+char:ric,0.0
+char:reefi,0.0
+char:rena-,0.0
+char:rena.,0.0
+char:s.net,0.0
+char:ruong,0.0
+char:rvi,0.0
+char:ry.,0.0
+char:rtbii,0.0
+char:ru ,0.0
+char:ruc,0.0
+char:ria-v,0.0
+char:quay,0.0
+char: sk,0.0
+char: so,0.0
+char: son,0.0
+char: sp,0.0
+char: st,0.0
+char: vn-i,0.0
+char: vn-s,0.0
+char: vne,0.0
+char: vo,0.0
+char: we,0.0
+char: tru,0.0
+char: wi,0.0
+char: vin,0.0
+char: vip,0.0
+char: vn-,0.0
+char: vn-c,0.0
+char: va,0.0
+char: vay,0.0
+char: vayt,0.0
+char: vc,0.0
+char: vcb,0.0
+char: vcbd,0.0
+char: tran,0.0
+char: web,0.0
+char:s.vn ,0.0
+char: play,0.0
+char: po,0.0
+char: qu,0.0
+char: thu,0.0
+char: tik,0.0
+char: tiki,0.0
+char: tin,0.0
+char: to,0.0
+char: tra,0.0
+char: th9,0.0
+char:rung,0.0
+char: tha,0.0
+char: than,0.0
+char: thi,0.0
+char: suk,0.0
+char: suki,0.0
+char: sun,0.0
+char: ta,0.0
+char: tai,0.0
+char: tan,0.0
+char:san,0.0
+char:sb,0.0
+char:sco,0.0
+char: th99,0.0
+char:ruo,0.0
+char:ruon,0.0
+char:rs.,0.0
+char:rsh,0.0
+char:rshi,0.0
+char:rship,0.0
+char:rt.,0.0
+char:rtb,0.0
+char:rtbi,0.0
+char:shinh,0.0
+char:ship,0.0
+char:sd97,0.0
+char:shop ,0.0
+char:shop.,0.0
+char:shope,0.0
+char:sen,0.0
+char:shin,0.0
+char:sd16,0.0
+char:sd3,0.0
+char:sd37,0.0
+char:sd8,0.0
+char:sd87,0.0
+char:sd9,0.0
+char:sd94,0.0
+char:ship.,0.0
+char: twin,0.0
+char:-o,0.0
+char:-p,0.0
+char:-r,0.0
+char:-s,0.0
+char:-u,0.0
+char:-vi,0.0
+char:-h,0.0
+char:-i,0.0
+char:-l,0.0
+char:-m,0.0
+char:quata,0.0
+char:-mem,0.0
+char:-memb,0.0
+char:-d,0.0
+char:-e,0.0
+char:-f,0.0
+char:-ga,0.0
+char:-gar,0.0
+char:-gare,0.0
+char: win,0.0
+char:os.,0.0
+char:oso,0.0
+char:ot.,0.0
+char:-me,0.0
+char:ongn,0.0
+char:ongq,0.0
+char:ongqu,0.0
+char:ongt,0.0
+char:ongth,0.0
+char:ongv,0.0
+char:oy,0.0
+char:p-,0.0
+char:p.co,0.0
+char:p.com,0.0
+char:oup.,0.0
+char: twi,0.0
+char:ov.v,0.0
+char:ov.vn,0.0
+char:ovi,0.0
+char:ot.co,0.0
+char:otl,0.0
+char:otli,0.0
+char:otliv,0.0
+char:otr,0.0
+char:ort,0.0
+char: tt,0.0
+char: tu,0.0
+char: tw,0.0
+char:ov.,0.0
+char:pub,0.0
+char:pv,0.0
+char:q.,0.0
+char:quan,0.0
+char:quang,0.0
+char:pro ,0.0
+char:pro.,0.0
+char:pthe,0.0
+char:port,0.0
+char:pp ,0.0
+char:pk,0.0
+char:ot.c,0.0
+char:playt,0.0
+char:pn,0.0
+char:re.c,0.0
+char:re.co,0.0
+char:red,0.0
+char:redit,0.0
+char:reef,0.0
+char:ran,0.0
+char:rang,0.0
+char:rb,0.0
+char:rade.,0.0
+char:rai,0.0
+char:play,0.0
+char:phon,0.0
+char:phong,0.0
+char:phuc,0.0
+char:phuo,0.0
+char:phuoc,0.0
+char:phuon,0.0
+char:phut,0.0
+char:pee,0.0
+char:pee.,0.0
+char:pg,0.0
+char:pga,0.0
+char:p2,0.0
+char:pac,0.0
+char:pay,0.0
+char:pay.,0.0
+char:pb,0.0
+has_at,0.0
+char:pd,0.0
+char:p.g,0.0
+char:p.n,0.0
+char:p.ne,0.0
+char:p.v,0.0
+char:p.vn,0.0
+char:p.vn ,0.0
+char:pho,0.0
+char:it.,0.0
+char:it.c,0.0
+char:ita,0.0
+char:ip ,0.0
+char:ip.,0.0
+char:ip.c,0.0
+char:ip.co,0.0
+char:iph,0.0
+char:ips,0.0
+char:ino,0.0
+char:ins,0.0
+char:nem,0.0
+char:k.v,0.0
+char:k.vn,0.0
+char:k2,0.0
+char:k8,0.0
+char:kb,0.0
+char:kc,0.0
+char:k-,0.0
+char:iw,0.0
+char:iwi,0.0
+char:iwin,0.0
+char:iy,0.0
+char:iz,0.0
+char:inv,0.0
+char:inin,0.0
+char:ining,0.0
+char:ink.,0.0
+char:ink.c,0.0
+char:inh.g,0.0
+char:inha,0.0
+char:inhan,0.0
+char:inhd,0.0
+char:inhp,0.0
+char:inhph,0.0
+char:ine.,0.0
+char:ire.,0.0
+char:info ,0.0
+char:ing.c,0.0
+char:inanc,0.0
+char:inb,0.0
+char:ine ,0.0
+char:ital,0.0
+char:ite ,0.0
+char:ith,0.0
+char:ito,0.0
+char:itr,0.0
+char:iu,0.0
+char:ire,0.0
+char:inf,0.0
+char:.vip ,0.0
+char:ive ,0.0
+char:ive.,0.0
+char:ive.c,0.0
+char:ive.v,0.0
+char:ivi,0.0
+char:l.c,0.0
+char:l.co,0.0
+char:l.com,0.0
+char:lac,0.0
+char:kk,0.0
+char:iz ,0.0
+char:kt,0.0
+char:kv,0.0
+char:khoan,0.0
+char:kie,0.0
+char:kien,0.0
+char:kim,0.0
+char:king.,0.0
+char:kha,0.0
+char:khan,0.0
+char:khanh,0.0
+char:kho,0.0
+char:khoa,0.0
+char:kl,0.0
+char:j.,0.0
+char:iva,0.0
+char:.sh,0.0
+char:.sho,0.0
+char:.shop,0.0
+char:.si,0.0
+char:.sit,0.0
+char:00,0.0
+char:00.,0.0
+char:01.,0.0
+char:01.c,0.0
+char:.vip,0.0
+char:02.,0.0
+char:/ ,0.0
+char:0.co,0.0
+char:0.com,0.0
+char:0.x,0.0
+char:0.xy,0.0
+char:0.xyz,0.0
+char:.weeb,0.0
+char:.wi,0.0
+char:.win,0.0
+char:.win ,0.0
+char:.xyz,0.0
+char:01.co,0.0
+char:i.co,0.0
+char:i.com,0.0
+char:i.g,0.0
+char:i.go,0.0
+char:hung,0.0
+char:huo,0.0
+char:huoc,0.0
+char:huon,0.0
+char:huong,0.0
+char:hut,0.0
+char:huy,0.0
+char:ini,0.0
+char:ieng,0.0
+char:iengi,0.0
+char:ienh,0.0
+char:ienhu,0.0
+char:ienm,0.0
+char:ienma,0.0
+char:ienq,0.0
+char:ideo.,0.0
+char:ido,0.0
+char:idv,0.0
+char:iem,0.0
+char:ien-,0.0
+char:hv,0.0
+char:huat,0.0
+char:hotli,0.0
+char:hp,0.0
+char:hph,0.0
+char:hphu,0.0
+char:hs,0.0
+char:hth,0.0
+char:hthu,0.0
+char:hop ,0.0
+char:hope,0.0
+char:hopee,0.0
+char:i.c,0.0
+char:ia-v,0.0
+char:ia-vu,0.0
+char:ial,0.0
+char:iang,0.0
+char:iang.,0.0
+char:i.gov,0.0
+char:i.h,0.0
+char:i.t,0.0
+char:i8,0.0
+char:ia ,0.0
+char:ia-,0.0
+char:i-,0.0
+char:hotl,0.0
+char:ibi,0.0
+char:ice.,0.0
+char:ile,0.0
+char:ill,0.0
+char:in.c,0.0
+char:in.co,0.0
+char:iid,0.0
+char:iidv,0.0
+char:iki,0.0
+char:ietn,0.0
+char:ietna,0.0
+char:ichv,0.0
+char:ife,0.0
+char:ife ,0.0
+char:ift,0.0
+char:ienqu,0.0
+char:ient,0.0
+char:ientu,0.0
+char:iep,0.0
+char:iet.,0.0
+char:ietc,0.0
+char:ietco,0.0
+char:inht,0.0
+char:inhth,0.0
+char:ieu.,0.0
+char:ick,0.0
+char:icu,0.0
+char:ib,0.0
+char:.vn-,0.0
+char:.we,0.0
+char:.wee,0.0
+char:11.co,0.0
+char:12.,0.0
+char:123,0.0
+char:13,0.0
+char:14,0.0
+char:021.,0.0
+char:1.x,0.0
+char:1.xy,0.0
+char:1.xyz,0.0
+char:10,0.0
+char:10.,0.0
+char:11.c,0.0
+char:06,0.0
+char:07,0.0
+char:08,0.0
+char:09,0.0
+char:1.com,0.0
+char:021,0.0
+char:16,0.0
+char:n.m,0.0
+char:n.n,0.0
+char:n.ne,0.0
+char:n.net,0.0
+char:n.t,0.0
+char:n.th,0.0
+char:n.vn,0.0
+char:n.g,0.0
+char:n.go,0.0
+char:n.gov,0.0
+char:n.h,0.0
+char:lif,0.0
+char:n-s,0.0
+char:n-t,0.0
+char:n.a,0.0
+char:n.an,0.0
+char:n.ang,0.0
+char:n.b,0.0
+char:n.ba,0.0
+char:nch,0.0
+char:ncha,0.0
+char:nco,0.0
+char:nd.,0.0
+char:nda,0.0
+char:n.ha,0.0
+char:mv,0.0
+char:n-c,0.0
+char:n-g,0.0
+char:n-i,0.0
+char:mrt,0.0
+char:mrtb,0.0
+char:mofa.,0.0
+char:momo.,0.0
+char:moo,0.0
+char:moon,0.0
+char:moonl,0.0
+char:n8,0.0
+char:mob,0.0
+char:mobi,0.0
+char:mobil,0.0
+char:mof,0.0
+char:mofa,0.0
+char:n.vn ,0.0
+char:n1,0.0
+char:n2,0.0
+char:n20,0.0
+char:n3,0.0
+char:n4,0.0
+char:n6,0.0
+char:mo.c,0.0
+char:.k,0.0
+char:.ki,0.0
+char:.ha,0.0
+char:.hai,0.0
+char:.han,0.0
+char:.hano,0.0
+char:.ho,0.0
+char:.hoa,0.0
+char:.hoab,0.0
+char:.fun ,0.0
+char:na-,0.0
+char:ndo,0.0
+char:na.co,0.0
+char:ng.g,0.0
+char:ng.go,0.0
+char:ng.h,0.0
+char:ng.n,0.0
+char:ng.t,0.0
+char:ng.vn,0.0
+char:nfo ,0.0
+char:ng-,0.0
+char:ng.b,0.0
+char:ney,0.0
+char:ne.c,0.0
+char:na.c,0.0
+char:napth,0.0
+char:nba,0.0
+char:nban,0.0
+char:nbank,0.0
+char:nbi,0.0
+char:namd,0.0
+char:namdi,0.0
+char:name,0.0
+char:nan,0.0
+char:nanc,0.0
+char:napt,0.0
+char:.info,0.0
+char:n9,0.0
+char:.ch,0.0
+char:.cha,0.0
+char:.chau,0.0
+char:.cl,0.0
+char:.la,0.0
+char:.lam,0.0
+char:.lamd,0.0
+char:.lif,0.0
+char:.life,0.0
+char:.liv,0.0
+char:.inf,0.0
+char:n88,0.0
+char:.tra,0.0
+char:.site,0.0
+char:.sm,0.0
+char:.so,0.0
+char:.th,0.0
+char:.tha,0.0
+char:.thu,0.0
+char:.thua,0.0
+char:lamdo,0.0
+char:las,0.0
+char:lay,0.0
+char:mdinh,0.0
+char:layto,0.0
+char:ltx,0.0
+char:lub,0.0
+char:lub ,0.0
+char:lub.,0.0
+char:luc,0.0
+char:lux,0.0
+char:long,0.0
+char:lp,0.0
+char:lle,0.0
+char:lob,0.0
+char:loc,0.0
+char:layt,0.0
+char:life,0.0
+char:life ,0.0
+char:line ,0.0
+char:line.,0.0
+char:le.c,0.0
+char:le.co,0.0
+char:lie,0.0
+char:lienq,0.0
+char:lieu,0.0
+char:laz,0.0
+char:lazad,0.0
+char:.tr,0.0
+char:lc,0.0
+char:le.,0.0
+char:lam,0.0
+char:lamd,0.0
+char:.mo,0.0
+char:.mof,0.0
+char:.mofa,0.0
+char:.uk ,0.0
+char:.vin,0.0
+char:.vin ,0.0
+char:.top,0.0
+char:.top ,0.0
+char:lb,0.0
+char:.nam,0.0
+char:.namd,0.0
+char:.live,0.0
+char:.lo,0.0
+char:m-,0.0
+char:minh,0.0
+char:mini,0.0
+char:minin,0.0
+char:ml,0.0
+char:mm.,0.0
+char:membe,0.0
+char:lon,0.0
+char:mes,0.0
+char:mg,0.0
+char:mdo,0.0
+char:mdon,0.0
+char:mdong,0.0
+char:me.c,0.0
+char:mber,0.0
+char:mbers,0.0
+char:mc,0.0
+char:md,0.0
+char:mdi,0.0
+char:mdin,0.0
+char:men,0.0
+char:lis,0.0
+char:live ,0.0
+char:lk,0.0
+char:ll.,0.0
+char:mat,0.0
+char:may,0.0
+char:mayx,0.0
+char:mayxa,0.0
+char:mba,0.0
+char:mban,0.0
+char:mbank,0.0
+char:.na,0.0
+char:mart,0.0
+char:m2,0.0
+char:lv,0.0
+char:.h,0.0
+char:.pro,0.0
+char:.pro ,0.0
+char:.q,0.0
+char:.qu,0.0
+char:.qua,0.0
+char:.quan,0.0
+char:.onli,0.0
+char:.ph,0.0
+char:marke,0.0

@@ -73,7 +73,25 @@ class Scanner:
         self.errors = {}
         self.pho = None
         self.pho_checked = False
-        for name, filename in [("XGBoost","phishing_pipeline.joblib"), ("Random Forest","random_forest.joblib"), ("LightGBM","lightgbm_pipeline.joblib"), ("CatBoost","catboost_pipeline.joblib")]:
+        # Load CatBoost from .cbm FIRST to avoid Windows OpenMP/DLL conflict with XGBoost/LightGBM
+        cb_path = ROOT / "models" / "catboost_model.cbm"
+        try:
+            from catboost import CatBoostClassifier
+            cb_model = CatBoostClassifier()
+            cb_model.load_model(str(cb_path))
+            cb_meta = {}
+            meta_json = ROOT / "reports" / "catboost_metrics.json"
+            if meta_json.is_file():
+                cb_meta = json.loads(meta_json.read_text(encoding="utf-8"))
+            self.artifacts["CatBoost"] = {
+                "model": cb_model,
+                "feature_names": list(cb_model.feature_names_),
+                "threshold": cb_meta.get("threshold", 0.625),
+            }
+        except Exception as exc:
+            self.errors["CatBoost"] = str(exc)
+            print("CatBoost unavailable:", exc, flush=True)
+        for name, filename in [("XGBoost","phishing_pipeline.joblib"), ("Random Forest","random_forest.joblib"), ("LightGBM","lightgbm_pipeline.joblib")]:
             try:
                 self.artifacts[name] = joblib.load(ROOT / "models" / filename)
             except Exception as exc:
@@ -130,7 +148,7 @@ class Scanner:
         if self.pho is not None:
             try:
                 torch, tokenizer, model = self.pho
-                inputs = tokenizer(url, return_tensors="pt", truncation=True, max_length=128)
+                inputs = tokenizer(normalize_url_for_features(url), return_tensors="pt", truncation=True, max_length=128)
                 with torch.no_grad():
                     prob = float(torch.softmax(model(**inputs).logits, dim=-1)[0, 1])
                 scores.append({"name": "PhoBERT", "probability": round(prob * 100, 2)})

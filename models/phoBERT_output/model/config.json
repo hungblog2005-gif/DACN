@@ -1,4 +1,5 @@
 {
+  "add_cross_attention": false,
   "architectures": [
     "RobertaForSequenceClassification"
   ],
@@ -17,6 +18,7 @@
   },
   "initializer_range": 0.02,
   "intermediate_size": 3072,
+  "is_decoder": false,
   "label2id": {
     "benign": 0,
     "phishing": 1
@@ -27,11 +29,11 @@
   "num_attention_heads": 12,
   "num_hidden_layers": 12,
   "pad_token_id": 1,
-  "position_embedding_type": "absolute",
   "problem_type": "single_label_classification",
+  "tie_word_embeddings": true,
   "tokenizer_class": "PhobertTokenizer",
-  "transformers_version": "4.57.6",
+  "transformers_version": "5.24.1",
   "type_vocab_size": 1,
-  "use_cache": true,
+  "use_cache": false,
   "vocab_size": 64001
 }

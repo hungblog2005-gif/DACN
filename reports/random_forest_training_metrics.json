@@ -8,19 +8,19 @@
         "phishing": 25905
       },
       "threshold": 0.655,
-      "accuracy": 0.9406106911593378,
-      "precision_phishing": 0.95066327112395,
-      "recall_phishing": 0.9654892877822814,
-      "f1_phishing": 0.9580189221281649,
-      "roc_auc": 0.9821667697682674,
+      "accuracy": 0.941911186973367,
+      "precision_phishing": 0.9512667603600866,
+      "recall_phishing": 0.9667631731325999,
+      "f1_phishing": 0.9589523663654465,
+      "roc_auc": 0.9823989150021144,
       "confusion_matrix_labels_benign_phishing": [
         [
-          9706,
-          1298
+          9721,
+          1283
         ],
         [
-          894,
-          25011
+          861,
+          25044
         ]
       ]
     },
@@ -31,19 +31,19 @@
         "phishing": 5705
       },
       "threshold": 0.655,
-      "accuracy": 0.8342967244701349,
-      "precision_phishing": 0.9243824250424288,
-      "recall_phishing": 0.8592462751971954,
-      "f1_phishing": 0.890625,
-      "roc_auc": 0.8890638992398521,
+      "accuracy": 0.8337462152491054,
+      "precision_phishing": 0.9248063480068014,
+      "recall_phishing": 0.8580192813321648,
+      "f1_phishing": 0.8901618476086561,
+      "roc_auc": 0.8894068331891343,
       "confusion_matrix_labels_benign_phishing": [
         [
-          1160,
-          401
+          1163,
+          398
         ],
         [
-          803,
-          4902
+          810,
+          4895
         ]
       ]
     }
@@ -55,19 +55,19 @@
       "phishing": 5096
     },
     "threshold": 0.655,
-    "accuracy": 0.9157812325243261,
-    "precision_phishing": 0.9238727308217841,
-    "recall_phishing": 0.9287676609105181,
-    "f1_phishing": 0.9263137293277228,
-    "roc_auc": 0.9715150769720712,
+    "accuracy": 0.9149983223353092,
+    "precision_phishing": 0.9236029699101211,
+    "recall_phishing": 0.9275902668759811,
+    "f1_phishing": 0.9255923242608185,
+    "roc_auc": 0.971592753336205,
     "confusion_matrix_labels_benign_phishing": [
       [
-        3455,
-        390
+        3454,
+        391
       ],
       [
-        363,
-        4733
+        369,
+        4727
       ]
     ]
   }

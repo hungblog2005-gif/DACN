@@ -1,6 +1,20 @@
 {
-  "threshold": 0.55,
-  "n_estimators": 400,
+  "model": "LGBMClassifier (Hybrid: 33 Numeric + Char TF-IDF + Word TF-IDF)",
+  "target": "label (benign=0, phishing=1)",
+  "num_features_count": 33,
+  "char_tfidf_features": 3000,
+  "word_tfidf_features": 1200,
+  "total_features": 4233,
+  "model_parameters": {
+    "n_estimators": 400,
+    "best_iteration": 0,
+    "learning_rate": 0.04,
+    "num_leaves": 47,
+    "scale_pos_weight": 1.0,
+    "decision_threshold": 0.55,
+    "random_seed": 42
+  },
+  "train_duration_seconds": 56.02,
   "splits": {
     "train": {
       "rows": 36909,
@@ -8,45 +22,48 @@
         "benign": 11004,
         "phishing": 25905
       },
-      "threshold": 0.55,
-      "accuracy": 0.9601452220325666,
-      "precision_phishing": 0.9654804541644441,
-      "recall_phishing": 0.9781895386990929,
-      "f1_phishing": 0.9717934459550153,
-      "roc_auc": 0.9911987471208552,
+      "accuracy": 0.9597117234278902,
+      "precision_phishing": 0.9645738203957382,
+      "recall_phishing": 0.9785369619764525,
+      "f1_phishing": 0.9715052218070327,
+      "roc_auc": 0.9911905558232198,
       "confusion_matrix_labels_benign_phishing": [
         [
-          10098,
-          906
+          10073,
+          931
         ],
         [
-          565,
-          25340
+          556,
+          25349
         ]
-      ]
-    },
-    "val": {
-      "rows": 7266,
-      "class_counts": {
-        "benign": 1561,
-        "phishing": 5705
-      },
-      "threshold": 0.55,
-      "accuracy": 0.840765207817231,
-      "precision_phishing": 0.9379815100154083,
-      "recall_phishing": 0.8536371603856266,
-      "f1_phishing": 0.8938239882536478,
-      "roc_auc": 0.8985544334655924,
-      "confusion_matrix_labels_benign_phishing": [
-        [
-          1239,
-          322
-        ],
-        [
-          835,
-          4870
-        ]
-      ]
+      ],
+      "classification_report": {
+        "benign": {
+          "precision": 0.9476902813058613,
+          "recall": 0.9153944020356234,
+          "f1-score": 0.9312624231498174,
+          "support": 11004.0
+        },
+        "phishing": {
+          "precision": 0.9645738203957382,
+          "recall": 0.9785369619764525,
+          "f1-score": 0.9715052218070327,
+          "support": 25905.0
+        },
+        "accuracy": 0.9597117234278902,
+        "macro avg": {
+          "precision": 0.9561320508507998,
+          "recall": 0.9469656820060379,
+          "f1-score": 0.951383822478425,
+          "support": 36909.0
+        },
+        "weighted avg": {
+          "precision": 0.9595401845848247,
+          "recall": 0.9597117234278902,
+          "f1-score": 0.9595072875247711,
+          "support": 36909.0
+        }
+      }
     },
     "test": {
       "rows": 8941,
@@ -54,22 +71,48 @@
         "benign": 3845,
         "phishing": 5096
       },
-      "threshold": 0.55,
-      "accuracy": 0.9243932446035119,
-      "precision_phishing": 0.9350393700787402,
-      "recall_phishing": 0.9321036106750392,
-      "f1_phishing": 0.9335691823899371,
-      "roc_auc": 0.9789163789953313,
+      "accuracy": 0.922491891287328,
+      "precision_phishing": 0.9339641237926276,
+      "recall_phishing": 0.9297488226059655,
+      "f1_phishing": 0.931851706165798,
+      "roc_auc": 0.9786696723302705,
       "confusion_matrix_labels_benign_phishing": [
         [
-          3515,
-          330
+          3510,
+          335
         ],
         [
-          346,
-          4750
+          358,
+          4738
         ]
-      ]
+      ],
+      "classification_report": {
+        "benign": {
+          "precision": 0.9074457083764219,
+          "recall": 0.9128738621586476,
+          "f1-score": 0.9101516919486581,
+          "support": 3845.0
+        },
+        "phishing": {
+          "precision": 0.9339641237926276,
+          "recall": 0.9297488226059655,
+          "f1-score": 0.931851706165798,
+          "support": 5096.0
+        },
+        "accuracy": 0.922491891287328,
+        "macro avg": {
+          "precision": 0.9207049160845248,
+          "recall": 0.9213113423823065,
+          "f1-score": 0.9210016990572281,
+          "support": 8941.0
+        },
+        "weighted avg": {
+          "precision": 0.922560107768099,
+          "recall": 0.922491891287328,
+          "f1-score": 0.9225198020538526,
+          "support": 8941.0
+        }
+      }
     }
   }
 }

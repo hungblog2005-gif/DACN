@@ -1,0 +1,15 @@
+﻿Model,Split,Accuracy (%),Precision (%),Recall (%),F1 (%),ROC-AUC
+Random Forest,train,94.19,95.13,96.68,95.9,0.9824
+Random Forest,val,83.37,92.48,85.8,89.02,0.8894
+Random Forest,test,91.5,92.36,92.76,92.56,0.9716
+XGBoost,train,96.31,96.53,98.27,97.39,0.9921
+XGBoost,val,84.42,93.46,86.19,89.68,0.898
+XGBoost,test,92.31,93.06,93.47,93.26,0.9789
+CatBoost,train,93.15,94.12,96.24,95.17,0.9751
+CatBoost,val,84.19,92.64,86.75,89.6,0.8801
+CatBoost,test,91.66,92.5,92.9,92.7,0.9746
+LightGBM,train,95.97,96.46,97.85,97.15,0.9912
+LightGBM,test,92.25,93.4,92.97,93.19,0.9787
+PhoBERT,train,95.99,95.73,98.69,97.19,0.9879
+PhoBERT,val,83.64,92.75,85.87,89.18,0.8748
+PhoBERT,test,92.22,92.21,94.31,93.25,0.9746
